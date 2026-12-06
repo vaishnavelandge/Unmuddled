@@ -1,0 +1,79 @@
+{
+  "id": "drop-001",
+  "number": 1,
+  "publish_date": "2026-12-03",
+  "kind": "news",
+  "sample": true,
+  "headline": "SAMPLE: An email tool can now summarise a long thread for you",
+  "whats_new": {
+    "body": "This is placeholder text for a sample Drop. Imagine an email tool has added a button that reads a long thread and gives you a short summary: who asked for what, what was decided, and what is still open. You press it, wait a few seconds, and read five lines instead of forty messages. In a real Drop this paragraph says exactly what changed, for whom, and on which plan, using only what the source says.",
+    "source_name": "Placeholder source (SAMPLE)",
+    "source_url": "https://example.com/sample-source-1",
+    "source_published": "2026-12-02"
+  },
+  "why_it_matters": {
+    "operations": "When a supplier thread runs to thirty replies, a summary tells you the current delivery date and who owes the next answer. You can act on it before your morning stand-up instead of after it.",
+    "finance": "Month-end threads about a disputed invoice get long fast. A summary pulls out the agreed amount and the open question, so you can reply with the right number the first time.",
+    "people": "A thread about a new starter's equipment, access and first-week plan can touch five teams. A summary shows what's confirmed and what's still missing before their first day.",
+    "marketing": "Campaign sign-off threads collect feedback from many people. A summary lists every requested change in one place, so nothing gets missed in the next draft.",
+    "sales": "Before a client call, a summary of the last month's emails reminds you what they asked for and what you promised. You walk in prepared without rereading everything.",
+    "projects": "A summary of a long status thread gives you decisions, owners and blockers in one view. You can paste it straight into your project log.",
+    "other": "Any long thread you've been copied into becomes five lines you can read in a minute. You'll know if anything in it is waiting on you."
+  },
+  "try_it": {
+    "steps": [
+      "Open an AI chat tool from the list below.",
+      "Copy a long email thread you're allowed to share (nothing confidential).",
+      "Paste the prompt below, then paste the thread under it.",
+      "Read the summary and check one detail against the original emails."
+    ],
+    "prompt": "Summarise the email thread below in five lines or fewer. List: what was decided, what is still open, and who needs to do what next. If something is unclear, say so instead of guessing.\n\n[paste the thread here]",
+    "good_result": "Five short lines that name real people from the thread, show at least one open question, and don't add anything that isn't in the emails.",
+    "beginner_tip": "You type or paste into the box at the bottom of the screen and press Enter. Nothing you do here sends any email.",
+    "tool_variants": {
+      "copilot": {
+        "name": "Microsoft Copilot",
+        "where": "copilot.microsoft.com, or the Copilot button in Outlook, Word or Teams if your work has it."
+      },
+      "chatgpt": {
+        "name": "ChatGPT",
+        "where": "chatgpt.com in your browser, or the ChatGPT app."
+      },
+      "gemini": {
+        "name": "Gemini",
+        "where": "gemini.google.com in your browser, or the Gemini app."
+      },
+      "claude": {
+        "name": "Claude",
+        "where": "claude.ai in your browser, or the Claude app."
+      },
+      "free_default": {
+        "name": "Any AI chat tool",
+        "where": "Use the free version of any AI chat tool you can open: ChatGPT, Gemini, Claude or Copilot all work."
+      }
+    }
+  },
+  "check_yourself": {
+    "question": "A colleague sends you an AI summary of a thread that says 'Budget approved at £12,000'. What should you do before you act on it?",
+    "options": [
+      {
+        "text": "Act on it straight away, the AI read the whole thread.",
+        "correct": false,
+        "explanation": "Summaries can merge or misread numbers, so a figure you'll act on is worth checking."
+      },
+      {
+        "text": "Find the email where the budget was approved and check the number.",
+        "correct": true,
+        "explanation": "Checking the one detail you'll act on takes a minute and catches the most costly mistakes."
+      },
+      {
+        "text": "Ignore the summary and reread the full thread every time.",
+        "correct": false,
+        "explanation": "That throws away the time saved; checking the key facts is enough."
+      }
+    ]
+  },
+  "checked_by": "SAMPLE",
+  "checked_on": "2026-12-03",
+  "corrections": []
+}
