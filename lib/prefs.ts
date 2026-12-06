@@ -8,7 +8,7 @@ export type Comfort = 1 | 2 | 3;
 export type Prefs = { role: Role; comfort: Comfort; tools: Tool[] };
 
 export const DEFAULT_PREFS: Prefs = { role: "other", comfort: 2, tools: [] };
-const KEY = "plainly:prefs";
+const KEY = "unmuddled:prefs";
 
 export const ROLE_LABELS: Record<Role, string> = {
   operations: "Operations",
@@ -102,14 +102,14 @@ export function usePrefs(): Prefs | null | typeof UNKNOWN {
 /** Small safe wrappers for other per-device flags. */
 export function getFlag(key: string): string | null {
   try {
-    return window.localStorage.getItem("plainly:" + key);
+    return window.localStorage.getItem("unmuddled:" + key);
   } catch {
     return null;
   }
 }
 export function setFlag(key: string, value: string) {
   try {
-    window.localStorage.setItem("plainly:" + key, value);
+    window.localStorage.setItem("unmuddled:" + key, value);
   } catch {
     /* ignore */
   }

@@ -6,7 +6,7 @@ import { join } from "node:path";
 const dir = join(import.meta.dirname, "..", "content", "drops");
 const existing = readdirSync(dir)
   .filter((f) => f.endsWith(".json"))
-  .map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")) as { number: number; publish_date: string });
+  .map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")) as { number: number; publish_date: string; unit?: string });
 
 const number = Math.max(0, ...existing.map((d) => d.number)) + 1;
 const taken = new Set(existing.map((d) => d.publish_date));
@@ -32,6 +32,9 @@ const drop = {
   publish_date: publish,
   kind: "news",
   headline: TODO,
+  // Same unit as the latest Drop; change it to start a new unit on the Path tab.
+  unit: existing.sort((a, b) => b.number - a.number)[0]?.unit ?? "Getting started",
+  tasks: [],
   whats_new: { body: TODO, source_name: TODO, source_url: "https://example.com/NEEDS-CHECK", source_published: londonToday },
   why_it_matters: { operations: TODO, finance: TODO, people: TODO, marketing: TODO, sales: TODO, projects: TODO, other: TODO },
   try_it: {

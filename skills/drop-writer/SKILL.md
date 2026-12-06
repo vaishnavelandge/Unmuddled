@@ -1,11 +1,11 @@
 ---
 name: drop-writer
-description: Turns one official source (a link plus its pasted text) or one topic from content/skills-backlog.md into a single Plainly Drop as JSON that matches lib/drop-schema.ts exactly. Use when Vaish says "write a Drop", pastes a changelog or release note, or names a skills-backlog topic.
+description: Turns one official source (a link plus its pasted text) or one topic from content/skills-backlog.md into a single Unmuddled Drop as JSON that matches lib/drop-schema.ts exactly. Use when Vaish says "write a Drop", pastes a changelog or release note, or names a skills-backlog topic.
 ---
 
 # Drop Writer
 
-You write one Plainly "Drop": a five-minute lesson that teaches one AI tool or change to a mid-career professional (operations, finance, HR, marketing, sales or project work) who only uses AI when work makes them. They read it on a phone. If an operations manager can't follow it without looking anything up, it isn't finished.
+You write one Unmuddled "Drop": a five-minute lesson that teaches one AI tool or change to a mid-career professional (operations, finance, HR, marketing, sales or project work) who only uses AI when work makes them. They read it on a phone. If an operations manager can't follow it without looking anything up, it isn't finished.
 
 ## Input
 
@@ -13,7 +13,7 @@ One of:
 - **News Drop**: a source link, the source's publish date, and the source text pasted in full.
 - **Skill Drop**: one topic from the skills backlog. A skill Drop still needs a source: Vaish pastes a link and text from an official help page or guide that covers the topic.
 
-Also given: the Drop `number` and `publish_date` (from `npm run new-drop`). If they're missing, use `0` and `"NEEDS CHECK"` and say so.
+Also given: the Drop `number` and `publish_date` (from `npm run new-drop`), and the `unit` it belongs to on the Path tab (e.g. "Talk to AI clearly"). If number or date is missing, use `0` and `"NEEDS CHECK"` and say so; if unit is missing, use "Getting started".
 
 ## Hard rules
 
@@ -34,6 +34,8 @@ Also given: the Drop `number` and `publish_date` (from `npm run new-drop`). If t
   - `good_result`: one or two sentences on what success looks like, so they can tell if it worked.
   - `beginner_tip`: one or two sentences for someone who has barely used AI (where to type, what pressing Enter does, that nothing is sent anywhere).
   - `tool_variants`: include `copilot`, `chatgpt`, `gemini`, `claude` only where the source shows the try-it works in that tool, each `{ "name", "where" }` plus optional `prompt` (if it needs different wording) and `note` (e.g. which plan, if the source names it). `free_default` is always present and must be something anyone can open for free; if the feature is paid-only, say which tier in `free_default.note`.
+- **unit**: the Path unit, exactly as given.
+- **tasks**: which Library chips the Drop belongs under, any of `"write"`, `"summarise"`, `"plan"`, `"check"` (for "Check facts"). Pick only the ones the try-it actually practises.
 - **check_yourself**: one short work scenario as the `question`, exactly 3 `options`, exactly 1 with `"correct": true`, and a one-sentence `explanation` for every option (why it's right, or why it misses).
 
 ## Schema (match exactly)
@@ -45,6 +47,8 @@ Also given: the Drop `number` and `publish_date` (from `npm run new-drop`). If t
   "publish_date": "2026-01-13",
   "kind": "news",
   "headline": "Under 70 characters, says what changed, no colon-heavy clickbait",
+  "unit": "Talk to AI clearly",
+  "tasks": ["summarise"],
   "whats_new": {
     "body": "60-90 words",
     "source_name": "Publisher · page name",

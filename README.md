@@ -1,10 +1,10 @@
-# Plainly — AI, plainly
+# Unmuddled — AI, made clear
 
-**One useful AI thing a day, explained for your job. Read it in five minutes, try it in two.**
+**One small AI thing a day, explained for your job. Read it in five minutes, try it in two.**
 
-Plainly is a phone-installable web app that sends mid-career professionals one "Drop" at a time: a short, checked lesson on one AI tool or change, rewritten for their role and for the tools their employer actually lets them use.
+Unmuddled is a phone-installable web app that sends mid-career professionals one "Drop" at a time: a short, checked lesson on one AI tool or change, rewritten for their role and for the tools their employer actually lets them use.
 
-> `[SCREENSHOT: today's Drop on a phone]` `[SCREENSHOT: onboarding]` `[SCREENSHOT: check-yourself answered]`
+> `[SCREENSHOT: Today in Garden]` `[SCREENSHOT: Today in Arcade]` `[SCREENSHOT: Today in Aurora]` `[SCREENSHOT: Path and Library]`
 
 ## The problem: adoption debt
 
@@ -21,6 +21,18 @@ Three onboarding questions (under a minute) personalise every Drop:
 | Role (6 groups + Other) | Which "Why it matters" variant you see: one real task from your job |
 | Comfort level (3 levels) | Beginners get an extra "First time?" tip in the try-it |
 | Tools work allows | The try-it uses a tool you can open at work (many corporate staff only have Copilot), with a free fallback |
+
+## Why people come back
+
+One app, three looks the reader picks (Garden, Arcade or Aurora), each with its own picture of progress that changes the moment a Drop is finished:
+
+| Theme | Feel | Progress picture |
+| --- | --- | --- |
+| Garden (default) | Calm, alive, quietly premium | A row of plants; each finished Drop grows one |
+| Arcade | Bold, bouncy, playful for adults | A streak flame and an XP bar towards the next level |
+| Aurora | Dark, sleek, glowing | Three rings (Learn, Try, Check) that close as you go |
+
+The same four tabs in every theme: **Today** (progress, one Drop, one "Mark Drop as done" button), **Path** (the current unit as a route), **Library** (an "I want to…" search, task chips and past Drops) and **You** (answers and Look and feel). There are no nagging notifications: an unfinished bed or a half-closed ring does the pulling.
 
 ## How a Drop is made: human in the loop
 
@@ -42,7 +54,7 @@ Every Drop shows its source, the source's publish date and the date a person che
 
 Version 1 is built for me first. Everything it needs can be static:
 
-- **No accounts, no database.** Preferences live in the browser's local storage on the reader's device.
+- **No accounts, no database.** Answers, theme and progress live in the browser's local storage on the reader's device.
 - **No email, no live AI.** Drafting happens on my existing Claude plan; the check-yourself is multiple choice with an explanation for every option, so there's nothing to call at runtime.
 - **No analytics.** Nothing to disclose, nothing to secure.
 - **Free hosting.** `next build` produces plain files (static export) that Vercel Hobby serves for free.
@@ -60,7 +72,7 @@ The constraint is the point: it keeps the whole loop (source → draft → human
 | Checks | GitHub Actions running `check-drops` and its tests on every pull request |
 | Hosting | Vercel Hobby (non-commercial) |
 
-Design: "the morning edition", an editorial front page crossed with a tear-off ticket. Fraunces for headlines, Geist for body text at 17px, Geist Mono for prompts; Ink, Paper and a single Signal accent. See `/styleguide` for every token and its contrast ratio.
+Design: three themes built from one set of tokens in `app/globals.css`, switched by a `data-theme` attribute that's set before first paint so there's no flash. Garden uses Instrument Serif and Inter Tight, Arcade uses Bricolage Grotesque and Inter Tight, Aurora uses Sora and Manrope. Every text colour pair passes WCAG AA in every theme; `/styleguide` shows the ratios.
 
 ## Working on it
 
@@ -79,7 +91,8 @@ Reviewing a Vercel preview: add `?preview` to see a future-dated Drop, and `?rol
 
 - **Email delivery** of each Drop at 7:30am UK time (Resend + React Email), so there's a reason to come back.
 - **Live AI feedback** on a free-text check-yourself answer (needs Gemini's paid tier for UK users).
-- **Streaks and fluency levels**, a "I want to…" tool finder and a skills map.
+- **Progress that follows you** across devices, once there are accounts.
+- **A skills map** across units.
 - **Automated drafting** from official feeds, still landing as a pull request I review.
 
 > `[PLACEHOLDER: architecture diagram of the full version]`
