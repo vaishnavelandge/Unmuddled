@@ -5,6 +5,10 @@
   "kind": "skill",
   "sample": true,
   "headline": "SAMPLE: How to check an AI answer before you use it",
+  "unit": "Talk to AI clearly",
+  "tasks": [
+    "check"
+  ],
   "whats_new": {
     "body": "This is a sample skill Drop. AI chat tools write confidently even when they are wrong, so a quick check is part of using them well. The habit is simple: ask the tool where its answer came from, open that source yourself, and check the one detail you are about to rely on, such as a number, a date or a name. If the tool can't point to a source, treat the answer as a first draft, not a fact.",
     "source_name": "Placeholder source (SAMPLE)",

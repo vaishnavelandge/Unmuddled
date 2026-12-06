@@ -5,6 +5,10 @@
   "kind": "news",
   "sample": true,
   "headline": "SAMPLE: An email tool can now summarise a long thread for you",
+  "unit": "Talk to AI clearly",
+  "tasks": [
+    "summarise"
+  ],
   "whats_new": {
     "body": "This is placeholder text for a sample Drop. Imagine an email tool has added a button that reads a long thread and gives you a short summary: who asked for what, what was decided, and what is still open. You press it, wait a few seconds, and read five lines instead of forty messages. In a real Drop this paragraph says exactly what changed, for whom, and on which plan, using only what the source says.",
     "source_name": "Placeholder source (SAMPLE)",

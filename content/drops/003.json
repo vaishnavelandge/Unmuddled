@@ -5,6 +5,11 @@
   "kind": "news",
   "sample": true,
   "headline": "SAMPLE: A future-dated Drop that stays hidden until its day",
+  "unit": "Talk to AI clearly",
+  "tasks": [
+    "summarise",
+    "write"
+  ],
   "whats_new": {
     "body": "This sample Drop is dated in the future. It is here to test scheduling: the site works out today's date in UK time on your phone and hides any Drop whose publish date hasn't arrived. Once its date comes, it appears on the home page and in the archive without anyone rebuilding the site. In a real Drop this paragraph explains one change in plain English, with a link to the official source and the date it was checked.",
     "source_name": "Placeholder source (SAMPLE)",

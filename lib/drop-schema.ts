@@ -10,6 +10,8 @@ const isoDate = z
 
 export const ROLES = ["operations", "finance", "people", "marketing", "sales", "projects", "other"] as const;
 export const TOOLS = ["copilot", "chatgpt", "gemini", "claude"] as const;
+/** Library task chips */
+export const TASKS = ["write", "summarise", "plan", "check"] as const;
 
 const nonEmpty = z.string().trim().min(1, "can't be empty");
 
@@ -39,6 +41,10 @@ export const dropSchema = z
     // true for the placeholder Drops that ship with the repo
     sample: z.boolean().optional(),
     headline: nonEmpty,
+    // The Path tab groups Drops into units, e.g. "Talk to AI clearly"
+    unit: z.string().trim().min(1).default("Getting started"),
+    // Which Library chips this Drop shows under
+    tasks: z.array(z.enum(TASKS)).default([]),
     whats_new: z.object({
       body: nonEmpty,
       source_name: nonEmpty,
@@ -89,3 +95,4 @@ export const dropSchema = z
 export type Drop = z.infer<typeof dropSchema>;
 export type Role = (typeof ROLES)[number];
 export type Tool = (typeof TOOLS)[number];
+export type Task = (typeof TASKS)[number];

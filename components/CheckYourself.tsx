@@ -1,103 +1,89 @@
 "use client";
-import { useState } from "react";
 import type { Drop } from "@/lib/drop-schema";
-import { CheckedStamp } from "./CheckedStamp";
 
 type Options = Drop["check_yourself"]["options"];
+export type OptionState = "default" | "selected" | "correct" | "wrong" | "other";
 
-export function CheckYourself({ question, options }: { question: string; options: Options }) {
-  const [picked, setPicked] = useState<number | null>(null);
-  const answered = picked !== null;
-  const gotIt = answered && options[picked].correct;
-
+/** Tapping an option locks the answer and shows why each option is right or wrong. */
+export function CheckYourself({
+  question,
+  options,
+  picked,
+  onPick,
+}: {
+  question: string;
+  options: Options;
+  picked: number | undefined;
+  onPick: (i: number) => void;
+}) {
+  const answered = picked !== undefined;
+  const gotIt = answered && options[picked]?.correct;
   return (
     <div>
-      <p className="mb-4 font-medium" id="cy-question">
+      <p id="cy-q" className="mb-2.5 font-semibold">
         {question}
       </p>
-      <ul className="space-y-3" aria-labelledby="cy-question">
+      <ul className="flex flex-col gap-2" aria-labelledby="cy-q">
         {options.map((o, i) => {
-          const isPicked = picked === i;
-          const state = !answered ? "default" : o.correct ? "correct" : isPicked ? "wrong" : "other";
+          const state: OptionState = !answered ? "default" : o.correct ? "correct" : picked === i ? "wrong" : "other";
           return (
             <li key={i}>
-              <OptionButton
-                state={state}
-                letter={String.fromCharCode(65 + i)}
-                text={o.text}
-                disabled={answered}
-                onClick={() => setPicked(i)}
-              />
-              {answered && (
-                <p className={`mt-1.5 pl-11 text-[15px] ${state === "other" ? "text-muted" : "text-ink"}`}>
-                  {o.explanation}
-                </p>
-              )}
+              <AnswerOption state={state} text={o.text} explanation={answered ? o.explanation : undefined} disabled={answered} onClick={() => onPick(i)} />
             </li>
           );
         })}
       </ul>
-      <div role="status" aria-live="polite" className="mt-5 min-h-[2.5rem]">
-        {answered && (
-          <div className="flex items-center gap-4">
-            <CheckedStamp label={gotIt ? "Spot on" : "Now you know"} animate />
-            <p className="text-[15px]">
-              {gotIt ? "Right answer. Read the other two to see why they miss." : "Not quite. The right answer is marked above."}
-            </p>
-          </div>
-        )}
-      </div>
+      <p role="status" aria-live="polite" className="mt-3 min-h-6 text-[14px] font-semibold">
+        {answered && (gotIt ? "Right answer. The other two explain why they miss." : "Not quite. The right answer is highlighted.")}
+      </p>
     </div>
   );
 }
 
-export function OptionButton({
+export function AnswerOption({
   state,
-  letter,
   text,
+  explanation,
   disabled,
   onClick,
 }: {
-  state: "default" | "selected" | "correct" | "wrong" | "other";
-  letter: string;
+  state: OptionState;
   text: string;
+  explanation?: string;
   disabled?: boolean;
   onClick?: () => void;
 }) {
-  const styles = {
-    default: "border-rule bg-card hover:border-ink",
-    selected: "border-cobalt bg-card ring-2 ring-cobalt",
-    correct: "border-ink bg-lime/60",
-    wrong: "border-wrong bg-[#fdecea]",
-    other: "border-rule bg-card opacity-80",
+  const look = {
+    default: "border-line bg-surface hover:border-muted",
+    selected: "border-accent bg-surface",
+    correct: "border-accent bg-soft",
+    wrong: "border-wrong bg-surface",
+    other: "border-line bg-surface",
   }[state];
-  const badge = {
-    default: "bg-paper text-ink",
-    selected: "bg-cobalt text-white",
-    correct: "bg-ink text-lime",
-    wrong: "bg-wrong text-white",
-    other: "bg-paper text-muted",
-  }[state];
-  const srState = { correct: " (correct answer)", wrong: " (your answer, not right)", default: "", selected: "", other: "" }[
-    state
-  ];
+  const sr = { correct: " Correct answer.", wrong: " Your answer, not right.", default: "", selected: "", other: "" }[state];
   return (
     <button
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className={`flex min-h-12 w-full items-start gap-3 rounded-xl border-2 px-3 py-3 text-left transition-colors disabled:cursor-default ${styles}`}
+      aria-pressed={state === "selected" || state === "wrong" || (state === "correct" && disabled) ? true : undefined}
+      className={`w-full rounded-[14px] border-2 px-3.5 py-3 text-left disabled:cursor-default ${look}`}
     >
-      <span
-        className={`mt-0.5 inline-flex size-7 shrink-0 items-center justify-center rounded-full font-mono text-[14px] ${badge}`}
-        aria-hidden="true"
-      >
-        {state === "correct" ? "✓" : state === "wrong" ? "✕" : letter}
+      <span className="flex items-start justify-between gap-3">
+        <span className="block text-[15px] font-semibold">{text}</span>
+        {state === "correct" && (
+          <span className="pop flex size-6 flex-none items-center justify-center rounded-full bg-accent text-[13px] text-accent-ink" aria-hidden="true">
+            ✓
+          </span>
+        )}
+        {state === "wrong" && (
+          <span className="pop flex size-6 flex-none items-center justify-center rounded-full bg-wrong text-[13px] text-bg" aria-hidden="true">
+            ✕
+          </span>
+        )}
       </span>
-      <span>
-        {text}
-        <span className="sr-only">{srState}</span>
-      </span>
+      <span className="sr-only">{sr}</span>
+      {explanation && <span className="mt-1 block text-[13px] leading-snug text-muted">{explanation}</span>}
     </button>
   );
 }

@@ -1,11 +1,6 @@
 import { getAllDrops } from "@/lib/drops";
-import { Home } from "@/components/Home";
-import { PageShell } from "@/components/SiteHeader";
+import { Today } from "@/components/Today";
 
 export default function Page() {
-  return (
-    <PageShell>
-      <Home drops={getAllDrops()} />
-    </PageShell>
-  );
+  return <Today drops={getAllDrops()} />;
 }
