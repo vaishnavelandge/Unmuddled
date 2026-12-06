@@ -32,7 +32,6 @@ FOLDER STRUCTURE
 - public/sw.js — hand-written service worker
 - assets/fonts/ — static TTFs used only for generated icons and Open Graph images
 
-<!-- BEGIN:nextjs-agent-rules -->
 
 Next.js 16 notes for agents live in AGENTS.md (written by `next dev`):
 
