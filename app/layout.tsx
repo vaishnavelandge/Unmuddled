@@ -1,12 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Geist, Geist_Mono } from "next/font/google";
-import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { Bricolage_Grotesque, Instrument_Serif, Inter_Tight, Manrope, Sora } from "next/font/google";
+import { AppShell } from "@/components/AppShell";
 import { PwaClient } from "@/components/PwaClient";
+import { THEME_BOOT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], weight: ["600"] });
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+// Garden (the default theme) fonts load first; the other themes' fonts load only when used.
+const instrument = Instrument_Serif({ variable: "--font-instrument", subsets: ["latin"], weight: "400" });
+const interTight = Inter_Tight({ variable: "--font-inter-tight", subsets: ["latin"] });
+const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], weight: "800", preload: false });
+const sora = Sora({ variable: "--font-sora", subsets: ["latin"], weight: "600", preload: false });
+const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], preload: false });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
   ? process.env.NEXT_PUBLIC_SITE_URL
@@ -16,35 +20,29 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Plainly: AI, plainly", template: "%s · Plainly" },
-  description: "One useful AI thing a day, explained for your job. Read it in five minutes and try it in two.",
-  applicationName: "Plainly",
-  appleWebApp: { capable: true, title: "Plainly", statusBarStyle: "default" },
+  title: { default: "Unmuddled: AI, made clear", template: "%s · Unmuddled" },
+  description: "One small AI thing a day, explained for your job. Five minutes, on your phone.",
+  applicationName: "Unmuddled",
+  appleWebApp: { capable: true, title: "Unmuddled", statusBarStyle: "default" },
   icons: {
     icon: [{ url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" }],
     apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
   },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#14161F",
-  width: "device-width",
-  initialScale: 1,
-};
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
+
+const fontVars = [instrument, interTight, bricolage, sora, manrope].map((f) => f.variable).join(" ");
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className={`${fraunces.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}>
-      <body className="flex min-h-dvh flex-col">
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-ink focus:px-3 focus:py-2 focus:text-paper"
-        >
-          Skip to content
-        </a>
-        <SiteHeader />
-        {children}
-        <SiteFooter />
+    <html lang="en-GB" data-theme="garden" className={`${fontVars} antialiased`} suppressHydrationWarning>
+      <head>
+        <meta name="theme-color" id="theme-color" content="#F3F6F2" />
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
+      </head>
+      <body>
+        <AppShell>{children}</AppShell>
         <PwaClient />
       </body>
     </html>
