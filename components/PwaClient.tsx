@@ -24,8 +24,8 @@ export function PwaClient() {
     // Count visits (once per browser session), not page views.
     let visits = Number(getFlag("visits") ?? "0");
     try {
-      if (!sessionStorage.getItem("plainly:counted")) {
-        sessionStorage.setItem("plainly:counted", "1");
+      if (!sessionStorage.getItem("unmuddled:counted")) {
+        sessionStorage.setItem("unmuddled:counted", "1");
         visits += 1;
         setFlag("visits", String(visits));
       }
@@ -65,27 +65,27 @@ export function PwaClient() {
 
   return (
     <aside
-      aria-label="Add Plainly to your home screen"
-      className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-[520px] rounded-2xl bg-ink p-5 text-paper shadow-2xl"
+      aria-label="Add Unmuddled to your home screen"
+      className="card fixed inset-x-3 bottom-24 z-40 mx-auto max-w-[520px] p-5 shadow-2xl"
     >
       <div className="flex items-start justify-between gap-3">
-        <p className="font-display text-xl font-semibold">Add Plainly to your home screen</p>
-        <button type="button" onClick={dismiss} className="-mt-1 -mr-1 size-10 shrink-0 rounded-lg text-2xl leading-none hover:bg-white/10" aria-label="Dismiss">
+        <p className="display text-[22px] leading-tight">Add Unmuddled to your home screen</p>
+        <button type="button" onClick={dismiss} className="-mt-1 -mr-1 size-10 shrink-0 rounded-lg text-2xl leading-none hover:bg-soft" aria-label="Dismiss">
           ×
         </button>
       </div>
       {mode === "ios" ? (
-        <ol className="mt-2 list-decimal space-y-1 pl-5 text-[15px] text-paper/90">
+        <ol className="mt-2 list-decimal space-y-1 pl-5 text-[15px] text-muted">
           <li>Tap the Share button in Safari (the square with an arrow).</li>
           <li>Scroll down and tap &ldquo;Add to Home Screen&rdquo;.</li>
           <li>Tap &ldquo;Add&rdquo;.</li>
         </ol>
       ) : (
         <>
-          <p className="mt-1 text-[15px] text-paper/90">It opens like an app and works without signal.</p>
+          <p className="mt-1 text-[15px] text-muted">It opens like an app and works without signal.</p>
           <button
             type="button"
-            className="mt-4 min-h-12 rounded-xl bg-signal px-6 font-medium text-ink"
+            className="btn-primary mt-4"
             onClick={async () => {
               if (!promptEvent) return;
               await promptEvent.prompt();

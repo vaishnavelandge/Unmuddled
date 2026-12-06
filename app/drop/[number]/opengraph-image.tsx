@@ -2,9 +2,9 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getAllDrops, getDrop } from "@/lib/drops";
-import { dropNo, shortDate } from "@/lib/dates";
+import { dropNo } from "@/lib/dates";
 
-export const alt = "A Plainly Drop";
+export const alt = "An Unmuddled Drop";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -13,34 +13,44 @@ export function generateStaticParams() {
 }
 
 const fonts = Promise.all([
-  readFile(join(process.cwd(), "assets/fonts/Fraunces-600.ttf")),
-  readFile(join(process.cwd(), "assets/fonts/Geist-500.ttf")),
+  readFile(join(process.cwd(), "assets/fonts/InstrumentSerif-400.ttf")),
+  readFile(join(process.cwd(), "assets/fonts/InterTight-600.ttf")),
 ]);
 
+// Share card in the Garden theme: mist background, forest green, a row of plants.
 export default async function Image({ params }: { params: Promise<{ number: string }> }) {
   const drop = getDrop(Number((await params).number));
-  const [fraunces, geist] = await fonts;
-  const headline = drop?.headline ?? "One useful AI thing a day";
+  const [serif, sans] = await fonts;
+  const headline = drop?.headline ?? "One small AI thing a day";
+  const plant = (top: number, bloom: string) => (
+    <svg width="64" height="96" viewBox="0 0 48 70">
+      <path d={`M24 60 V${top}`} stroke="#2F6B4F" strokeWidth="3" strokeLinecap="round" fill="none" />
+      <ellipse cx="16" cy={top + 16} rx="9" ry="4.5" fill="#4F8A66" transform={`rotate(-28 16 ${top + 16})`} />
+      <ellipse cx="32" cy={top + 24} rx="9" ry="4.5" fill="#6FA67F" transform={`rotate(28 32 ${top + 24})`} />
+      <circle cx="24" cy={top} r="4.5" fill={bloom} />
+      <ellipse cx="24" cy="62" rx="18" ry="5" fill="#C9B89A" />
+    </svg>
+  );
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: "#F4F6FA", padding: 64, fontFamily: "Fraunces", color: "#14161F" }}>
-        <div style={{ display: "flex", alignItems: "center", fontSize: 64 }}>
-          <span>Drop</span>
-          <span style={{ background: "#FF4F1F", borderRadius: 12, padding: "0 16px 6px", margin: "0 20px" }}>
-            {drop ? dropNo(drop.number) : "—"}
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: "#F3F6F2", padding: 64, color: "#12241D", fontFamily: "Inter Tight" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <span style={{ fontFamily: "Instrument Serif", fontSize: 56 }}>Unmuddled</span>
+          <span style={{ fontSize: 26, letterSpacing: 2, textTransform: "uppercase", color: "#2F6B4F" }}>
+            Drop {drop ? dropNo(drop.number) : ""} · {drop?.kind === "news" ? "News" : "Skill"}
           </span>
-          <span style={{ color: "#545A6B" }}>· {drop ? shortDate(drop.publish_date) : ""}</span>
         </div>
-        <div style={{ display: "flex", flex: 1, alignItems: "center", fontSize: headline.length > 70 ? 56 : 68, lineHeight: 1.1, maxWidth: 1000 }}>
+        <div style={{ display: "flex", flex: 1, alignItems: "center", fontFamily: "Instrument Serif", fontSize: headline.length > 60 ? 76 : 90, lineHeight: 1.05, maxWidth: 1040 }}>
           {headline}
         </div>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", borderTop: "4px dashed #D9DDE6", paddingTop: 28, fontFamily: "Geist", fontSize: 26, letterSpacing: 2, textTransform: "uppercase" }}>
-          <span style={{ display: "flex", alignItems: "center" }}>
-            <span style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 48, height: 48, background: "#FF4F1F", borderRadius: 8, fontFamily: "Fraunces", fontSize: 34, marginRight: 16, letterSpacing: 0 }}>P</span>
-            Plainly · AI, plainly
-          </span>
-          <span style={{ display: "flex", background: "#14161F", color: "#C6F432", padding: "8px 16px", borderRadius: 8, transform: "rotate(-4deg)" }}>
-            5 minutes
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
+          <div style={{ display: "flex", gap: 12 }}>
+            {plant(22, "#F2C94C")}
+            {plant(14, "#FF7A59")}
+            {plant(28, "#F2C94C")}
+          </div>
+          <span style={{ display: "flex", background: "#12241D", color: "#F3F6F2", padding: "10px 18px", borderRadius: 12, fontSize: 26, transform: "rotate(-3deg)" }}>
+            5 minutes, on your phone
           </span>
         </div>
       </div>
@@ -48,8 +58,8 @@ export default async function Image({ params }: { params: Promise<{ number: stri
     {
       ...size,
       fonts: [
-        { name: "Fraunces", data: fraunces, style: "normal", weight: 600 },
-        { name: "Geist", data: geist, style: "normal", weight: 500 },
+        { name: "Instrument Serif", data: serif, style: "normal", weight: 400 },
+        { name: "Inter Tight", data: sans, style: "normal", weight: 600 },
       ],
     },
   );

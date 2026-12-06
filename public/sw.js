@@ -1,10 +1,10 @@
-// Plainly service worker (hand-written, no library).
+// Unmuddled service worker (hand-written, no library).
 // - Pages: network first, falling back to the cached copy when offline.
 // - Hashed build files (/_next/static) and icons: cache first, they never change.
 // - On install and on visits, pre-caches the app shell and the 7 most recent published Drops,
 //   including the scripts and styles those pages need, so they open in airplane mode.
-const CACHE = "plainly-v1";
-const SHELL = ["/", "/archive/", "/settings/", "/onboarding/", "/how-drops-are-made/", "/manifest.webmanifest", "/icons/icon-192.png"];
+const CACHE = "unmuddled-v1";
+const SHELL = ["/", "/path/", "/library/", "/you/", "/onboarding/", "/how-drops-are-made/", "/manifest.webmanifest", "/icons/icon-192.png"];
 const RECENT = 7;
 
 function londonToday() {
