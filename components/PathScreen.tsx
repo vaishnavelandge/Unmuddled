@@ -26,7 +26,7 @@ export function PathScreen({ drops }: { drops: DropSummary[] }) {
 
   return (
     <>
-      <h1 className="display mb-1 text-[34px] leading-tight">Your path</h1>
+      <h1 className="display mb-1 text-[34px]">Your path</h1>
       <p className="mb-5 text-[15px] text-muted">
         Unit {unitNo} · {current.unit}
       </p>

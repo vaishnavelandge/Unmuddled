@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "How Drops are made" };
 export default function Page() {
   return (
     <article>
-      <h1 className="display text-[34px] leading-tight">How Drops are made</h1>
+      <h1 className="display text-[34px]">How Drops are made</h1>
       <p className="stamp mt-3">Placeholder · to be written</p>
       <div className="mt-5 space-y-4">
         <p>[PLACEHOLDER] Where Drops come from: official product blogs, release notes and changelogs only.</p>

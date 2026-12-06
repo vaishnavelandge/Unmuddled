@@ -8,7 +8,7 @@ const choice =
 export function RoleField({ value, onChange }: { value: Role | null; onChange: (r: Role) => void }) {
   return (
     <fieldset>
-      <legend tabIndex={-1} className="display mb-4 text-[28px] leading-tight">What kind of work do you do?</legend>
+      <legend tabIndex={-1} className="display mb-4 text-[28px]">What kind of work do you do?</legend>
       <div className="grid gap-2.5">
         {ROLES.map((r) => (
           <label key={r} className={choice}>
@@ -24,7 +24,7 @@ export function RoleField({ value, onChange }: { value: Role | null; onChange: (
 export function ComfortField({ value, onChange }: { value: Comfort | null; onChange: (c: Comfort) => void }) {
   return (
     <fieldset>
-      <legend tabIndex={-1} className="display mb-4 text-[28px] leading-tight">How much have you used AI so far?</legend>
+      <legend tabIndex={-1} className="display mb-4 text-[28px]">How much have you used AI so far?</legend>
       <div className="grid gap-2.5">
         {([1, 2, 3] as Comfort[]).map((c) => (
           <label key={c} className={choice}>
@@ -43,7 +43,7 @@ export function ToolsField({ value, onChange }: { value: Tool[]; onChange: (t: T
   const toggle = (t: Tool) => onChange(value.includes(t) ? value.filter((x) => x !== t) : [...value, t]);
   return (
     <fieldset>
-      <legend tabIndex={-1} className="display mb-1 text-[28px] leading-tight">Which AI tools does your work let you use?</legend>
+      <legend tabIndex={-1} className="display mb-1 text-[28px]">Which AI tools does your work let you use?</legend>
       <p className="mb-4 text-[15px] text-muted">Pick all that apply. Try-its will use a tool you can actually open.</p>
       <div className="grid gap-2.5">
         {TOOLS.map((t) => (

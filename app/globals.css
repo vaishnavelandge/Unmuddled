@@ -21,12 +21,14 @@
   --wrong: #c23b3b;
   --nav-bg: #ffffff;
   --radius: 22px;
-  --btn-shadow: none;
-  --btn-shadow-pressed: none;
-  --font-display: var(--font-instrument), Georgia, serif;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
-  --font-body: var(--font-inter-tight), system-ui, sans-serif;
+  --btn-shadow: 4px 4px 0 #12241d;
+  --btn-shadow-pressed: 0 0 0 #12241d;
+  --btn-press: translate(4px, 4px);
+  --lift-shadow: 6px 6px 0 #12241d;
+  --hl: #f2c94c;
+  --display-weight: 800;
+  --display-wdth: 100;
+  --display-tracking: -0.035em;
   color-scheme: light;
 }
 
@@ -47,10 +49,12 @@
   --radius: 18px;
   --btn-shadow: 0 4px 0 #3a22c9;
   --btn-shadow-pressed: 0 1px 0 #3a22c9;
-  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --btn-press: translateY(3px);
+  --lift-shadow: 6px 6px 0 #5b3df5;
+  --hl: #3ddc97;
   --display-weight: 800;
-  --display-tracking: -0.02em;
-  --font-body: var(--font-inter-tight), system-ui, sans-serif;
+  --display-wdth: 75;
+  --display-tracking: -0.01em;
   color-scheme: light;
 }
 
@@ -71,11 +75,22 @@
   --radius: 20px;
   --btn-shadow: 0 0 24px rgba(45, 226, 195, 0.35);
   --btn-shadow-pressed: 0 0 12px rgba(45, 226, 195, 0.35);
-  --font-display: var(--font-sora), system-ui, sans-serif;
+  --btn-press: translateY(2px);
+  --lift-shadow: 6px 6px 0 #2de2c3;
+  --hl: rgba(167, 139, 250, 0.55);
   --display-weight: 600;
-  --display-tracking: -0.02em;
-  --font-body: var(--font-manrope), system-ui, sans-serif;
+  --display-wdth: 100;
+  --display-tracking: -0.03em;
   color-scheme: dark;
+}
+
+/* One type system for every theme (from First 90): Bricolage display, Instrument Sans body,
+   JetBrains Mono labels, Caveat for handwritten marks. Themes only tune the axes above. */
+:root {
+  --font-display: var(--font-bricolage), "Arial Black", sans-serif;
+  --font-body: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-label: var(--font-jetbrains), ui-monospace, monospace;
+  --font-hand: var(--font-caveat), cursive;
 }
 
 @theme inline {
@@ -95,6 +110,8 @@
   --radius-theme: var(--radius);
   --font-display: var(--font-display);
   --font-sans: var(--font-body);
+  --font-mono: var(--font-label);
+  --font-hand: var(--font-hand);
 }
 
 html {
@@ -107,8 +124,8 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 1.5;
+  font-size: 16.5px;
+  line-height: 1.55;
   transition:
     background-color 0.3s,
     color 0.3s;
@@ -126,26 +143,120 @@ body {
 }
 
 @layer components {
-  /* Headings in the theme's display face */
+  /* Headings: Bricolage Grotesque, tuned per theme (weight, width, tracking) */
   .display {
     font-family: var(--font-display);
     font-weight: var(--display-weight);
+    font-variation-settings: "wdth" var(--display-wdth);
     letter-spacing: var(--display-tracking);
+    line-height: 0.98;
+    text-wrap: balance;
   }
 
-  /* Small caps-style step labels: "01 · WHAT IT IS" */
-  .step-label {
+  /* Mono labels: "01 · WHAT IT IS" */
+  .step-label,
+  .label {
+    font-family: var(--font-label);
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--muted);
+  }
+
+  /* Handwritten marks */
+  .hand {
+    font-family: var(--font-hand);
+    font-weight: 600;
+  }
+
+  /* Big outlined step numbers that fill in once you've done that step */
+  .numeral {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-variation-settings: "wdth" 100;
+    font-size: 44px;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--ink);
+    transition:
+      color 0.35s,
+      -webkit-text-stroke-color 0.35s,
+      transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+  }
+  .numeral[data-done="true"] {
+    color: var(--accent);
+    -webkit-text-stroke-color: var(--accent);
+    transform: rotate(-4deg);
+  }
+
+  /* Highlighter band behind a few words. It sweeps in once on load. */
+  .hl {
+    background-image: linear-gradient(transparent 52%, var(--hl) 52%, var(--hl) 92%, transparent 92%);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 0 0.08em;
+    margin: 0 -0.04em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    animation: hl-sweep 0.7s 0.25s cubic-bezier(0.4, 0.1, 0.2, 1) both;
+  }
+
+  /* Wordmark: "muddled" letters sit askew, and straighten when you point at them */
+  .wordmark span {
+    display: inline-block;
+    transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+  }
+  .wordmark span:nth-child(3) {
+    transform: rotate(-7deg) translateY(1px);
+  }
+  .wordmark span:nth-child(4) {
+    transform: rotate(6deg) translateY(-2px);
+  }
+  .wordmark span:nth-child(5) {
+    transform: rotate(-4deg) translateY(2px);
+  }
+  .wordmark span:nth-child(6) {
+    transform: rotate(9deg);
+  }
+  .wordmark span:nth-child(7) {
+    transform: rotate(-5deg) translateY(-1px);
+  }
+  .wordmark span:nth-child(8) {
+    transform: rotate(4deg) translateY(2px);
+  }
+  .wordmark span:nth-child(9) {
+    transform: rotate(-8deg);
+  }
+  .wordmark:hover span,
+  .wordmark:focus-visible span {
+    transform: none;
   }
 
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
+  }
+
+  /* Tappable cards lift off the page with a hard offset shadow */
+  .lift {
+    transition:
+      transform 0.16s ease,
+      box-shadow 0.16s ease,
+      border-color 0.16s;
+  }
+  .lift:hover,
+  .lift:focus-visible {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--lift-shadow);
+    border-color: var(--ink);
+  }
+  .lift:active {
+    transform: none;
+    box-shadow: none;
   }
 
   /* The one primary action on a screen */
@@ -159,15 +270,18 @@ body {
     border-radius: var(--radius);
     background: var(--accent);
     color: var(--accent-ink);
+    font-family: var(--font-display);
+    font-variation-settings: "wdth" var(--display-wdth);
     font-weight: 700;
-    font-size: 16px;
+    font-size: 18px;
+    letter-spacing: -0.01em;
     box-shadow: var(--btn-shadow);
     transition:
       transform 0.12s,
       box-shadow 0.12s;
   }
   .btn-primary:active {
-    transform: translateY(3px);
+    transform: var(--btn-press);
     box-shadow: var(--btn-shadow-pressed);
   }
   .btn-primary:disabled {
@@ -184,43 +298,104 @@ body {
     min-height: 44px;
     padding: 0 16px;
     border-radius: 999px;
-    border: 1px solid var(--line);
+    border: 1.5px solid var(--ink);
     background: var(--surface);
     color: var(--ink);
-    font-weight: 600;
-    font-size: 14px;
+    font-family: var(--font-label);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition:
+      transform 0.12s,
+      box-shadow 0.12s;
+  }
+  .btn-secondary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .btn-secondary:active {
+    transform: none;
+    box-shadow: none;
   }
 
   .link {
     color: var(--accent-text);
     text-decoration: underline;
+    text-decoration-thickness: 1.5px;
     text-underline-offset: 3px;
     font-weight: 600;
+    transition: text-decoration-thickness 0.15s;
+  }
+  .link:hover {
+    text-decoration-thickness: 3px;
   }
 
   .chip {
     display: inline-flex;
     align-items: center;
-    min-height: 36px;
+    min-height: 40px;
     padding: 0 14px;
     border-radius: 999px;
+    border: 1.5px solid transparent;
     background: var(--soft);
     color: var(--ink);
     font-size: 14px;
     font-weight: 600;
+    transition:
+      transform 0.12s,
+      box-shadow 0.12s,
+      border-color 0.12s;
+  }
+  .chip:hover {
+    border-color: var(--ink);
+    transform: translate(-2px, -2px);
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--bg);
   }
 
-  /* "Checked by Vaish" stamp: ink on bg, tilted */
+  /* "Checked by Vaish": handwritten, ink on bg, thumped on like a rubber stamp */
   .stamp {
     display: inline-block;
-    padding: 5px 10px;
+    padding: 1px 12px 3px;
     border-radius: 8px;
     background: var(--ink);
     color: var(--bg);
-    font-size: 12px;
-    font-weight: 700;
+    font-family: var(--font-hand);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
     transform: rotate(-3deg);
     white-space: nowrap;
+    animation: stamp 0.45s 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+  }
+
+  /* Blinking block caret, as in a terminal */
+  .caret::after {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 1.05em;
+    margin-left: 2px;
+    vertical-align: -0.18em;
+    background: var(--accent);
+    animation: blink 1s steps(1) infinite;
+  }
+
+  /* Slides up the first time it scrolls into view */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.55s ease,
+      transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .reveal.is-in {
+    opacity: 1;
+    transform: none;
   }
 
   .pop {
@@ -242,7 +417,43 @@ body {
   }
 }
 
+@keyframes hl-sweep {
+  from {
+    background-size: 0% 100%;
+  }
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+@keyframes stamp {
+  0% {
+    transform: rotate(-14deg) scale(1.7);
+    opacity: 0;
+  }
+  60% {
+    transform: rotate(-2deg) scale(0.95);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(-3deg) scale(1);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .wordmark span {
+    transform: none !important;
+  }
   *,
   *::before,
   *::after {

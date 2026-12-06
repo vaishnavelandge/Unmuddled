@@ -69,7 +69,7 @@ export function PwaClient() {
       className="card fixed inset-x-3 bottom-24 z-40 mx-auto max-w-[520px] p-5 shadow-2xl"
     >
       <div className="flex items-start justify-between gap-3">
-        <p className="display text-[22px] leading-tight">Add Unmuddled to your home screen</p>
+        <p className="display text-[22px]">Add Unmuddled to your home screen</p>
         <button type="button" onClick={dismiss} className="-mt-1 -mr-1 size-10 shrink-0 rounded-lg text-2xl leading-none hover:bg-soft" aria-label="Dismiss">
           ×
         </button>

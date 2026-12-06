@@ -51,7 +51,7 @@ export default function Page() {
   return (
     <>
       <div className="mb-6 flex items-center justify-between gap-4">
-        <h1 className="display text-[34px] leading-tight">Style guide</h1>
+        <h1 className="display text-[34px]">Style guide</h1>
         <ThemeSwitch />
       </div>
       <p className="mb-6 text-muted">

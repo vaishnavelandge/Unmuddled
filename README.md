@@ -72,7 +72,7 @@ The constraint is the point: it keeps the whole loop (source → draft → human
 | Checks | GitHub Actions running `check-drops` and its tests on every pull request |
 | Hosting | Vercel Hobby (non-commercial) |
 
-Design: three themes built from one set of tokens in `app/globals.css`, switched by a `data-theme` attribute that's set before first paint so there's no flash. Garden uses Instrument Serif and Inter Tight, Arcade uses Bricolage Grotesque and Inter Tight, Aurora uses Sora and Manrope. Every text colour pair passes WCAG AA in every theme; `/styleguide` shows the ratios.
+Design: three themes built from one set of tokens in `app/globals.css`, switched by a `data-theme` attribute that's set before first paint so there's no flash. All three share one type system (Bricolage Grotesque, Instrument Sans, JetBrains Mono and Caveat); each theme tunes Bricolage's weight and width rather than swapping typefaces. Every text colour pair passes WCAG AA in every theme; `/styleguide` shows the ratios.
 
 ## Working on it
 

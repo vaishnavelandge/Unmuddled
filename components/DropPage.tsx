@@ -48,7 +48,7 @@ export function DropPage({ drop }: { drop: Drop }) {
     return (
       <>
         <p className="text-[14px] text-muted">Drop {dropNo(drop.number)}</p>
-        <h1 className="display mt-1 text-[34px] leading-tight">This Drop isn&rsquo;t out yet.</h1>
+        <h1 className="display mt-1 text-[34px]">This Drop isn&rsquo;t out yet.</h1>
         <p className="mt-2">It comes out on {shortDate(drop.publish_date)}.</p>
         <Link href="/" className="link mt-5 inline-block">
           Go to today&rsquo;s Drop

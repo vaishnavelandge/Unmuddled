@@ -65,7 +65,7 @@ function Arcade({ streak, level, xp }: { streak: number; level: number; xp: numb
         </svg>
       </div>
       <div className="flex-1">
-        <p className="display text-[20px] leading-tight">{streak ? `${streak}-day streak` : "Start a streak today"}</p>
+        <p className="display text-[20px]">{streak ? `${streak}-day streak` : "Start a streak today"}</p>
         <p className="mt-0.5 mb-2 text-[13px] text-muted">
           Level {level} · {xp} / {XP.perLevel} XP
         </p>

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { useReveal } from "@/lib/use-reveal";
 import type { Drop } from "@/lib/drop-schema";
 import { dropNo, longDate, shortDate } from "@/lib/dates";
 import { allVariants, pickVariant } from "@/lib/personalise";
@@ -8,12 +9,19 @@ import { markAnswered, markCopied, markLearned, type DropProgress } from "@/lib/
 import { PromptBlock } from "./PromptBlock";
 import { CheckYourself } from "./CheckYourself";
 
-function Step({ n, label, children }: { n: string; label: string; children: React.ReactNode }) {
+function Step({ n, label, done, children }: { n: string; label: string; done: boolean; children: React.ReactNode }) {
+  const ref = useReveal<HTMLElement>();
   return (
-    <section aria-label={label} className="border-t border-dashed border-line px-[18px] py-3.5">
-      <h3 className="step-label mb-1.5">
-        {n} · {label}
-      </h3>
+    <section ref={ref} aria-label={label} className="border-t border-dashed border-line px-[18px] pt-4 pb-4">
+      <div className="mb-2.5 flex items-end gap-3">
+        <span aria-hidden="true" className="numeral" data-done={done}>
+          {n}
+        </span>
+        <h3 className="step-label pb-0.5">
+          {label}
+          {done && <span className="sr-only"> (done)</span>}
+        </h3>
+      </div>
       {children}
     </section>
   );
@@ -55,21 +63,21 @@ export function DropCard({
       )}
       <div className="px-[18px] pt-[18px] pb-3.5">
         <div className="flex items-center justify-between gap-3">
-          <span className="text-[12px] font-bold tracking-[.08em] text-accent-text uppercase">
+          <span className="label !text-accent-text">
             Drop {dropNo(drop.number)} · {drop.kind === "news" ? "News" : "Skill"}
             <span className="sr-only">, {shortDate(drop.publish_date)}</span>
           </span>
-          <span className="rounded-full bg-soft px-2.5 py-1 text-[12px] font-semibold">5 min</span>
+          <span className="rounded-full border-[1.5px] border-ink px-2.5 py-0.5 font-mono text-[12px] font-medium">5 MIN</span>
         </div>
         {drop.sample && (
           <p className="mt-2 inline-block rounded-md bg-ink px-2 py-0.5 text-[11px] font-bold tracking-wide text-bg uppercase">
             Sample · placeholder content
           </p>
         )}
-        <H className="display mt-2.5 text-[26px] leading-[1.12]">{drop.headline}</H>
+        <H className="display mt-3 text-[30px] !leading-[1.02]">{drop.headline}</H>
       </div>
 
-      <Step n="01" label="What it is">
+      <Step n="01" label="What it is" done={!!progress?.learned}>
         <p>{wn.body}</p>
         <p className="mt-2 text-[13px] text-muted">
           Source:{" "}
@@ -81,11 +89,11 @@ export function DropCard({
         </p>
       </Step>
 
-      <Step n="02" label={`Why it matters ${roleLabel(prefs.role)}`}>
+      <Step n="02" label={`Why it matters ${roleLabel(prefs.role)}`} done={!!progress?.learned}>
         <p>{drop.why_it_matters[prefs.role]}</p>
       </Step>
 
-      <Step n="03" label={`Try it ${current.key === "free_default" ? "yourself" : `in ${current.variant.name.replace("Microsoft ", "")}`}`}>
+      <Step n="03" label={`Try it ${current.key === "free_default" ? "yourself" : `in ${current.variant.name.replace("Microsoft ", "")}`}`} done={!!progress?.copied}>
         {variants.length > 1 && (
           <div role="group" aria-label="Choose the tool you'll use" className="mb-3 flex flex-wrap gap-1.5">
             {variants.map((v) => (
@@ -94,7 +102,7 @@ export function DropCard({
                 type="button"
                 aria-pressed={v.key === toolKey}
                 onClick={() => setToolKey(v.key)}
-                className={`min-h-9 rounded-full px-3 text-[13px] font-semibold ${v.key === toolKey ? "bg-ink text-bg" : "bg-soft text-ink"}`}
+                className="chip !min-h-9 !px-3 !text-[13px]"
               >
                 {v.variant.name.replace("Microsoft ", "")}
               </button>
@@ -107,7 +115,7 @@ export function DropCard({
         </p>
         {prefs.comfort === 1 && (
           <p className="mb-3 rounded-[14px] border border-line px-3.5 py-2.5 text-[14px]">
-            <span className="font-bold text-accent-text">First time? </span>
+            <span className="hand mb-0.5 block text-[22px] leading-none text-accent-text">First time?</span>
             {drop.try_it.beginner_tip}
           </p>
         )}
@@ -123,7 +131,7 @@ export function DropCard({
         </p>
       </Step>
 
-      <Step n="04" label="Check yourself">
+      <Step n="04" label="Check yourself" done={progress?.picked !== undefined}>
         <CheckYourself
           question={drop.check_yourself.question}
           options={drop.check_yourself.options}
@@ -133,7 +141,7 @@ export function DropCard({
       </Step>
 
       <div className="flex flex-wrap items-center justify-between gap-3 bg-soft px-[18px] py-3">
-        <span className="text-[12px] text-muted">{named.length ? `Works in ${listAnd(named)}` : "Works in any AI chat tool"}</span>
+        <span className="font-mono text-[11px] tracking-[.04em] text-muted uppercase">{named.length ? `Works in ${listAnd(named)}` : "Works in any AI chat tool"}</span>
         {drop.checked_on && drop.checked_by ? (
           <span className="stamp">
             Checked by {drop.checked_by} · {shortDate(drop.checked_on).replace(/^\w+ /, "")}

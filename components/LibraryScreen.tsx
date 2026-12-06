@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { TASKS, type Task } from "@/lib/drop-schema";
 import { dropNo, publishedDrops } from "@/lib/dates";
 import { useProgress } from "@/lib/progress";
@@ -25,31 +25,72 @@ function search(drops: DropSummary[], q: string) {
     .map((x) => x.d);
 }
 
+const EXAMPLES = ["summarise a long report", "write a polite no", "plan next week", "check a claim", "tidy my meeting notes"];
+
+/** Types example searches into the empty box, one letter at a time, with a blinking caret. */
+function useTypewriter(active: boolean) {
+  const [text, setText] = useState(EXAMPLES[0]);
+  useEffect(() => {
+    if (!active || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let i = 0;
+    let n = EXAMPLES[0].length;
+    let deleting = true;
+    const id = setInterval(() => {
+      const word = EXAMPLES[i];
+      if (deleting) {
+        n -= 1;
+        if (n <= 0) {
+          deleting = false;
+          i = (i + 1) % EXAMPLES.length;
+          n = 0;
+        }
+      } else {
+        n += 1;
+        if (n >= EXAMPLES[i].length + 14) deleting = true; // hold the full phrase for a beat
+      }
+      setText((deleting ? word : EXAMPLES[i]).slice(0, Math.max(0, Math.min(n, EXAMPLES[i].length))));
+    }, 70);
+    return () => clearInterval(id);
+  }, [active]);
+  return text;
+}
+
 export function LibraryScreen({ drops }: { drops: DropSummary[] }) {
   const today = useToday();
   const progress = useProgress();
   const [q, setQ] = useState("");
   const [task, setTask] = useState<Task | null>(null);
+  const [focused, setFocused] = useState(false);
+  const hint = useTypewriter(!q && !focused);
 
   const out = today ? publishedDrops(drops, today) : [];
   const filtered = search(task ? out.filter((d) => d.tasks.includes(task)) : out, q);
 
   return (
     <>
-      <h1 className="display mb-3.5 text-[34px] leading-tight">Library</h1>
+      <h1 className="display mb-4 text-[42px]">Library</h1>
       <form role="search" onSubmit={(e) => e.preventDefault()}>
-        <label htmlFor="find" className="mb-1.5 block text-[13px] font-semibold">
+        <label htmlFor="find" className="hand mb-1 block text-[24px] leading-none">
           I want to…
         </label>
+        <div className="relative">
         <input
           id="find"
           type="search"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="summarise a long report"
+          onFocus={() => setFocused(true)}
+          onBlur={() => setFocused(false)}
+          placeholder={focused ? EXAMPLES[0] : ""}
           autoComplete="off"
-          className="min-h-12 w-full rounded-[14px] border border-line bg-surface px-4 text-[16px] text-ink placeholder:text-muted"
+          className="min-h-13 w-full rounded-[14px] border-[1.5px] border-ink bg-surface px-4 text-[17px] text-ink caret-accent placeholder:text-muted focus-visible:shadow-[4px_4px_0_var(--ink)] focus-visible:outline-none"
         />
+        {!q && !focused && (
+          <span aria-hidden="true" className="caret pointer-events-none absolute inset-y-0 left-4 flex items-center text-[17px] text-muted">
+            {hint}
+          </span>
+        )}
+        </div>
       </form>
       <div role="group" aria-label="Filter by task" className="mt-3 mb-5 flex flex-wrap gap-2">
         {TASKS.map((t) => (
@@ -58,7 +99,7 @@ export function LibraryScreen({ drops }: { drops: DropSummary[] }) {
             type="button"
             aria-pressed={task === t}
             onClick={() => setTask(task === t ? null : t)}
-            className={`chip ${task === t ? "!bg-ink !text-bg" : ""}`}
+            className="chip"
           >
             {TASK_LABELS[t]}
           </button>
@@ -86,15 +127,15 @@ export function LibraryScreen({ drops }: { drops: DropSummary[] }) {
                 const done = !!progress?.[d.number]?.doneOn;
                 return (
                   <li key={d.number}>
-                    <Link href={`/drop/${d.number}/`} className="card flex items-center gap-3.5 !rounded-2xl p-3.5 hover:border-muted">
+                    <Link href={`/drop/${d.number}/`} className="card lift flex items-center gap-3.5 !rounded-2xl p-3.5">
                       <span
-                        className={`flex size-11 flex-none items-center justify-center rounded-xl text-[14px] font-bold ${done ? "bg-accent text-accent-ink" : "bg-soft"}`}
+                        className={`display flex size-12 flex-none items-center justify-center rounded-xl text-[18px] ${done ? "bg-accent text-accent-ink" : "bg-soft"}`}
                       >
                         {done ? <span aria-label="Done">✓</span> : dropNo(d.number)}
                       </span>
                       <span>
-                        <span className="block text-[15px] font-semibold">{d.headline}</span>
-                        <span className="mt-0.5 block text-[13px] text-muted">
+                        <span className="display block text-[18px] !leading-[1.1]">{d.headline}</span>
+                        <span className="mt-1 block font-mono text-[11px] tracking-[.04em] text-muted uppercase">
                           {d.kind === "skill" ? "Skill" : "News"} · {d.tools.length ? `Works in ${d.tools.slice(0, 2).join(" and ")}` : "Works everywhere"}
                         </span>
                       </span>

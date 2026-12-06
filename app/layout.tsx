@@ -1,16 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Instrument_Serif, Inter_Tight, Manrope, Sora } from "next/font/google";
+import { Bricolage_Grotesque, Caveat, Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import { AppShell } from "@/components/AppShell";
 import { PwaClient } from "@/components/PwaClient";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
-// Garden (the default theme) fonts load first; the other themes' fonts load only when used.
-const instrument = Instrument_Serif({ variable: "--font-instrument", subsets: ["latin"], weight: "400" });
-const interTight = Inter_Tight({ variable: "--font-inter-tight", subsets: ["latin"] });
-const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], weight: "800", preload: false });
-const sora = Sora({ variable: "--font-sora", subsets: ["latin"], weight: "600", preload: false });
-const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], preload: false });
+// One type family for all three themes. Each theme tunes the variable axes (weight, width,
+// optical size) of Bricolage Grotesque in globals.css instead of swapping typefaces.
+const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], axes: ["opsz", "wdth"] });
+const instrumentSans = Instrument_Sans({ variable: "--font-instrument-sans", subsets: ["latin"], axes: ["wdth"] });
+const mono = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"], weight: ["500", "700"] });
+const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: "600" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
   ? process.env.NEXT_PUBLIC_SITE_URL
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
-const fontVars = [instrument, interTight, bricolage, sora, manrope].map((f) => f.variable).join(" ");
+const fontVars = [bricolage, instrumentSans, mono, caveat].map((f) => f.variable).join(" ");
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

@@ -63,8 +63,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         Skip to content
       </a>
       <header className="flex items-center justify-between px-5 pt-5 pb-3">
-        <Link href="/" className="display text-[28px] leading-none" aria-label="Unmuddled, today">
-          Unmuddled
+        <Link href="/" className="display wordmark text-[30px] leading-none" aria-label="Unmuddled, today">
+          {"Unmuddled".split("").map((c, i) => (
+            <span key={i} aria-hidden="true">
+              {c}
+            </span>
+          ))}
         </Link>
         <ThemeSwitch />
       </header>
@@ -82,7 +86,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               key={t.href}
               href={t.href}
               aria-current={active ? "page" : undefined}
-              className={`flex min-h-12 min-w-16 flex-col items-center gap-0.5 rounded-[14px] px-2 py-1.5 text-[12px] font-semibold ${
+              className={`flex min-h-12 min-w-16 flex-col items-center gap-0.5 rounded-[14px] px-2 py-1.5 font-mono text-[11px] font-medium tracking-[.06em] uppercase ${
                 active ? "bg-soft text-accent-text" : "text-muted hover:text-ink"
               }`}
             >

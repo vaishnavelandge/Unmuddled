@@ -20,11 +20,21 @@ export function StyleguideLive() {
   return (
     <>
       <Section title="Type">
-        <p className="display text-[34px] leading-[1.05]">Display · 34 · the theme&rsquo;s heading face</p>
-        <p className="display mt-2 text-[26px] leading-tight">Drop headline · 26</p>
-        <p className="mt-2">Body · 16 / 1.5 · the theme&rsquo;s body face. Every tap target is at least 44px.</p>
-        <p className="step-label mt-2">01 · Step label · 12 · bold caps</p>
-        <p className="mt-2 text-[13px] text-muted">Muted · 13 · secondary lines</p>
+        <p className="display text-[34px]">Display · Bricolage Grotesque</p>
+        <p className="display mt-2 text-[26px]">Drop headline · 26</p>
+        <p className="mt-2">Body · Instrument Sans 16.5 / 1.55. Every tap target is at least 44px.</p>
+        <p className="step-label mt-2">01 · Label · JetBrains Mono 12</p>
+        <p className="hand mt-2 text-[24px]">Hand · Caveat, for notes and the stamp</p>
+        <p className="display mt-2 text-[28px]">
+          A <span className="hl">highlighted</span> word
+        </p>
+        <p className="mt-2 flex items-end gap-3">
+          <span className="numeral">03</span>
+          <span className="numeral" data-done="true">
+            04
+          </span>
+          <span className="text-[13px] text-muted">Outlined step numbers fill when done</span>
+        </p>
       </Section>
 
       <Section title="Colour tokens">

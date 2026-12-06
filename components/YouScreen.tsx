@@ -21,7 +21,7 @@ export function YouScreen() {
           {known ? ROLE_LABELS[prefs.role][0] : "?"}
         </span>
         <div>
-          <h1 className="display text-[28px] leading-tight">You</h1>
+          <h1 className="display text-[28px]">You</h1>
           <p className="mt-0.5 text-[14px] text-muted">{known ? `${ROLE_LABELS[prefs.role]} · ${COMFORT_LABELS[prefs.comfort]}` : "Not set up yet"}</p>
         </div>
       </div>
