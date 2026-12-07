@@ -1,0 +1,256 @@
+{
+  "toolId": "descript",
+  "checkedOn": "2026-12-07",
+  "aka": "video and podcast editor",
+  "like10": "It turns your video into words on a page. Delete a word from the page and it disappears from the video too. Editing feels like editing a document.",
+  "glance": [
+    {
+      "k": "Price",
+      "v": "Free to start; Hobbyist, Creator, Business plans"
+    },
+    {
+      "k": "Best for",
+      "v": "Talking-head videos, podcasts, interviews, social clips"
+    },
+    {
+      "k": "Free limits",
+      "v": "1 media hour a month, 100 AI credits (one-time), 720p export with watermark"
+    },
+    {
+      "k": "AI tools",
+      "v": "Underlord, Studio Sound, filler word removal, clips"
+    }
+  ],
+  "levels": [
+    {
+      "key": "basics",
+      "label": "Basics",
+      "blurb": "Cut a video by editing its words.",
+      "lessons": [
+        {
+          "name": "Edit video like a document",
+          "line": "The big idea",
+          "plainWords": "Drop in a recording and Descript types out everything that was said. Delete words in the text and that part of the video is cut.",
+          "why": "No timeline skills needed. If you can edit a Word doc, you can edit a video.",
+          "steps": [
+            "Start a new project.",
+            "Drag and drop your video or audio file in, or record in Descript.",
+            "Wait for it to transcribe.",
+            "Select words in the script and delete them to cut that part."
+          ],
+          "tryThis": "Record a 2-minute intro of yourself on your phone, drop it in and cut it down to 60 seconds using only the text.",
+          "watchOut": "Free exports are 720p with a watermark. Paid plans export in higher quality without one.",
+          "cards": [
+            [
+              "How do you cut part of a video in Descript?",
+              "Delete those words from the script."
+            ]
+          ]
+        },
+        {
+          "name": "Remove filler words",
+          "line": "Bye bye, ums",
+          "plainWords": "Descript spots \"um\", \"uh\" and \"you know\" automatically and can take them all out at once.",
+          "why": "You sound sharper in seconds, which matters for interview-style or LinkedIn videos.",
+          "steps": [
+            "Open the AI Tools panel in the right sidebar.",
+            "Choose Remove filler words.",
+            "Review each one: you can delete, ignore or replace it, and preview the audio.",
+            "Turn on Avoid harsh cuts so it skips fillers that can't be removed cleanly."
+          ],
+          "tryThis": "Run it on your intro video and listen back. Then undo it and compare.",
+          "watchOut": "It uses AI credits on current plans. Taking out every single filler can sound unnatural, so review before applying. Check Descript's help page for which languages it supports.",
+          "cards": [
+            [
+              "Where is Remove filler words?",
+              "In the AI Tools panel, in the right sidebar."
+            ],
+            [
+              "What does Avoid harsh cuts do?",
+              "Skips fillers that can't be removed without an awkward cut."
+            ]
+          ]
+        },
+        {
+          "name": "Studio Sound",
+          "line": "Make bad audio sound good",
+          "plainWords": "One click and it removes background noise and echo, so your voice sounds like it was recorded in a quiet room.",
+          "why": "Bad sound makes people click away faster than bad video.",
+          "steps": [
+            "Open the AI Tools panel.",
+            "Find Studio Sound in the Sound Good section.",
+            "Apply it, and adjust the intensity if it sounds too processed."
+          ],
+          "tryThis": "Record a sentence next to a fan or a busy road, then apply Studio Sound.",
+          "watchOut": "On Free, AI tools like this are limited. Too strong a setting can make voices sound robotic.",
+          "cards": [
+            [
+              "What two things does Studio Sound reduce?",
+              "Background noise and echo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "advanced",
+      "label": "Advanced",
+      "blurb": "Let AI do the boring edits.",
+      "lessons": [
+        {
+          "name": "Underlord, your AI co-editor",
+          "line": "Edit by asking",
+          "plainWords": "Underlord is an assistant inside Descript. You tell it what you want in plain words and it does the edits.",
+          "why": "It can do a whole list of jobs from one message: cut retakes, clean audio, add captions.",
+          "steps": [
+            "Open Underlord and chat with it.",
+            "Describe the edit you want, step by step.",
+            "Check what it changed before exporting."
+          ],
+          "tryThis": "Ask Underlord: \"Remove retakes, cut filler words, apply Studio Sound, then add captions.\"",
+          "watchOut": "Every Underlord action uses AI credits. Free gives you 100 credits once, so use them wisely.",
+          "cards": [
+            [
+              "What is Underlord?",
+              "Descript's AI co-editor that you chat with."
+            ]
+          ]
+        },
+        {
+          "name": "Create clips",
+          "line": "Long video to short ones",
+          "plainWords": "It watches your long video, finds the best moments and turns them into short clips for social media.",
+          "why": "One 20-minute interview can become several posts.",
+          "steps": [
+            "Open your finished long video.",
+            "Choose Create clips from the AI tools, or ask Underlord to create clips.",
+            "Pick the clips you like and edit them."
+          ],
+          "tryThis": "Turn a recorded talk or podcast into three short clips for LinkedIn.",
+          "watchOut": "Very short videos, under about a minute, may not give it enough to work with.",
+          "cards": [
+            [
+              "Can Create clips work on a 40-second video?",
+              "Probably not. Under 1 minute may not generate clips."
+            ]
+          ]
+        },
+        {
+          "name": "Eye Contact and Remove Retakes",
+          "line": "Look and sound polished",
+          "plainWords": "Eye Contact makes it look like you're looking at the camera even when you were reading notes. Remove Retakes finds lines you said twice and keeps the last one.",
+          "why": "Read from a script, flub lines, and still end up with a clean take.",
+          "steps": [
+            "In the AI Tools panel, apply Eye Contact to your video.",
+            "Run Remove Retakes to find repeated lines and false starts.",
+            "Review what it marked before removing."
+          ],
+          "tryThis": "Record a pitch reading from notes, with one deliberate retake, then run both tools.",
+          "watchOut": "Check the result closely. AI gaze correction can look odd if you move a lot.",
+          "cards": [
+            [
+              "Which tool keeps only your final take of a repeated line?",
+              "Remove Retakes."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notch",
+      "label": "Take it up a notch",
+      "blurb": "Workflows that save real time.",
+      "lessons": [
+        {
+          "name": "Skills: save your favourite workflow",
+          "line": "Do it once, reuse forever",
+          "plainWords": "If you ask Underlord for the same list of edits every time, save it as a skill and rerun it in one click.",
+          "why": "Every video gets the same polish with no extra effort.",
+          "steps": [
+            "Get a workflow working with Underlord.",
+            "Use skills to rerun your favourite Underlord workflows (you can run one from the Home tab).",
+            "See Descript's Skills help page for how to set one up."
+          ],
+          "tryThis": "Make a \"LinkedIn video\" skill: remove retakes, filler words, Studio Sound, captions.",
+          "watchOut": "Skills still use AI credits each time they run.",
+          "cards": [
+            [
+              "How do you rerun a favourite Underlord workflow?",
+              "Save it as a skill."
+            ]
+          ]
+        },
+        {
+          "name": "Clean up just one part",
+          "line": "Fix a section, not the whole video",
+          "plainWords": "Filler removal works on the whole video by default. There's a trick to clean only one section.",
+          "why": "Useful when one part should stay casual and another should be tight.",
+          "steps": [
+            "Select the part of your script you want to clean.",
+            "Duplicate that selection to a new composition.",
+            "Open it and run Remove filler words.",
+            "Copy and paste the cleaned script back into your original."
+          ],
+          "tryThis": "Clean only the opening 30 seconds of a video, where first impressions count.",
+          "watchOut": "Keep the original until you've checked the pasted section sounds right.",
+          "cards": [
+            [
+              "Filler removal normally applies to…?",
+              "The whole composition."
+            ]
+          ]
+        },
+        {
+          "name": "Plans, minutes and credits",
+          "line": "What you actually get",
+          "plainWords": "Descript counts two things: media minutes (how much you can upload or record) and AI credits (how much AI you can use).",
+          "why": "Knowing both stops you running out halfway through a project.",
+          "steps": [
+            "Free: 60 media minutes a month, 100 AI credits once, 720p with watermark.",
+            "Hobbyist: 10 hours a month, 400 AI credits, 1080p, no watermark.",
+            "Creator: 30 hours a month, 800 AI credits, 4K.",
+            "Business: 40 hours a month, 1,500 AI credits, 4K."
+          ],
+          "tryThis": "Use Free to learn, and save your 100 credits for the tools you'll use most.",
+          "watchOut": "Prices and limits change. Check descript.com/pricing before you pay.",
+          "cards": [
+            [
+              "What are the two things Descript counts?",
+              "Media minutes and AI credits."
+            ],
+            [
+              "Highest export quality on Free?",
+              "720p, with a watermark."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Descript: pricing",
+      "url": "https://www.descript.com/pricing"
+    },
+    {
+      "label": "Descript help: Remove filler words",
+      "url": "https://help.descript.com/hc/en-us/articles/10164806394509-Remove-filler-words"
+    },
+    {
+      "label": "Descript help: Get started with Descript",
+      "url": "https://help.descript.com/getting-started/get-started-with-descript"
+    },
+    {
+      "label": "Descript help: Sound Good tools",
+      "url": "https://help.descript.com/descript-tour/sound-good-tools"
+    },
+    {
+      "label": "Descript help: Create clips",
+      "url": "https://help.descript.com/repurpose/create-clips-from-your-content"
+    },
+    {
+      "label": "Descript help: terms and concepts",
+      "url": "https://help.descript.com/descript-terms-and-concepts"
+    }
+  ]
+}

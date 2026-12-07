@@ -1,0 +1,207 @@
+{
+  "toolId": "otter",
+  "checkedOn": "2026-12-07",
+  "aka": "AI meeting notes",
+  "like10": "A note-taker that listens to your meetings and writes down everything that's said, then gives you a short summary and a to-do list.",
+  "glance": [
+    {
+      "k": "Price",
+      "v": "Free Basic plan; Pro and Business paid"
+    },
+    {
+      "k": "Best for",
+      "v": "Meetings, interviews, coffee chats you're allowed to record"
+    },
+    {
+      "k": "Free limits",
+      "v": "300 minutes a month, 30 minutes per conversation, 3 file imports ever"
+    },
+    {
+      "k": "Joins",
+      "v": "Zoom, Microsoft Teams and Google Meet"
+    }
+  ],
+  "levels": [
+    {
+      "key": "basics",
+      "label": "Basics",
+      "blurb": "Record, read the summary, ask questions.",
+      "lessons": [
+        {
+          "name": "Record or import",
+          "line": "Get words on the page",
+          "plainWords": "Start a recording in Otter, or upload a recording you already have. It turns speech into text you can search.",
+          "why": "You can actually listen in a meeting instead of scribbling notes.",
+          "steps": [
+            "Sign up at otter.ai.",
+            "Record a conversation in the app, or import an audio or video file.",
+            "Wait for the transcript, then read and search it."
+          ],
+          "tryThis": "Record yourself explaining your CV for two minutes and read the transcript back.",
+          "watchOut": "Free: 300 minutes a month, 30 minutes max per conversation, and only 3 file imports in total. Always tell people before you record them.",
+          "cards": [
+            [
+              "Longest single conversation on Free?",
+              "30 minutes."
+            ],
+            [
+              "How many file imports does Free get?",
+              "3, ever."
+            ]
+          ]
+        },
+        {
+          "name": "Summary and action items",
+          "line": "The short version",
+          "plainWords": "After a meeting, Otter writes a summary and pulls out action items, so you don't have to read the whole transcript.",
+          "why": "Perfect for sending a quick follow-up after a call.",
+          "steps": [
+            "Open the conversation after it finishes.",
+            "Read the summary and action items.",
+            "Click back into the transcript to check anything important."
+          ],
+          "tryThis": "After a practice case interview with a friend, compare Otter's action items with what you remember.",
+          "watchOut": "AI summaries can miss nuance. Check names, numbers and decisions against the transcript.",
+          "cards": [
+            [
+              "What two things does Otter write after a meeting?",
+              "A summary and action items."
+            ]
+          ]
+        },
+        {
+          "name": "AI Chat",
+          "line": "Ask your recording questions",
+          "plainWords": "You can ask a recording things like \"what did we decide?\" or \"who said what?\" and get a quick answer.",
+          "why": "It finds the answer for you, and it can draft a follow-up email too.",
+          "steps": [
+            "Open a conversation.",
+            "Open AI Chat.",
+            "Ask for a summary, a decision, the next steps, or a follow-up email."
+          ],
+          "tryThis": "Ask: \"Draft a thank-you email to the person I spoke to, mentioning two things they said.\"",
+          "watchOut": "Free: 20 AI Chat questions a month, and 3 per conversation.",
+          "cards": [
+            [
+              "How many AI Chat questions does Free get a month?",
+              "20, with 3 per conversation."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "advanced",
+      "label": "Advanced",
+      "blurb": "Let it join your calls for you.",
+      "lessons": [
+        {
+          "name": "Otter Notetaker joins your calls",
+          "line": "Automatic meeting notes",
+          "plainWords": "Connect your calendar and Otter can join your Zoom, Teams or Google Meet calls by itself, write notes and share them with the people invited.",
+          "why": "You never forget to press record.",
+          "steps": [
+            "Connect your Google or Microsoft calendar to Otter.",
+            "Otter can then join meetings that have a Zoom, Meet or Teams link.",
+            "Choose which meetings it joins: on the Meetings tab, open AI Notetaker settings."
+          ],
+          "tryThis": "Set it to join only one test meeting with a friend, then look at what it shares.",
+          "watchOut": "It shows up as a visible participant, and it can auto-share notes with everyone invited. Check your sharing settings, and always get permission to record.",
+          "cards": [
+            [
+              "Which video apps can Otter join?",
+              "Zoom, Microsoft Teams and Google Meet."
+            ]
+          ]
+        },
+        {
+          "name": "Stay in control of auto-join",
+          "line": "Stop it joining everything",
+          "plainWords": "By default it may join lots of meetings. You can set it to join only the ones you pick.",
+          "why": "Avoids it turning up to a private or confidential call.",
+          "steps": [
+            "Go to the Meetings tab on your Otter homepage.",
+            "Click AI Notetaker settings.",
+            "Choose Meetings I manually select.",
+            "Turn it on for individual calendar events when you want it."
+          ],
+          "tryThis": "Switch to Meetings I manually select straight after connecting your calendar.",
+          "watchOut": "Changing the default doesn't undo meetings you already switched on by hand. Check your upcoming calendar afterwards.",
+          "cards": [
+            [
+              "Which setting stops Otter auto-joining everything?",
+              "Meetings I manually select."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notch",
+      "label": "Take it up a notch",
+      "blurb": "Use your whole meeting history.",
+      "lessons": [
+        {
+          "name": "Ask across all your meetings",
+          "line": "Your meetings as a search engine",
+          "plainWords": "AI Chat can look across all your past meetings, not just one, to answer a question.",
+          "why": "\"What did everyone say about pricing this month?\" in one question.",
+          "steps": [
+            "Open AI Chat.",
+            "Ask a question that spans several meetings.",
+            "Check the answer against the meetings it came from."
+          ],
+          "tryThis": "Ask: \"What advice did people give me about consulting applications?\" across your coffee-chat notes.",
+          "watchOut": "On Free, AI Chat questions are limited, so save them for questions worth asking.",
+          "cards": [
+            [
+              "Can AI Chat search more than one meeting?",
+              "Yes, it can search across your meetings."
+            ]
+          ]
+        },
+        {
+          "name": "Plans and limits",
+          "line": "When to upgrade",
+          "plainWords": "Free is fine for a few short calls. Paid plans give longer conversations, more minutes and more AI Chat.",
+          "why": "If your calls run past 30 minutes, Free will cut you off.",
+          "steps": [
+            "Basic (free): 300 minutes a month, 30 minutes per conversation, 3 imports ever, 20 AI Chat questions.",
+            "Pro: 1,200 minutes a month, 90 minutes per conversation, 10 imports a month, 50 AI Chat questions.",
+            "Business: unlimited meeting minutes, 4 hours per conversation, unlimited imports, 200 AI Chat questions."
+          ],
+          "tryThis": "Count how long your usual calls are before choosing a plan.",
+          "watchOut": "Prices and limits change. Check otter.ai/pricing before you pay.",
+          "cards": [
+            [
+              "Free plan monthly minutes?",
+              "300."
+            ],
+            [
+              "Max conversation length on Pro?",
+              "90 minutes."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Otter: pricing",
+      "url": "https://otter.ai/pricing"
+    },
+    {
+      "label": "Otter: Google Calendar integration",
+      "url": "https://otter.ai/integration/google-calendar"
+    },
+    {
+      "label": "Otter: chat with your audio",
+      "url": "https://otter.ai/chat-with-audio"
+    },
+    {
+      "label": "Otter help: Stop Otter Notetaker from automatically joining (couldn't be opened directly; button names checked against guides that quote it)",
+      "url": "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+    }
+  ]
+}

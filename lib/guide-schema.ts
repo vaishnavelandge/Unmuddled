@@ -19,12 +19,16 @@ export const GuideLessonSchema = z.object({
   // [question, answer]
   cards: z.array(z.tuple([text, text])).min(1),
   sources: z.array(https).optional(),
-});
+}).strict();
 
 export const GuideSchema = z
   .object({
     toolId: text,
     checkedOn: isoDate,
+    // A few words on what kind of tool it is ("video and podcast editor"), shown under its name.
+    aka: text.optional(),
+    // Like-you're-10 line for the whole tool, shown in the hero box.
+    like10: text.optional(),
     glance: z.array(z.object({ k: text, v: text })).default([]),
     levels: z
       .array(
@@ -38,6 +42,8 @@ export const GuideSchema = z
       .min(1),
     sources: z.array(z.object({ label: text, url: https })).min(1),
   })
+  // Unknown fields fail, so a typo can't make text silently disappear.
+  .strict()
   .superRefine((g, ctx) => {
     const keys = g.levels.map((l) => l.key);
     const dupeLevel = keys.find((k, i) => keys.indexOf(k) !== i);

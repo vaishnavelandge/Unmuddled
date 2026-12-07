@@ -31,6 +31,7 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
   const tool = getTool((await params).id);
   if (!tool) notFound();
   const guide = getGuide(tool.id);
+  const like10 = guide?.like10 ?? tool.like_im_10;
   const example = guide ? undefined : getAllGuides()[0];
   const exampleTool = example && getTool(example.toolId);
   // Other tools that do the same job, main pick first.
@@ -58,13 +59,14 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
               <p className="mt-1.5 flex flex-wrap items-center gap-2 font-mono text-[12px] tracking-[.04em] text-muted uppercase">
                 {CATEGORIES[tool.category]} · {priceLabel(tool.price)} <PickBadge pick={tool.pick} /> <NewBadge addedOn={tool.added_on} />
               </p>
+              {guide?.aka && <p className="mt-1.5 text-[15px] text-muted">{guide.aka}</p>}
               {tool.aka.length > 0 && <p className="mt-1 text-[13px] text-muted">Used to be called {tool.aka.join(", ")}</p>}
             </div>
           </div>
 
-          {tool.like_im_10 ? (
+          {like10 ? (
             <Panel label="Like you're 10" hero>
-              <p className="text-[18px] leading-relaxed lg:text-[20px]">{tool.like_im_10}</p>
+              <p className="text-[18px] leading-relaxed lg:text-[20px]">{like10}</p>
             </Panel>
           ) : (
             <Panel label="What it does" hero>

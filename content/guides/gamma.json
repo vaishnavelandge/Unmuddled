@@ -1,0 +1,276 @@
+{
+  "toolId": "gamma",
+  "checkedOn": "2026-12-07",
+  "aka": "slides, docs and simple websites",
+  "like10": "You tell it what your talk is about, or paste your notes, and it builds a whole designed deck for you. Then you tidy it up like a normal slideshow.",
+  "glance": [
+    {
+      "k": "Price",
+      "v": "Free to start; Plus and Pro add more"
+    },
+    {
+      "k": "Best for",
+      "v": "First drafts of decks, one-pagers, pitch slides"
+    },
+    {
+      "k": "Free limits",
+      "v": "400 AI credits at sign-up, up to 10 cards, \"Made with Gamma\" badge"
+    },
+    {
+      "k": "Exports",
+      "v": "PDF and PowerPoint, plus a live link"
+    }
+  ],
+  "levels": [
+    {
+      "key": "basics",
+      "label": "Basics",
+      "blurb": "Make your first deck three different ways.",
+      "lessons": [
+        {
+          "name": "Generate, Paste or Import",
+          "line": "Three ways to start",
+          "plainWords": "There are three doors in. Generate: give it a topic. Paste: give it your own notes. Import: give it a file or web link you already have.",
+          "why": "Pick the door that matches what you've got, and the first draft gets a lot better.",
+          "steps": [
+            "On your Gamma dashboard, click Create New AI.",
+            "Generate: type your topic and Gamma drafts the structure.",
+            "Paste: paste your notes. Put three dashes (---) between sections so each becomes its own slide.",
+            "Import: upload a PowerPoint or document, or enter a web link, and Gamma restyles it."
+          ],
+          "tryThis": "Paste your notes for a class presentation with --- between each point, then generate.",
+          "watchOut": "Want your exact words kept? In Paste, choose Preserve this exact text, or Gamma will rewrite them.",
+          "cards": [
+            [
+              "What do three dashes (---) do in Paste mode?",
+              "They split your text so each section becomes its own slide."
+            ],
+            [
+              "How do you stop Gamma rewriting your words?",
+              "Choose Preserve this exact text."
+            ]
+          ]
+        },
+        {
+          "name": "Themes and cards",
+          "line": "Make it look right",
+          "plainWords": "Each slide in Gamma is a card. Cards can stretch longer if you have more to say. A theme sets the colours and fonts for all of them.",
+          "why": "Changing the theme once restyles the whole deck, so you never fix slides one by one.",
+          "steps": [
+            "Open your gamma.",
+            "Click Theme in the top right and pick one.",
+            "Click into any card to change text, swap images or change the layout.",
+            "Click the sparkle icon on a card to edit just that card with AI."
+          ],
+          "tryThis": "Try three different themes on the same deck and keep the one that reads best from across a room.",
+          "watchOut": "Gamma's help centre says AI-powered theming is still in development, so theme changes are made by hand for now.",
+          "cards": [
+            [
+              "What is a card in Gamma?",
+              "Its version of a slide. Cards can expand to fit more content."
+            ]
+          ]
+        },
+        {
+          "name": "Share or export",
+          "line": "Get it out of Gamma",
+          "plainWords": "You can send people a link that always shows the latest version, or download a PDF or PowerPoint file.",
+          "why": "A live link means you can fix a typo after sending it. A PDF is better for printing or email.",
+          "steps": [
+            "Share it as a live link, which always shows the latest version.",
+            "Or export it as a PDF or PowerPoint file.",
+            "Need it in Google Slides? Export as PowerPoint, then import that file into Google Slides."
+          ],
+          "tryThis": "Export one deck as a PDF and one as PowerPoint, then compare how each looks.",
+          "watchOut": "Free exports carry a \"Made with Gamma\" badge. Gamma itself warns that PowerPoint exports may need fixing, because its cards aren't fixed-size slides.",
+          "cards": [
+            [
+              "Which export keeps the design most faithfully?",
+              "PDF."
+            ],
+            [
+              "Does the free plan remove the Gamma badge?",
+              "No. Plus and above remove it."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "advanced",
+      "label": "Advanced",
+      "blurb": "Better drafts, faster edits.",
+      "lessons": [
+        {
+          "name": "Plan, Express and Research",
+          "line": "Control how it drafts",
+          "plainWords": "When you Generate, you can choose to check the outline first, skip straight to the deck, or let it look things up on the web before writing.",
+          "why": "Plan stops a bad outline turning into ten bad slides. Research helps when you don't know the topic well yet.",
+          "steps": [
+            "Click Create New AI, then Generate.",
+            "Choose Plan to review the outline before it builds.",
+            "Choose Express to skip the review and build straight away.",
+            "Choose Research to pull in web sources first (this only works with Plan)."
+          ],
+          "tryThis": "Use Plan with Research for a market overview, then edit the outline before it builds.",
+          "watchOut": "Research only works together with Plan. Always check any facts it pulls from the web.",
+          "cards": [
+            [
+              "Which mode lets you review the outline first?",
+              "Plan."
+            ],
+            [
+              "Research works with which mode?",
+              "Plan only."
+            ]
+          ]
+        },
+        {
+          "name": "The Gamma Agent",
+          "line": "Edit the whole deck by chatting",
+          "plainWords": "In the newest Gamma, making a deck starts as a conversation. You say what you're making, answer a few questions, and the agent builds it. You can also ask it to change the whole deck at once.",
+          "why": "Instead of fixing 12 slides by hand, you say \"make it more formal\" once.",
+          "steps": [
+            "Start a new gamma and describe what you're making.",
+            "Answer the agent's questions.",
+            "Ask for deck-wide changes, like tone, length or style.",
+            "Prefer the older way? Click Use classic generator at the top of the Home page."
+          ],
+          "tryThis": "Ask the agent: \"Cut this to 6 slides for a 5-minute pitch and make the tone more confident.\"",
+          "watchOut": "Big changes can rewrite things you liked. Read every slide after a deck-wide edit.",
+          "cards": [
+            [
+              "Where's the classic generator now?",
+              "Use classic generator, at the top of the Home page."
+            ]
+          ]
+        },
+        {
+          "name": "Import and restyle old work",
+          "line": "Give old decks a new life",
+          "plainWords": "Bring in an old PowerPoint or document. Each slide becomes a card, and each heading in a document becomes a card.",
+          "why": "Great for turning an ugly group-project deck into something you'd put in a portfolio.",
+          "steps": [
+            "For a straight copy with no AI changes, use the Import button on the home screen.",
+            "To let AI redesign it, click New with AI and choose Import.",
+            "Check every card afterwards."
+          ],
+          "tryThis": "Import one of your old university decks with AI and compare it with the original.",
+          "watchOut": "AI import changes your text and layouts. Use the plain Import if your wording must stay exactly the same.",
+          "cards": [
+            [
+              "Importing a document: what becomes a card?",
+              "Each heading."
+            ]
+          ]
+        },
+        {
+          "name": "Image choices",
+          "line": "Control the pictures",
+          "plainWords": "You decide how much imagery Gamma adds: none at all, or empty boxes you fill yourself later.",
+          "why": "AI pictures can look generic. Placeholders let you add your own photos and charts.",
+          "steps": [
+            "When generating, look for the image options.",
+            "Choose Don't add images for a text-only deck.",
+            "Or choose Image placeholders to leave space for your own visuals."
+          ],
+          "tryThis": "Make a deck with Image placeholders, then drop in your own screenshots or charts.",
+          "watchOut": "Image quality depends on your plan: basic on Free, advanced on Plus, premium on the top plan.",
+          "cards": [
+            [
+              "Which option leaves empty space for your own images?",
+              "Image placeholders."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notch",
+      "label": "Take it up a notch",
+      "blurb": "Tricks for people who use it a lot.",
+      "lessons": [
+        {
+          "name": "See the original prompt",
+          "line": "Reuse what worked",
+          "plainWords": "Every AI-made gamma remembers the prompt that made it. You can look it up and reuse it.",
+          "why": "When a deck comes out great, you can copy its recipe for the next one.",
+          "steps": [
+            "Open a gamma that was made with AI.",
+            "Click the three-dot menu (…) in the top right.",
+            "Select View Source Prompt."
+          ],
+          "tryThis": "Find the prompt behind your best deck and save it in your notes as a template.",
+          "watchOut": "This only works for gammas that were first generated with AI.",
+          "cards": [
+            [
+              "Where do you find View Source Prompt?",
+              "The three-dot menu in the top right of a gamma."
+            ]
+          ]
+        },
+        {
+          "name": "Edit many slides at once",
+          "line": "AI on several cards together",
+          "plainWords": "Pro users can edit several slides with AI in one go, instead of one card at a time.",
+          "why": "Fixing tone or wording across a whole section takes seconds instead of minutes.",
+          "steps": [
+            "On one card: click its sparkle icon to edit with AI.",
+            "On Pro: use the sparkle icon at the top right to edit multiple slides.",
+            "Or ask the Gamma Agent for a deck-wide change."
+          ],
+          "tryThis": "Select a whole section and ask for \"half the words, same meaning\".",
+          "watchOut": "Editing multiple slides with the top-right sparkle is a Pro feature.",
+          "cards": [
+            [
+              "Which plan can edit multiple slides at once with AI?",
+              "Pro."
+            ]
+          ]
+        },
+        {
+          "name": "Plans and limits",
+          "line": "Know before you pay",
+          "plainWords": "Free is enough to learn on. Paying unlocks unlimited AI, longer decks and extra features.",
+          "why": "You'll know if you'll hit the 10-card limit before you start a big deck.",
+          "steps": [
+            "Free: 400 AI credits at sign-up, up to 10 cards, basic AI images, \"Made with Gamma\" badge.",
+            "Plus: unlimited AI creation, up to 20 cards, advanced images, no badge.",
+            "Pro: up to 50 cards, premium images, custom domains, detailed analytics, custom fonts, password protection.",
+            "Check gamma.app/pricing for today's prices."
+          ],
+          "tryThis": "Make your first 2 or 3 decks on Free before deciding.",
+          "watchOut": "Prices and limits change, so check the pricing page before you pay.",
+          "cards": [
+            [
+              "Card limit on Free?",
+              "Up to 10 cards."
+            ],
+            [
+              "Which plan adds password protection and analytics?",
+              "Pro."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gamma: pricing",
+      "url": "https://gamma.app/pricing"
+    },
+    {
+      "label": "Gamma help: Getting started with Gamma AI",
+      "url": "https://help.gamma.app/en/articles/7838093-getting-started-with-gamma-ai"
+    },
+    {
+      "label": "Gamma help: Import slides or documents",
+      "url": "https://help.gamma.app/en/articles/7856738-can-i-import-slides-or-documents-into-gamma"
+    },
+    {
+      "label": "Gamma guide: export options",
+      "url": "https://gamma.app/explore/content/guides/best-ai-presentation-tools-export-beyond-live-link"
+    }
+  ]
+}

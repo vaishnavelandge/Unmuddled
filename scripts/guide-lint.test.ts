@@ -25,8 +25,15 @@ test("level key must be basics, advanced or notch", () => assert.ok(errors({ lev
 test("two lessons with the same name fail", () => assert.ok(errors({ levels: [{ ...base.levels[0], lessons: [lesson, lesson] }] }).length > 0));
 test("cards are [question, answer] pairs", () => assert.ok(errors({ levels: [{ ...base.levels[0], lessons: [{ ...lesson, cards: [["q"]] }] }] }).length > 0));
 test("http source links fail", () => assert.ok(errors({ sources: [{ label: "x", url: "http://demo.example" }] }).length > 0));
-test("lesson ids are readable slugs", () => assert.equal(lessonId("Flashcards, quizzes and mind maps"), "flashcards-quizzes-and-mind-maps"));
-test("the Gemini Notebook guide is valid", () => {
-  const raw = readFileSync(join(import.meta.dirname, "../content/guides/gemini-notebook.json"), "utf8");
-  assert.deepEqual(lintGuide("gemini-notebook.json", raw, new Set(["gemini-notebook"])), []);
+test("like10 and aka are allowed; unknown fields fail", () => {
+  assert.deepEqual(errors({ like10: "Simple.", aka: "an editor" }), []);
+  assert.ok(errors({ like_10: "typo" }).length > 0);
+  assert.ok(errors({ levels: [{ ...base.levels[0], lessons: [{ ...lesson, watchout: "typo" }] }] }).length > 0);
 });
+test("lesson ids are readable slugs", () => assert.equal(lessonId("Flashcards, quizzes and mind maps"), "flashcards-quizzes-and-mind-maps"));
+for (const id of ["gemini-notebook", "descript", "gamma", "otter"]) {
+  test(`the ${id} guide is valid`, () => {
+    const raw = readFileSync(join(import.meta.dirname, `../content/guides/${id}.json`), "utf8");
+    assert.deepEqual(lintGuide(`${id}.json`, raw, new Set([id])), []);
+  });
+}
