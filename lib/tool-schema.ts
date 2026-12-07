@@ -94,6 +94,6 @@ export const priceLabel = (p: Tool["price"]) => (p === "NEEDS CHECK" ? "Price no
 
 /**
  * The day the first checked list went in. Tools added on or before it aren't "new":
- * otherwise every tool would carry a NEW badge for the first two weeks.
+ * otherwise every tool would carry a NEW badge for the first week.
  */
 export const LAUNCH_DATE = "2026-12-07";
