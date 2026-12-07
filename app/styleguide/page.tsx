@@ -18,18 +18,9 @@ const PAIRS = {
     ["Accent text on soft (active tab)", "#2F6B4F", "#E4EEE7"],
     ["Wrong on surface", "#C23B3B", "#FFFFFF"],
     ["Stamp: bg on ink", "#F3F6F2", "#12241D"],
-  ],
-  Arcade: [
-    ["Ink on bg", "#121018", "#F7F7FB"],
-    ["Ink on surface", "#121018", "#FFFFFF"],
-    ["Muted on bg", "#524E66", "#F7F7FB"],
-    ["Muted on surface", "#524E66", "#FFFFFF"],
-    ["Muted on soft", "#524E66", "#ECE8FF"],
-    ["White on accent (buttons)", "#FFFFFF", "#5B3DF5"],
-    ["Accent text on surface", "#5B3DF5", "#FFFFFF"],
-    ["Accent text on soft (active tab)", "#5B3DF5", "#ECE8FF"],
-    ["Wrong on surface", "#C9302C", "#FFFFFF"],
-    ["Stamp: bg on ink", "#F7F7FB", "#121018"],
+    ["Not-checked stamp: bg on wrong", "#F3F6F2", "#C23B3B"],
+    ["NEW badge: dark on pollen", "#1A1A1A", "#F2C94C"],
+    ["White on logo tiles (darkest pink)", "#FFFFFF", "#B83D63"],
   ],
   Aurora: [
     ["Ink on bg", "#F2F4FA", "#0B0D14"],
@@ -42,6 +33,7 @@ const PAIRS = {
     ["Accent text on soft (active tab)", "#2DE2C3", "#1F2533"],
     ["Wrong on surface", "#FF7A7A", "#161A24"],
     ["Stamp: bg on ink", "#0B0D14", "#F2F4FA"],
+    ["Not-checked stamp: bg on wrong", "#0B0D14", "#FF7A7A"],
   ],
 } as const;
 
@@ -55,7 +47,7 @@ export default function Page() {
         <ThemeSwitch />
       </div>
       <p className="mb-6 text-muted">
-        One app, three themes. Switch above: everything below follows the theme tokens in <code>app/globals.css</code>.
+        One app, two themes. Switch above: everything below follows the theme tokens in <code>app/globals.css</code>.
       </p>
 
       <StyleguideLive />

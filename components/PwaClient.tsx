@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { getFlag, setFlag } from "@/lib/prefs";
+import { getFlag, setFlag } from "@/lib/flags";
 
 type InstallEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 

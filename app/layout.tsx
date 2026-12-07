@@ -20,8 +20,8 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Unmuddled: AI, made clear", template: "%s · Unmuddled" },
-  description: "One small AI thing a day, explained for your job. Five minutes, on your phone.",
+  title: { default: "Unmuddled: AI tools, explained like you're 10", template: "%s · Unmuddled" },
+  description: "A directory of interesting AI tools, each explained simply, with lessons to learn their features.",
   applicationName: "Unmuddled",
   appleWebApp: { capable: true, title: "Unmuddled", statusBarStyle: "default" },
   icons: {

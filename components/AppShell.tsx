@@ -6,46 +6,36 @@ import { ThemeSwitch } from "./ThemeSwitch";
 const TABS = [
   {
     href: "/",
-    label: "Today",
-    match: (p: string) => p === "/" || p.startsWith("/drop/"),
+    label: "Explore",
+    match: (p: string) => p === "/" || p.startsWith("/tools/"),
     icon: (
       <>
-        <circle cx="12" cy="12" r="4" />
-        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-3.5-3.5" />
       </>
     ),
   },
   {
-    href: "/path/",
-    label: "Path",
-    match: (p: string) => p.startsWith("/path"),
+    href: "/categories/",
+    label: "Categories",
+    match: (p: string) => p.startsWith("/categories"),
     icon: (
       <>
-        <circle cx="6" cy="19" r="2.5" />
-        <circle cx="18" cy="5" r="2.5" />
-        <path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5" />
+        <rect x="4" y="4" width="7" height="7" rx="2" />
+        <rect x="13" y="4" width="7" height="7" rx="2" />
+        <rect x="4" y="13" width="7" height="7" rx="2" />
+        <rect x="13" y="13" width="7" height="7" rx="2" />
       </>
     ),
   },
   {
-    href: "/library/",
-    label: "Library",
-    match: (p: string) => p.startsWith("/library"),
+    href: "/new/",
+    label: "New",
+    match: (p: string) => p.startsWith("/new"),
     icon: (
       <>
-        <path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z" />
-        <path d="M8 7h8" />
-      </>
-    ),
-  },
-  {
-    href: "/you/",
-    label: "You",
-    match: (p: string) => p.startsWith("/you") || p.startsWith("/onboarding") || p.startsWith("/how-drops"),
-    icon: (
-      <>
-        <circle cx="12" cy="8" r="4" />
-        <path d="M4 21a8 8 0 0 1 16 0" />
+        <path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8" />
+        <path d="M10 20a2 2 0 0 0 4 0" />
       </>
     ),
   },
@@ -63,7 +53,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         Skip to content
       </a>
       <header className="flex items-center justify-between px-5 pt-5 pb-3">
-        <Link href="/" className="display wordmark text-[30px] leading-none" aria-label="Unmuddled, today">
+        <Link href="/" className="display wordmark text-[30px] leading-none" aria-label="Unmuddled, explore tools">
           {"Unmuddled".split("").map((c, i) => (
             <span key={i} aria-hidden="true">
               {c}
@@ -86,7 +76,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               key={t.href}
               href={t.href}
               aria-current={active ? "page" : undefined}
-              className={`flex min-h-12 min-w-16 flex-col items-center gap-0.5 rounded-[14px] px-2 py-1.5 font-mono text-[11px] font-medium tracking-[.06em] uppercase ${
+              className={`flex min-h-12 min-w-20 flex-col items-center gap-0.5 rounded-[14px] px-2 py-1.5 font-mono text-[11px] font-medium tracking-[.06em] uppercase ${
                 active ? "bg-soft text-accent-text" : "text-muted hover:text-ink"
               }`}
             >

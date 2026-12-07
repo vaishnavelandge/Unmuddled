@@ -1,15 +1,10 @@
 // Unmuddled service worker (hand-written, no library).
 // - Pages: network first, falling back to the cached copy when offline.
 // - Hashed build files (/_next/static) and icons: cache first, they never change.
-// - On install and on visits, pre-caches the app shell and the 7 most recent published Drops,
-//   including the scripts and styles those pages need, so they open in airplane mode.
-const CACHE = "unmuddled-v2";
-const SHELL = ["/", "/path/", "/library/", "/you/", "/onboarding/", "/how-drops-are-made/", "/manifest.webmanifest", "/icons/icon-192.png"];
-const RECENT = 7;
-
-function londonToday() {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-}
+// - On install, and at most every 6 hours after, saves the app shell and every tool and
+//   lesson page (with the scripts and styles they need), so the whole directory opens offline.
+const CACHE = "unmuddled-v3";
+const SHELL = ["/", "/categories/", "/new/", "/manifest.webmanifest", "/icons/icon-192.png"];
 
 async function cachePageWithAssets(cache, url) {
   const res = await fetch(url, { cache: "no-cache" });
@@ -29,16 +24,11 @@ async function cachePageWithAssets(cache, url) {
   );
 }
 
-async function refreshRecentDrops() {
+async function refreshAllPages() {
   const cache = await caches.open(CACHE);
   try {
-    const list = await (await fetch("/sw-drops.json", { cache: "no-cache" })).json();
-    const today = londonToday();
-    const recent = list
-      .filter((d) => d.publish_date <= today)
-      .sort((a, b) => b.number - a.number)
-      .slice(0, RECENT);
-    await Promise.all(recent.map((d) => cachePageWithAssets(cache, `/drop/${d.number}/`).catch(() => {})));
+    const pages = await (await fetch("/sw-pages.json", { cache: "no-cache" })).json();
+    await Promise.all([...SHELL, ...pages].map((u) => cachePageWithAssets(cache, u).catch(() => {})));
   } catch {
     /* offline: keep what we have */
   }
@@ -47,9 +37,7 @@ async function refreshRecentDrops() {
 self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CACHE);
-      await Promise.all(SHELL.map((u) => cachePageWithAssets(cache, u).catch(() => {})));
-      await refreshRecentDrops();
+      await refreshAllPages();
       await self.skipWaiting();
     })(),
   );
@@ -94,10 +82,10 @@ self.addEventListener("fetch", (event) => {
         if (res.ok && req.mode === "navigate") {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(url.pathname, copy));
-          // Keep the offline set of recent Drops fresh, at most every 6 hours.
+          // Keep the offline copies fresh, at most every 6 hours.
           if (Date.now() - lastRefresh > 6 * 3600 * 1000) {
             lastRefresh = Date.now();
-            event.waitUntil(refreshRecentDrops());
+            event.waitUntil(refreshAllPages());
           }
         }
         return res;

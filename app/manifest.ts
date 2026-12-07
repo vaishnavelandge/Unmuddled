@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Unmuddled",
     short_name: "Unmuddled",
-    description: "One small AI thing a day, explained for your job.",
+    description: "Interesting AI tools, each explained like you're 10, with lessons to learn them.",
     start_url: "/",
     scope: "/",
     display: "standalone",

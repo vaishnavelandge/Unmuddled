@@ -32,32 +32,6 @@
   color-scheme: light;
 }
 
-[data-theme="arcade"] {
-  --bg: #f7f7fb;
-  --surface: #ffffff;
-  --soft: #ece8ff;
-  --ink: #121018;
-  --muted: #524e66;
-  --line: #e2dff0;
-  --accent: #5b3df5;
-  --accent-text: #5b3df5;
-  --accent-ink: #ffffff;
-  --a2: #ff8a3d;
-  --a3: #3ddc97;
-  --wrong: #c9302c;
-  --nav-bg: #ffffff;
-  --radius: 18px;
-  --btn-shadow: 0 4px 0 #3a22c9;
-  --btn-shadow-pressed: 0 1px 0 #3a22c9;
-  --btn-press: translateY(3px);
-  --lift-shadow: 6px 6px 0 #5b3df5;
-  --hl: #3ddc97;
-  --display-weight: 800;
-  --display-wdth: 75;
-  --display-tracking: -0.01em;
-  color-scheme: light;
-}
-
 [data-theme="aurora"] {
   --bg: #0b0d14;
   --surface: #161a24;
@@ -257,6 +231,45 @@ body {
   .lift:active {
     transform: none;
     box-shadow: none;
+  }
+
+  /* A card with links inside: lifts on hover only (its buttons have their own focus rings) */
+  .lift-within {
+    transition:
+      transform 0.16s ease,
+      box-shadow 0.16s ease,
+      border-color 0.16s;
+  }
+  .lift-within:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: var(--lift-shadow);
+    border-color: var(--ink);
+  }
+
+  /* Flashcard that turns over */
+  .flip {
+    perspective: 1000px;
+    border-radius: var(--radius);
+  }
+  .flip-inner {
+    display: grid;
+    transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1.1);
+    transform-style: preserve-3d;
+  }
+  .flip[data-flipped="true"] .flip-inner {
+    transform: rotateY(180deg);
+  }
+  .flip-face {
+    grid-area: 1 / 1;
+    display: block;
+    min-height: 176px;
+    padding: 20px;
+    border-radius: var(--radius);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flip-back {
+    transform: rotateY(180deg);
   }
 
   /* The one primary action on a screen */
