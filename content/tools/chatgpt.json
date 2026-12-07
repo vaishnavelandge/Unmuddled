@@ -1,0 +1,18 @@
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "aka": [],
+  "url": "https://chatgpt.com",
+  "category": "chat-assistants",
+  "price": "freemium",
+  "one_liner": "A chat helper for questions, writing, pictures and voice chats.",
+  "job": "Chat assistant",
+  "pick": "main",
+  "pick_if": "You want the most features in one app, like pictures and voice.",
+  "notes": "Free plan includes limited image creation and voice chats.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://chatgpt.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

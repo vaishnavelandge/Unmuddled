@@ -1,0 +1,18 @@
+{
+  "id": "zapier",
+  "name": "Zapier",
+  "aka": [],
+  "url": "https://zapier.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Connects your apps so tasks happen by themselves.",
+  "job": "Automate tasks",
+  "pick": "main",
+  "pick_if": "You want the easiest automations.",
+  "notes": "Free: 100 tasks a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://zapier.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

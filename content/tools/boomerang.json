@@ -1,0 +1,18 @@
+{
+  "id": "boomerang",
+  "name": "Boomerang",
+  "aka": [],
+  "url": "https://www.boomeranggmail.com",
+  "category": "email-browser",
+  "price": "freemium",
+  "one_liner": "Schedules emails to send later and reminds you if nobody replies.",
+  "job": "Email follow-ups",
+  "pick": "main",
+  "pick_if": "You want to schedule emails and get nudged.",
+  "notes": "Free Basic plan is small (10 credits a month). Send Later and reminders are on paid plans.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.boomeranggmail.com/subscriptions.html"
+  ],
+  "added_on": "2026-12-07"
+}

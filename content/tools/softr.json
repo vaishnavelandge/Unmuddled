@@ -1,0 +1,18 @@
+{
+  "id": "softr",
+  "name": "Softr",
+  "aka": [],
+  "url": "https://www.softr.io",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Builds apps and client portals on top of your data, like Airtable.",
+  "job": "Spreadsheet into app",
+  "pick": "main",
+  "pick_if": "You want a web app or portal from your data.",
+  "notes": "Free forever plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.softr.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

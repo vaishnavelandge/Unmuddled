@@ -1,0 +1,18 @@
+{
+  "id": "shortwave",
+  "name": "Shortwave",
+  "aka": [],
+  "url": "https://www.shortwave.com",
+  "category": "meetings-productivity",
+  "price": "paid",
+  "one_liner": "An email inbox for Gmail that summarises threads and drafts replies.",
+  "job": "Email app",
+  "pick": "similar",
+  "pick_if": "You use Gmail and want AI to sort it.",
+  "notes": "No free plan listed: 14-day free trial.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.shortwave.com/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

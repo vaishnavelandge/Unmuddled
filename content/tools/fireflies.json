@@ -1,0 +1,18 @@
+{
+  "id": "fireflies",
+  "name": "Fireflies",
+  "aka": [],
+  "url": "https://fireflies.ai",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Records meetings and makes searchable notes.",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want to search across all your past meetings.",
+  "notes": "Free forever plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://fireflies.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "luma-ai",
+  "name": "Luma AI",
+  "aka": [],
+  "url": "https://lumalabs.ai",
+  "category": "video",
+  "price": "paid",
+  "one_liner": "Makes realistic video clips from text or images.",
+  "job": "Video from text",
+  "pick": "similar",
+  "pick_if": "You want realistic-looking scenes.",
+  "notes": "No free plan listed; from about $25 a month billed yearly.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://lumalabs.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

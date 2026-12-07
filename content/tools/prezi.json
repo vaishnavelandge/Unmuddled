@@ -1,0 +1,18 @@
+{
+  "id": "prezi",
+  "name": "Prezi",
+  "aka": [],
+  "url": "https://prezi.com",
+  "category": "slides-design",
+  "price": "paid",
+  "one_liner": "Makes zooming, moving presentations instead of flat slides.",
+  "job": "Make slides",
+  "pick": "similar",
+  "pick_if": "You want a moving, zooming talk instead of flat slides.",
+  "notes": "Pricing page shows a 14-day free trial, no free plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://prezi.com/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

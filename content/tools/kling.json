@@ -1,0 +1,18 @@
+{
+  "id": "kling",
+  "name": "Kling",
+  "aka": [],
+  "url": "https://kling.ai",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Makes video clips from text or images, with smooth movement.",
+  "job": "Video from text",
+  "pick": "similar",
+  "pick_if": "You want smooth, natural movement.",
+  "notes": "Free plan with limited credits; free videos are watermarked. Moved from klingai.com to kling.ai.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://metronome.com/pricing-index/kling-ai"
+  ],
+  "added_on": "2026-12-07"
+}

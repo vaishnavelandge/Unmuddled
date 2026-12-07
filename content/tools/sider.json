@@ -1,0 +1,18 @@
+{
+  "id": "sider",
+  "name": "Sider",
+  "aka": [],
+  "url": "https://sider.ai",
+  "category": "email-browser",
+  "price": "freemium",
+  "one_liner": "An AI sidebar in your browser to chat about any page you're on.",
+  "job": "Browser AI",
+  "pick": "similar",
+  "pick_if": "You want a chat sidebar on any page.",
+  "notes": "Free plan with daily credits. Its own site wouldn't load; confirmed from several reviews.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.softwares.com/software/sider-ai"
+  ],
+  "added_on": "2026-12-07"
+}

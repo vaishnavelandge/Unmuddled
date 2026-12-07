@@ -1,0 +1,18 @@
+{
+  "id": "rocketreach",
+  "name": "RocketReach",
+  "aka": [],
+  "url": "https://rocketreach.co",
+  "category": "sales-outreach",
+  "price": "paid",
+  "one_liner": "Looks up emails and phone numbers for people at companies.",
+  "job": "Find contacts",
+  "pick": "similar",
+  "pick_if": "You also need phone numbers.",
+  "notes": "No free plan listed. Phone numbers need Pro or higher.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://rocketreach.co/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

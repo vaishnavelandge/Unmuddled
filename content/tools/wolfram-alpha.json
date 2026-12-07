@@ -1,0 +1,18 @@
+{
+  "id": "wolfram-alpha",
+  "name": "Wolfram Alpha",
+  "aka": [],
+  "url": "https://www.wolframalpha.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Answers maths and science questions, with step-by-step working on paid plans.",
+  "job": "Maths help",
+  "pick": "similar",
+  "pick_if": "You have harder maths, science or data questions.",
+  "notes": "Basic is free. Step-by-step solutions need Pro.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.wolframalpha.com/pro/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

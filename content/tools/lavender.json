@@ -1,0 +1,18 @@
+{
+  "id": "lavender",
+  "name": "Lavender",
+  "aka": [],
+  "url": "https://www.lavender.ai",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "An email coach that helps you write better sales emails.",
+  "job": "Better sales emails",
+  "pick": "main",
+  "pick_if": "You want help writing sales emails as you type.",
+  "notes": "Free coach extension.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.lavender.ai"
+  ],
+  "added_on": "2026-12-07"
+}

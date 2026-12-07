@@ -1,0 +1,18 @@
+{
+  "id": "synthesia",
+  "name": "Synthesia",
+  "aka": [],
+  "url": "https://www.synthesia.io",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Makes training videos with AI presenters in many languages.",
+  "job": "Talking presenter",
+  "pick": "similar",
+  "pick_if": "You make training videos in many languages.",
+  "notes": "Free Basic plan: about 10 minutes of video.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.synthesia.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

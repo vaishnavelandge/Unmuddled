@@ -1,0 +1,18 @@
+{
+  "id": "bubble",
+  "name": "Bubble",
+  "aka": [],
+  "url": "https://bubble.io",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Build web and phone apps without code, with AI to get you started.",
+  "job": "Build an app by chatting",
+  "pick": "similar",
+  "pick_if": "You want a bigger app with logins and data.",
+  "notes": "Free plan with AI credits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://bubble.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

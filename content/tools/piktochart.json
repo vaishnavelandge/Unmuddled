@@ -1,0 +1,18 @@
+{
+  "id": "piktochart",
+  "name": "Piktochart",
+  "aka": [],
+  "url": "https://piktochart.com",
+  "category": "slides-design",
+  "price": "freemium",
+  "one_liner": "Makes infographics, posters and reports from templates, with some AI help.",
+  "job": "Infographics",
+  "pick": "similar",
+  "pick_if": "You want a quick poster or infographic.",
+  "notes": "Free plan: 2 PNG downloads and a small number of AI credits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://piktochart.com/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

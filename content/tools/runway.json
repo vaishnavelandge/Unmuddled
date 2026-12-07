@@ -1,27 +1,18 @@
 {
   "id": "runway",
   "name": "Runway",
-  "url": "https://runwayml.com",
+  "aka": [],
+  "url": "https://runway.com",
   "category": "video",
   "price": "freemium",
-  "one_liner": "Makes short video clips from a sentence or a picture.",
-  "like_im_10": "You describe a scene or give it a picture, and it makes a short moving video of it.",
-  "good_for": [
-    "Short clips for social posts",
-    "Trying out video ideas",
-    "Bringing a still picture to life"
-  ],
-  "start_steps": [
-    "Open Runway and sign up.",
-    "Choose a video tool and type what you want to see.",
-    "Generate the clip and download the one you like."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "one_liner": "Makes and edits video clips with AI, from a sentence or a picture.",
+  "job": "Video from text",
+  "pick": "main",
+  "pick_if": "You want the most creative control.",
+  "notes": "Free forever plan with 125 one-time credits. Moved from runwayml.com to runway.com.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://runwayml.com"
+    "https://runway.com/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

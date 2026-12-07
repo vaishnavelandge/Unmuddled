@@ -1,0 +1,18 @@
+{
+  "id": "goblin-tools",
+  "name": "Goblin Tools",
+  "aka": [],
+  "url": "https://goblin.tools",
+  "category": "writing",
+  "price": "freemium",
+  "one_liner": "Breaks a big task into tiny steps, or changes the tone of a message.",
+  "job": "Break down tasks",
+  "pick": "main",
+  "pick_if": "A task feels too big to start.",
+  "notes": "Free; some extras need a cheap Pro plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://goblin.tools/About"
+  ],
+  "added_on": "2026-12-07"
+}

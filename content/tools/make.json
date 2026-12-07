@@ -1,0 +1,18 @@
+{
+  "id": "make",
+  "name": "Make",
+  "aka": [],
+  "url": "https://www.make.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Builds automations between your apps.",
+  "job": "Automate tasks",
+  "pick": "similar",
+  "pick_if": "You want bigger, more detailed automations.",
+  "notes": "Free: 1,000 credits a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.make.com/en/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

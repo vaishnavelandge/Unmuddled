@@ -1,0 +1,20 @@
+{
+  "id": "mistral-vibe",
+  "name": "Mistral Vibe",
+  "aka": [
+    "Le Chat"
+  ],
+  "url": "https://chat.mistral.ai",
+  "category": "chat-assistants",
+  "price": "freemium",
+  "one_liner": "Mistral's chat helper, made in France.",
+  "job": "Chat assistant",
+  "pick": "similar",
+  "pick_if": "You want a fast European option.",
+  "notes": "Le Chat is now called Vibe. Free plan for quick answers and web search; Pro is about $15 a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://mistral.ai/products/le-chat"
+  ],
+  "added_on": "2026-12-07"
+}

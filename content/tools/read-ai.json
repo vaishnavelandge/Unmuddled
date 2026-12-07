@@ -1,0 +1,18 @@
+{
+  "id": "read-ai",
+  "name": "Read AI",
+  "aka": [],
+  "url": "https://www.read.ai",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Summarises your meetings, emails and chats in one place.",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want meetings, email and chat summed up together.",
+  "notes": "Free: 5 meeting transcripts a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.read.ai/plans-pricing"
+  ],
+  "added_on": "2026-12-07"
+}

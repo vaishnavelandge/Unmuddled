@@ -1,0 +1,18 @@
+{
+  "id": "photomath",
+  "name": "Photomath",
+  "aka": [],
+  "url": "https://photomath.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Point your phone camera at a maths problem to see how to solve it.",
+  "job": "Maths help",
+  "pick": "main",
+  "pick_if": "It's school maths: just point your camera.",
+  "notes": "Free Basic plan, with a paid upgrade.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://photomath.com"
+  ],
+  "added_on": "2026-12-07"
+}

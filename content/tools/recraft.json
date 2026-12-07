@@ -1,0 +1,18 @@
+{
+  "id": "recraft",
+  "name": "Recraft",
+  "aka": [],
+  "url": "https://www.recraft.ai",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Makes icons, illustrations and vector art in lots of styles.",
+  "job": "Icons and illustrations",
+  "pick": "main",
+  "pick_if": "You need vector art and icons.",
+  "notes": "Free plan: images belong to Recraft and can't be used commercially.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.recraft.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

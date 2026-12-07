@@ -1,0 +1,18 @@
+{
+  "id": "photoroom",
+  "name": "Photoroom",
+  "aka": [],
+  "url": "https://www.photoroom.com",
+  "category": "images",
+  "price": "paid",
+  "one_liner": "Clean product photos with new backgrounds, for selling online.",
+  "job": "Photo clean-up",
+  "pick": "similar",
+  "pick_if": "You sell things and need clean product photos.",
+  "notes": "Pricing page shows free trials, but no permanent free plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.photoroom.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lusha",
+  "name": "Lusha",
+  "aka": [],
+  "url": "https://www.lusha.com",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "Browser extension that shows contact details on LinkedIn profiles.",
+  "job": "Find contacts",
+  "pick": "similar",
+  "pick_if": "You want contact details while you're on LinkedIn.",
+  "notes": "Free: 40 credits a month, extension included.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.lusha.com/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

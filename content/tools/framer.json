@@ -1,0 +1,18 @@
+{
+  "id": "framer",
+  "name": "Framer",
+  "aka": [],
+  "url": "https://www.framer.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Design a website and publish it, with AI to help.",
+  "job": "Build a website",
+  "pick": "main",
+  "pick_if": "You want a beautiful website you can design.",
+  "notes": "Free plan with 500 AI credits a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.framer.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "aiva",
+  "name": "AIVA",
+  "aka": [],
+  "url": "https://www.aiva.ai",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Composes music in hundreds of styles.",
+  "job": "Background music",
+  "pick": "similar",
+  "pick_if": "You want orchestral or film-style music.",
+  "notes": "Free: 3 downloads a month, non-commercial use only.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.aiva.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

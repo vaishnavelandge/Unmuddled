@@ -1,0 +1,18 @@
+{
+  "id": "lemlist",
+  "name": "Lemlist",
+  "aka": [],
+  "url": "https://www.lemlist.com",
+  "category": "sales-outreach",
+  "price": "paid",
+  "one_liner": "Sends personalised cold emails and follow-ups automatically.",
+  "job": "Cold email",
+  "pick": "main",
+  "pick_if": "You want personal, creative cold emails.",
+  "notes": "No free plan: 14-day free trial.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.lemlist.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

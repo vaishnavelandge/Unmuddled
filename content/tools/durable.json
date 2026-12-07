@@ -1,0 +1,18 @@
+{
+  "id": "durable",
+  "name": "Durable",
+  "aka": [],
+  "url": "https://durable.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Builds a small business website with AI.",
+  "job": "Build a website",
+  "pick": "similar",
+  "pick_if": "You want a quick small-business site.",
+  "notes": "Free plan with a website preview. Moved from durable.co to durable.com.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://durable.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

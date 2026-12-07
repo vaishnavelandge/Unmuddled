@@ -1,0 +1,18 @@
+{
+  "id": "cleanup-pictures",
+  "name": "Cleanup.pictures",
+  "aka": [],
+  "url": "https://cleanup.pictures",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Brush over something in a photo and it disappears.",
+  "job": "Photo clean-up",
+  "pick": "similar",
+  "pick_if": "You want to rub out one thing from a photo.",
+  "notes": "Free: exports up to 720p. The site looks rarely updated.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://cleanup.pictures"
+  ],
+  "added_on": "2026-12-07"
+}

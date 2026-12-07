@@ -1,0 +1,18 @@
+{
+  "id": "notion-ai",
+  "name": "Notion AI",
+  "aka": [],
+  "url": "https://www.notion.com/product/ai",
+  "category": "meetings-productivity",
+  "price": "paid",
+  "one_liner": "Writes, summarises and finds things across your Notion pages.",
+  "job": "Notes and docs",
+  "pick": "main",
+  "pick_if": "Your notes already live in Notion.",
+  "notes": "Notion has a free plan, but Notion AI isn't in it. Plus gets a trial; full AI is on Business.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.notion.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

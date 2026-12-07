@@ -1,0 +1,18 @@
+{
+  "id": "visme",
+  "name": "Visme",
+  "aka": [],
+  "url": "https://www.visme.co",
+  "category": "slides-design",
+  "price": "freemium",
+  "one_liner": "Turns your content into infographics, reports and slides.",
+  "job": "Infographics",
+  "pick": "main",
+  "pick_if": "You want reports and infographics with lots of templates.",
+  "notes": "Free plan can't download, and adds a Visme watermark.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.visme.co/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

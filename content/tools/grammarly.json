@@ -1,0 +1,18 @@
+{
+  "id": "grammarly",
+  "name": "Grammarly",
+  "aka": [],
+  "url": "https://www.grammarly.com",
+  "category": "writing",
+  "price": "freemium",
+  "one_liner": "Fixes grammar and spelling as you type.",
+  "job": "Fix my writing",
+  "pick": "main",
+  "pick_if": "You want your writing fixed everywhere you type.",
+  "notes": "Free plan fixes grammar and spelling. Changing your tone needs Pro.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.grammarly.com/plans"
+  ],
+  "added_on": "2026-12-07"
+}

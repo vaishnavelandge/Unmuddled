@@ -1,0 +1,18 @@
+{
+  "id": "speechify",
+  "name": "Speechify",
+  "aka": [],
+  "url": "https://speechify.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Reads any text, PDF or web page out loud to you.",
+  "job": "Listen instead of read",
+  "pick": "main",
+  "pick_if": "You'd rather listen to something than read it.",
+  "notes": "Free plan: 10 standard voices and a few files.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://speechify.com/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

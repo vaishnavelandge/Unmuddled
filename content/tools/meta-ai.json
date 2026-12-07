@@ -1,0 +1,18 @@
+{
+  "id": "meta-ai",
+  "name": "Meta AI",
+  "aka": [],
+  "url": "https://www.meta.ai",
+  "category": "chat-assistants",
+  "price": "freemium",
+  "one_liner": "Meta's helper, built into WhatsApp, Instagram and Messenger.",
+  "job": "Chat assistant",
+  "pick": "similar",
+  "pick_if": "You want AI inside WhatsApp and Instagram.",
+  "notes": "Free for everyday use. Meta One subscriptions add more AI use.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://about.fb.com/news/2026/09/introducing-meta-one/"
+  ],
+  "added_on": "2026-12-07"
+}

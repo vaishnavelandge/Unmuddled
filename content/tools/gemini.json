@@ -1,0 +1,18 @@
+{
+  "id": "gemini",
+  "name": "Gemini",
+  "aka": [],
+  "url": "https://gemini.google.com",
+  "category": "chat-assistants",
+  "price": "freemium",
+  "one_liner": "Google's chat helper. Paid Google AI plans add it inside Gmail and Docs.",
+  "job": "Chat assistant",
+  "pick": "similar",
+  "pick_if": "You live in Google: Gmail, Docs, Android.",
+  "notes": "The app is free. Help inside Gmail and Docs needs a paid Google AI plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://gemini.google/subscriptions/"
+  ],
+  "added_on": "2026-12-07"
+}

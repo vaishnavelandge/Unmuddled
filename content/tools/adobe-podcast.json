@@ -1,0 +1,18 @@
+{
+  "id": "adobe-podcast",
+  "name": "Adobe Podcast",
+  "aka": [],
+  "url": "https://podcast.adobe.com",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Makes a messy recording sound like it was made in a studio.",
+  "job": "Clean up audio",
+  "pick": "main",
+  "pick_if": "You want to fix one bad recording, fast.",
+  "notes": "Free Enhance Speech for audio, with daily limits. Premium adds video and more.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://podcast.adobe.com/en/plans"
+  ],
+  "added_on": "2026-12-07"
+}

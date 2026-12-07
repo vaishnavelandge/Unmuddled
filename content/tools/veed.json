@@ -1,0 +1,18 @@
+{
+  "id": "veed",
+  "name": "VEED",
+  "aka": [],
+  "url": "https://www.veed.io",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Online video editor with subtitles, translation and clean-up tools.",
+  "job": "Edit video",
+  "pick": "similar",
+  "pick_if": "You need subtitles and translations in the browser.",
+  "notes": "Free plan, with limits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.veed.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

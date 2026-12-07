@@ -1,0 +1,18 @@
+{
+  "id": "glide",
+  "name": "Glide",
+  "aka": [],
+  "url": "https://www.glideapps.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Builds apps from a spreadsheet, a prompt or a file.",
+  "job": "Spreadsheet into app",
+  "pick": "similar",
+  "pick_if": "You want an app from a sheet.",
+  "notes": "Free plan with limits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.glideapps.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

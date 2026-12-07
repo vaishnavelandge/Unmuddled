@@ -25,6 +25,8 @@ export function lintTool(fileName: string, raw: string): Finding[] {
   for (const u of [t.url, ...t.sources]) {
     if (!u.startsWith("https://")) out.push({ level: "error", message: `${u} should start with https://` });
   }
-  if (t.checked_on && t.checked_on < t.added_on) out.push({ level: "warning", message: "checked_on is before added_on" });
+  for (const f of [...t.basic, ...t.advanced]) {
+    if (f.sample) out.push({ level: "warning", message: `feature "${f.name}" is a sample lesson: check it against the tool before removing "sample"` });
+  }
   return out;
 }

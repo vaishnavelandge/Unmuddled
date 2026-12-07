@@ -1,0 +1,18 @@
+{
+  "id": "whimsical",
+  "name": "Whimsical",
+  "aka": [],
+  "url": "https://whimsical.com",
+  "category": "slides-design",
+  "price": "freemium",
+  "one_liner": "A shared board for mind maps, flowcharts and docs.",
+  "job": "Turn text into visuals",
+  "pick": "similar",
+  "pick_if": "You want mind maps and flowcharts you keep editing.",
+  "notes": "Free forever, with a monthly limit on board items. Free exports are watermarked.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://whimsical.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "v0",
+  "name": "v0",
+  "aka": [],
+  "url": "https://v0.app",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "An AI helper that designs and builds web apps.",
+  "job": "Build an app by chatting",
+  "pick": "similar",
+  "pick_if": "You want good-looking web pages and screens.",
+  "notes": "Free: 7 messages a day. Moved from v0.dev to v0.app.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://v0.app/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

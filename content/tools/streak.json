@@ -1,0 +1,18 @@
+{
+  "id": "streak",
+  "name": "Streak",
+  "aka": [],
+  "url": "https://www.streak.com",
+  "category": "email-browser",
+  "price": "freemium",
+  "one_liner": "Turns Gmail into a simple sales tracker, with email open tracking.",
+  "job": "Email tracking",
+  "pick": "similar",
+  "pick_if": "You also want to track deals inside Gmail.",
+  "notes": "Free plan includes email tracking. Sales pipelines are paid.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.streak.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

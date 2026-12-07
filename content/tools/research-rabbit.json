@@ -1,0 +1,18 @@
+{
+  "id": "research-rabbit",
+  "name": "Research Rabbit",
+  "aka": [],
+  "url": "https://www.researchrabbit.ai",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Shows a map of papers connected to the ones you like.",
+  "job": "Map research",
+  "pick": "main",
+  "pick_if": "You want to discover papers by following links between them.",
+  "notes": "Free forever plan. ResearchRabbit+ is about $10 a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.researchrabbit.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

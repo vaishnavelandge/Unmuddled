@@ -1,0 +1,18 @@
+{
+  "id": "lalal-ai",
+  "name": "LALAL.AI",
+  "aka": [],
+  "url": "https://www.lalal.ai",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Splits a song into vocals and instruments.",
+  "job": "Split songs",
+  "pick": "main",
+  "pick_if": "You want a song split into vocals and instruments.",
+  "notes": "Always-free Starter plan: 10 minutes.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.lalal.ai/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -6,12 +6,12 @@ const base = {
   id: "demo",
   name: "Demo",
   url: "https://demo.example",
-  category: "study",
+  category: "study-research",
   price: "free",
   one_liner: "Does a thing.",
-  like_im_10: "It helps you do a thing.",
-  good_for: ["a", "b", "c"],
-  start_steps: ["one", "two", "three"],
+  job: "Find research",
+  pick: "main",
+  pick_if: "You want a thing.",
   added_on: "2026-12-01",
   checked_on: "2026-12-02",
   sources: ["https://demo.example"],
@@ -28,7 +28,14 @@ test("samples only warn", () => {
   assert.equal(r.length, 2);
 });
 test("id must match the file name", () => assert.equal(errors({}, "other.json").length, 1));
-test("needs exactly 3 start steps", () => assert.ok(errors({ start_steps: ["one", "two"] }).length > 0));
+test("start steps, if given, must be exactly 3", () => assert.ok(errors({ start_steps: ["one", "two"] }).length > 0));
+test("job and pick are required", () => assert.ok(errors({ job: "" }).length > 0 && errors({ pick: "best" }).length > 0));
+test("sample lessons only warn", () => {
+  const f = { id: "x", name: "X", one_liner: "x", sample: true };
+  const r = run({ basic: [f] });
+  assert.equal(r.length, 1);
+  assert.equal(r[0].level, "warning");
+});
 test("unknown category fails", () => assert.ok(errors({ category: "cooking" }).length > 0));
 test("bad JSON fails", () => assert.equal(lintTool("demo.json", "{nope").length, 1));
 test("duplicate feature ids fail", () => {

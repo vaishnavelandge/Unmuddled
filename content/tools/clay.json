@@ -1,0 +1,18 @@
+{
+  "id": "clay",
+  "name": "Clay",
+  "aka": [],
+  "url": "https://www.clay.com",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "A table that fills in details about people and companies from lots of sources.",
+  "job": "Research leads",
+  "pick": "main",
+  "pick_if": "You want detailed lists of people and companies.",
+  "notes": "Free plan with limited credits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.clay.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

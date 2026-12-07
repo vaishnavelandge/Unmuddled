@@ -1,0 +1,18 @@
+{
+  "id": "khanmigo",
+  "name": "Khanmigo",
+  "aka": [],
+  "url": "https://www.khanmigo.ai",
+  "category": "study-research",
+  "price": "paid",
+  "one_liner": "Khan Academy's AI tutor for school subjects.",
+  "job": "Tutor",
+  "pick": "main",
+  "pick_if": "You want a patient tutor for school subjects.",
+  "notes": "Free for teachers. Learners and parents pay about $4 a month (US pricing).",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.khanmigo.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

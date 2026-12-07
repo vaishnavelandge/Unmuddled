@@ -1,27 +1,18 @@
 {
   "id": "descript",
   "name": "Descript",
+  "aka": [],
   "url": "https://www.descript.com",
   "category": "video",
   "price": "freemium",
   "one_liner": "Edit a video by editing its words, like a document.",
-  "like_im_10": "It writes down everything said in your video. Delete a word from the text, and it disappears from the video too.",
-  "good_for": [
-    "Cutting mistakes out of a video",
-    "Editing podcasts",
-    "Adding captions"
-  ],
-  "start_steps": [
-    "Download Descript and sign up.",
-    "Drop in a video or audio file.",
-    "Edit the text it writes out, and the video follows."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "job": "Edit video",
+  "pick": "main",
+  "pick_if": "You edit talking videos and want it as easy as a document.",
+  "notes": "Free plan, no card needed.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://www.descript.com"
+    "https://www.descript.com/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "copy-ai",
+  "name": "Copy.ai",
+  "aka": [],
+  "url": "https://www.copy.ai",
+  "category": "writing",
+  "price": "paid",
+  "one_liner": "An AI platform for sales and marketing teams: prospecting, content and more.",
+  "job": "Marketing writing",
+  "pick": "similar",
+  "pick_if": "Your team does sales and marketing work at scale.",
+  "notes": "No free plan listed; from about $29 a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.copy.ai/prices"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "loom",
+  "name": "Loom",
+  "aka": [],
+  "url": "https://www.loom.com",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Record your screen and face to send a quick video instead of a meeting.",
+  "job": "Video messages",
+  "pick": "main",
+  "pick_if": "You want to explain something without a meeting.",
+  "notes": "Free: 25 videos, up to 5 minutes each.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.loom.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "crystal",
+  "name": "Crystal",
+  "aka": [],
+  "url": "https://www.crystalknows.com",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "Guesses someone's personality from their profile and tells you how to write to them.",
+  "job": "Personality insights",
+  "pick": "main",
+  "pick_if": "You want to tailor how you write to someone.",
+  "notes": "Free plan that never expires.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.crystalknows.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

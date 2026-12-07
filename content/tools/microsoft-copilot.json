@@ -1,0 +1,18 @@
+{
+  "id": "microsoft-copilot",
+  "name": "Microsoft Copilot",
+  "aka": [],
+  "url": "https://copilot.microsoft.com",
+  "category": "chat-assistants",
+  "price": "freemium",
+  "one_liner": "Microsoft's chat helper. With Microsoft 365 plans it's also in Word, Excel and Outlook.",
+  "job": "Chat assistant",
+  "pick": "similar",
+  "pick_if": "Your work uses Microsoft 365.",
+  "notes": "Free to use. In Word, Excel and Outlook it needs Microsoft 365 Personal or higher.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals"
+  ],
+  "added_on": "2026-12-07"
+}

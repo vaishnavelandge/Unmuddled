@@ -1,0 +1,18 @@
+{
+  "id": "clipdrop",
+  "name": "Clipdrop",
+  "aka": [],
+  "url": "https://clipdrop.co",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Quick photo fixes: remove objects, change the lighting, make it bigger.",
+  "job": "Photo clean-up",
+  "pick": "similar",
+  "pick_if": "You want lots of small photo fixes in one place.",
+  "notes": "Free plan: about 20 uses a day of each tool.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://clipdrop.co/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

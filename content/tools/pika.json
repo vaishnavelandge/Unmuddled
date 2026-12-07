@@ -1,0 +1,18 @@
+{
+  "id": "pika",
+  "name": "Pika",
+  "aka": [],
+  "url": "https://pika.art",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Makes short video clips with AI.",
+  "job": "Video from text",
+  "pick": "similar",
+  "pick_if": "You want quick, playful clips.",
+  "notes": "Free plan: all models, no watermark, no commercial use.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://pika.art/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

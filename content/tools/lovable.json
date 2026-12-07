@@ -1,27 +1,18 @@
 {
   "id": "lovable",
   "name": "Lovable",
+  "aka": [],
   "url": "https://lovable.dev",
-  "category": "build-apps",
+  "category": "build-apps-sites",
   "price": "freemium",
   "one_liner": "Describe an app in plain words and it builds it for you.",
-  "like_im_10": "You explain the app you want, like 'a to-do list with colours', and it writes the code and shows you the app working.",
-  "good_for": [
-    "Trying out an app idea",
-    "Building a simple website",
-    "Making a tool just for you"
-  ],
-  "start_steps": [
-    "Open Lovable and sign up.",
-    "Describe the app you want in a few sentences.",
-    "Try the app it makes, then ask for changes in plain words."
-  ],
-  "added_on": "2026-12-01",
-  "checked_on": "",
+  "job": "Build an app by chatting",
+  "pick": "main",
+  "pick_if": "You want a full app without writing code.",
+  "notes": "Free plan.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://lovable.dev"
+    "https://lovable.dev/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

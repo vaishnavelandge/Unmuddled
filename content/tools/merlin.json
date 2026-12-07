@@ -1,0 +1,18 @@
+{
+  "id": "merlin",
+  "name": "Merlin",
+  "aka": [],
+  "url": "https://www.getmerlin.in",
+  "category": "email-browser",
+  "price": "paid",
+  "one_liner": "An AI assistant that works in your browser.",
+  "job": "Browser AI",
+  "pick": "main",
+  "pick_if": "You want AI help on any web page.",
+  "notes": "Pricing page lists only paid plans.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.getmerlin.in/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

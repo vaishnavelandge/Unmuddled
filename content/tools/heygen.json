@@ -1,0 +1,18 @@
+{
+  "id": "heygen",
+  "name": "HeyGen",
+  "aka": [],
+  "url": "https://www.heygen.com",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Makes a video of a talking presenter from your script.",
+  "job": "Talking presenter",
+  "pick": "main",
+  "pick_if": "You want a quick talking-avatar video.",
+  "notes": "Free: 3 short watermarked videos a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.heygen.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

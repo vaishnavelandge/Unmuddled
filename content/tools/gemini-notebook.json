@@ -1,26 +1,4 @@
 {
-  "id": "notebooklm",
-  "name": "NotebookLM",
-  "url": "https://notebooklm.google.com",
-  "category": "study",
-  "price": "free",
-  "one_liner": "Give it your notes or PDFs and it explains them, even as a mini podcast.",
-  "like_im_10": "A study buddy that only reads what you give it. Drop in your notes or PDFs and ask questions, and it answers from them with links to the exact spot.",
-  "good_for": [
-    "Revising from lecture notes",
-    "Understanding a long report fast",
-    "Listening to your notes as a mini podcast"
-  ],
-  "start_steps": [
-    "Open NotebookLM and sign in with Google.",
-    "Make a notebook and add PDFs, docs or links.",
-    "Ask a question, or make an Audio Overview."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
-  "sources": [
-    "https://notebooklm.google.com"
-  ],
   "basic": [
     {
       "id": "ask-questions",
@@ -48,12 +26,14 @@
           }
         ],
         "try_task": "Add one of your own documents and ask it: what are the three main points?"
-      }
+      },
+      "sample": true
     },
     {
       "id": "summaries",
       "name": "Summaries",
-      "one_liner": "Get the main points of a long document in seconds."
+      "one_liner": "Get the main points of a long document in seconds.",
+      "sample": true
     }
   ],
   "advanced": [
@@ -72,7 +52,7 @@
         "flashcards": [
           {
             "front": "What is an Audio Overview?",
-            "back": "A podcast-style chat about your own notes, made by NotebookLM."
+            "back": "A podcast-style chat about your own notes, made by Gemini Notebook."
           },
           {
             "front": "What does it use to make the show?",
@@ -84,13 +64,32 @@
           }
         ],
         "try_task": "Add one of your lecture PDFs and make an Audio Overview of it."
-      }
+      },
+      "sample": true
     },
     {
       "id": "study-guides",
       "name": "Study guides and FAQs",
-      "one_liner": "Makes revision notes and question lists from your files."
+      "one_liner": "Makes revision notes and question lists from your files.",
+      "sample": true
     }
   ],
-  "sample": true
+  "added_on": "2026-12-07",
+  "id": "gemini-notebook",
+  "name": "Gemini Notebook",
+  "aka": [
+    "NotebookLM"
+  ],
+  "url": "https://notebook.google",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "A study buddy that works from the sources you give it, and can turn your notes into audio and video summaries.",
+  "job": "Study your own notes",
+  "pick": "main",
+  "pick_if": "You want to study from your own files.",
+  "notes": "Free with a Google account. Google AI plans raise the limits. Renamed from NotebookLM in July 2026.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://support.google.com/gemininotebook/answer/16213268"
+  ]
 }

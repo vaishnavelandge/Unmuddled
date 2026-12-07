@@ -1,0 +1,18 @@
+{
+  "id": "taplio",
+  "name": "Taplio",
+  "aka": [],
+  "url": "https://taplio.com",
+  "category": "sales-outreach",
+  "price": "paid",
+  "one_liner": "Helps you write and schedule LinkedIn posts.",
+  "job": "LinkedIn posts",
+  "pick": "main",
+  "pick_if": "You want to grow on LinkedIn.",
+  "notes": "No free plan: 7-day free trial.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://taplio.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

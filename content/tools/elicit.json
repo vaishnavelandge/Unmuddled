@@ -1,0 +1,18 @@
+{
+  "id": "elicit",
+  "name": "Elicit",
+  "aka": [],
+  "url": "https://elicit.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Searches over 100 million research papers for you and sums up what they found.",
+  "job": "Find research",
+  "pick": "similar",
+  "pick_if": "You want to dig through lots of papers at once.",
+  "notes": "Free Basic plan with unlimited search. Comparison tables are a paid feature.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://elicit.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "beautiful-ai",
+  "name": "Beautiful.ai",
+  "aka": [],
+  "url": "https://www.beautiful.ai",
+  "category": "slides-design",
+  "price": "paid",
+  "one_liner": "Slides that tidy their own layout as you add things.",
+  "job": "Make slides",
+  "pick": "similar",
+  "pick_if": "You care most about neat, on-brand layouts.",
+  "notes": "No free plan. 14-day free trial needs a card. Free for a year for students with a .edu email.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.beautiful.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

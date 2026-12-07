@@ -1,0 +1,18 @@
+{
+  "id": "semantic-scholar",
+  "name": "Semantic Scholar",
+  "aka": [],
+  "url": "https://www.semanticscholar.org",
+  "category": "study-research",
+  "price": "free",
+  "one_liner": "A free search engine for millions of research papers.",
+  "job": "Find research",
+  "pick": "similar",
+  "pick_if": "You want a free, plain paper search.",
+  "notes": "",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.semanticscholar.org/about"
+  ],
+  "added_on": "2026-12-07"
+}

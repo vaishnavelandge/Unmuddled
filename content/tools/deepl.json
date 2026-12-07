@@ -1,0 +1,18 @@
+{
+  "id": "deepl",
+  "name": "DeepL",
+  "aka": [],
+  "url": "https://www.deepl.com",
+  "category": "writing",
+  "price": "freemium",
+  "one_liner": "Translates text very naturally between many languages.",
+  "job": "Translate",
+  "pick": "main",
+  "pick_if": "You want natural-sounding translations.",
+  "notes": "Free: 50,000 characters a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.deepl.com/pro"
+  ],
+  "added_on": "2026-12-07"
+}

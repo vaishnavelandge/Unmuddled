@@ -1,0 +1,18 @@
+{
+  "id": "ideogram",
+  "name": "Ideogram",
+  "aka": [],
+  "url": "https://ideogram.ai",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Makes pictures, and is good at putting readable words in them.",
+  "job": "Make pictures",
+  "pick": "similar",
+  "pick_if": "The picture needs words in it, like a poster.",
+  "notes": "Free accounts get weekly credits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://ideogram.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

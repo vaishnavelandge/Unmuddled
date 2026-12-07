@@ -1,0 +1,18 @@
+{
+  "id": "granola",
+  "name": "Granola",
+  "aka": [],
+  "url": "https://www.granola.ai",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "A notepad that listens to your meeting and tidies your notes after.",
+  "job": "Meeting notes",
+  "pick": "main",
+  "pick_if": "You don't want a bot joining your calls.",
+  "notes": "Free Basic plan. No bot joins your call.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.granola.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

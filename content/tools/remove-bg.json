@@ -1,27 +1,18 @@
 {
   "id": "remove-bg",
   "name": "remove.bg",
+  "aka": [],
   "url": "https://www.remove.bg",
   "category": "images",
   "price": "freemium",
   "one_liner": "Cuts the background out of any photo in one click.",
-  "like_im_10": "Upload a photo and it removes everything behind the person or thing, so you can put them on any background.",
-  "good_for": [
-    "Profile pictures",
-    "Product photos",
-    "Making stickers or cut-outs"
-  ],
-  "start_steps": [
-    "Open remove.bg.",
-    "Upload a photo.",
-    "Download the picture with the background gone."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "job": "Photo clean-up",
+  "pick": "main",
+  "pick_if": "You just want the background gone, nothing else.",
+  "notes": "Free previews; full-size downloads cost credits.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://www.remove.bg"
+    "https://www.remove.bg/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

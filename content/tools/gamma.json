@@ -1,27 +1,18 @@
 {
   "id": "gamma",
   "name": "Gamma",
+  "aka": [],
   "url": "https://gamma.app",
-  "category": "slides",
+  "category": "slides-design",
   "price": "freemium",
-  "one_liner": "Type an idea and get a finished slide deck in about a minute.",
-  "like_im_10": "You tell it what your talk is about, and it makes the slides for you, with words, layout and pictures. Then you fix the bits you want to change.",
-  "good_for": [
-    "A first draft of a presentation",
-    "Turning notes into slides",
-    "A quick one-page web page or document"
-  ],
-  "start_steps": [
-    "Open Gamma and sign up.",
-    "Choose Create new, then type what your slides are about.",
-    "Check the outline, press Generate, then edit any slide."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "one_liner": "Type an idea and get a finished slide deck or web page in about a minute.",
+  "job": "Make slides",
+  "pick": "main",
+  "pick_if": "You want a whole deck from one idea, fast.",
+  "notes": "Free plan: 400 credits when you sign up, up to 10 slides per prompt.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://gamma.app"
+    "https://gamma.app/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

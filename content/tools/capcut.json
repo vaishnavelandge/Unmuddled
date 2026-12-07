@@ -1,0 +1,18 @@
+{
+  "id": "capcut",
+  "name": "CapCut",
+  "aka": [],
+  "url": "https://www.capcut.com",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Easy video editor with automatic captions and effects.",
+  "job": "Edit video",
+  "pick": "similar",
+  "pick_if": "You edit for social media on your phone.",
+  "notes": "Free online editor, with a paid upgrade.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.capcut.com"
+  ],
+  "added_on": "2026-12-07"
+}

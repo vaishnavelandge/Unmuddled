@@ -1,0 +1,18 @@
+{
+  "id": "jasper",
+  "name": "Jasper",
+  "aka": [],
+  "url": "https://www.jasper.ai",
+  "category": "writing",
+  "price": "paid",
+  "one_liner": "Writes marketing content in your brand's voice.",
+  "job": "Marketing writing",
+  "pick": "main",
+  "pick_if": "A company needs on-brand copy.",
+  "notes": "No free plan: 7-day free trial.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.jasper.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

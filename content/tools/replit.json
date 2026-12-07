@@ -1,0 +1,18 @@
+{
+  "id": "replit",
+  "name": "Replit",
+  "aka": [],
+  "url": "https://replit.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "Write, run and publish apps in your browser, with an AI agent to help.",
+  "job": "Build an app by chatting",
+  "pick": "similar",
+  "pick_if": "You want to build, run and host in one place.",
+  "notes": "Free to start.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://replit.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

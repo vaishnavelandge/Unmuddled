@@ -1,0 +1,18 @@
+{
+  "id": "decktopus",
+  "name": "Decktopus",
+  "aka": [],
+  "url": "https://www.decktopus.com",
+  "category": "slides-design",
+  "price": "paid",
+  "one_liner": "Type a topic or upload a file and it builds the whole deck.",
+  "job": "Make slides",
+  "pick": "similar",
+  "pick_if": "You already have a document to turn into slides.",
+  "notes": "No free plan listed on its pricing page.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.decktopus.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

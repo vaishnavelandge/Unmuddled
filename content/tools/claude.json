@@ -1,42 +1,18 @@
 {
   "id": "claude",
   "name": "Claude",
+  "aka": [],
   "url": "https://claude.ai",
   "category": "chat-assistants",
   "price": "freemium",
-  "one_liner": "Chat with an AI that helps you write, think, learn and make things.",
-  "like_im_10": "A very well-read helper you can talk to. Ask it to explain something, help write an email, or plan a project, and it answers in plain words.",
-  "good_for": [
-    "Explaining hard topics simply",
-    "Writing and editing",
-    "Planning and thinking things through"
-  ],
-  "start_steps": [
-    "Open claude.ai and sign up.",
-    "Type what you need help with, like you'd tell a friend.",
-    "Ask follow-up questions until the answer fits."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "one_liner": "A helper you chat with that explains, writes and makes things with you.",
+  "job": "Chat assistant",
+  "pick": "similar",
+  "pick_if": "You write a lot, work with long documents or build things.",
+  "notes": "Free plan with usage limits. Pro and Max are paid.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://claude.ai",
-    "https://www.anthropic.com/claude"
+    "https://claude.com/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true,
-  "models": [
-    {
-      "name": "Haiku",
-      "when": "Quick, simple jobs where speed matters most."
-    },
-    {
-      "name": "Sonnet",
-      "when": "Everyday work: writing, explaining and planning."
-    },
-    {
-      "name": "Opus",
-      "when": "The hardest jobs, like long, tricky problems. NEEDS CHECK: which models each plan includes."
-    }
-  ]
+  "added_on": "2026-12-07"
 }

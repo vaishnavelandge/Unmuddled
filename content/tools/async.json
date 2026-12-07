@@ -1,0 +1,20 @@
+{
+  "id": "async",
+  "name": "Async",
+  "aka": [
+    "Podcastle"
+  ],
+  "url": "https://async.com",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Record, edit and clean up podcasts and audio.",
+  "job": "Make podcasts",
+  "pick": "main",
+  "pick_if": "You want to record and edit a whole podcast.",
+  "notes": "podcastle.ai now redirects to async.com. Free plan, no card needed.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://async.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "soundraw",
+  "name": "Soundraw",
+  "aka": [],
+  "url": "https://soundraw.io",
+  "category": "music-voice",
+  "price": "paid",
+  "one_liner": "Makes background music you can tweak to fit your video.",
+  "job": "Background music",
+  "pick": "main",
+  "pick_if": "You want to tweak a track to fit your video.",
+  "notes": "No free plan listed; from about $17 a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://soundraw.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

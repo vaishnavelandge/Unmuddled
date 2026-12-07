@@ -1,0 +1,18 @@
+{
+  "id": "moises",
+  "name": "Moises",
+  "aka": [],
+  "url": "https://moises.ai",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Separates instruments so you can practise along or sing karaoke.",
+  "job": "Split songs",
+  "pick": "similar",
+  "pick_if": "You're a musician who wants to practise along.",
+  "notes": "Free plan with limited monthly uploads.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://moises.ai/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

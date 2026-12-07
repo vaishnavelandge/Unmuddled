@@ -1,0 +1,18 @@
+{
+  "id": "scribe",
+  "name": "Scribe",
+  "aka": [],
+  "url": "https://scribe.com",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Watches you do a task and turns it into a step-by-step guide.",
+  "job": "How-to guides",
+  "pick": "main",
+  "pick_if": "You want to show someone how to do a task.",
+  "notes": "Free: up to 10 guides. Moved from scribehow.com to scribe.com.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://scribe.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

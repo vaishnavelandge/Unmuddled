@@ -1,0 +1,18 @@
+{
+  "id": "magnific",
+  "name": "Magnific",
+  "aka": [],
+  "url": "https://www.magnific.com",
+  "category": "images",
+  "price": "paid",
+  "one_liner": "Makes small images bigger and sharper.",
+  "job": "Sharper images",
+  "pick": "main",
+  "pick_if": "You want the most detail and don't mind paying.",
+  "notes": "Upscaling is on paid plans. Moved from magnific.ai to magnific.com.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.magnific.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

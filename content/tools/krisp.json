@@ -1,0 +1,18 @@
+{
+  "id": "krisp",
+  "name": "Krisp",
+  "aka": [],
+  "url": "https://krisp.ai",
+  "category": "music-voice",
+  "price": "paid",
+  "one_liner": "Removes background noise on calls, and can take meeting notes.",
+  "job": "Clean up audio",
+  "pick": "similar",
+  "pick_if": "You want noise blocked live on calls.",
+  "notes": "No free plan: 7-day free trial.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://krisp.ai/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

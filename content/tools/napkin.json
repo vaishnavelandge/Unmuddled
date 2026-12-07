@@ -1,27 +1,18 @@
 {
   "id": "napkin",
   "name": "Napkin",
+  "aka": [],
   "url": "https://www.napkin.ai",
-  "category": "slides",
+  "category": "slides-design",
   "price": "freemium",
   "one_liner": "Paste your text and it turns it into diagrams and charts.",
-  "like_im_10": "You paste some writing, and it draws a picture that explains it, like a flowchart or a mind map. Great when words alone feel boring.",
-  "good_for": [
-    "Making a process easy to see",
-    "Adding visuals to slides or posts",
-    "Explaining an idea in one picture"
-  ],
-  "start_steps": [
-    "Open Napkin and sign up.",
-    "Paste or type your text.",
-    "Pick a part of the text and choose a visual you like."
-  ],
-  "added_on": "2026-12-03",
-  "checked_on": "",
+  "job": "Turn text into visuals",
+  "pick": "main",
+  "pick_if": "You have words and need a diagram.",
+  "notes": "Free plan: 500 AI credits a week, but free exports carry Napkin branding.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://www.napkin.ai"
+    "https://www.napkin.ai/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

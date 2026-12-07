@@ -1,0 +1,18 @@
+{
+  "id": "opusclip",
+  "name": "OpusClip",
+  "aka": [],
+  "url": "https://www.opus.pro",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Cuts a long video into short clips for social media.",
+  "job": "Long video into clips",
+  "pick": "main",
+  "pick_if": "You want short social clips from one long video.",
+  "notes": "Free: 60 credits a month, clips are watermarked.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.opus.pro/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

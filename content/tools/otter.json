@@ -1,27 +1,18 @@
 {
   "id": "otter",
   "name": "Otter",
+  "aka": [],
   "url": "https://otter.ai",
-  "category": "meetings",
+  "category": "meetings-productivity",
   "price": "freemium",
   "one_liner": "Joins your meetings and writes the notes for you.",
-  "like_im_10": "It listens to your meeting and types out what everyone says, then gives you a short summary of what was decided.",
-  "good_for": [
-    "Meeting notes you don't have to write",
-    "Lectures and interviews",
-    "Finding what someone said last week"
-  ],
-  "start_steps": [
-    "Open Otter and sign up.",
-    "Connect your calendar, or press Record.",
-    "After the meeting, read the notes and summary."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want live transcripts you can share.",
+  "notes": "Free Basic plan: 300 minutes a month.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://otter.ai"
+    "https://otter.ai/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "quizlet",
+  "name": "Quizlet",
+  "aka": [],
+  "url": "https://quizlet.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Flashcards and study games to learn anything.",
+  "job": "Flashcards and tests",
+  "pick": "main",
+  "pick_if": "You learn best with flashcards and practice tests.",
+  "notes": "Free to use. Quizlet Plus is a paid upgrade (about $20 a year in the US).",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://quizlet.com/upgrade"
+  ],
+  "added_on": "2026-12-07"
+}

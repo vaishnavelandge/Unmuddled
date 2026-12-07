@@ -1,0 +1,18 @@
+{
+  "id": "plus-ai",
+  "name": "Plus AI",
+  "aka": [],
+  "url": "https://plusai.com",
+  "category": "slides-design",
+  "price": "paid",
+  "one_liner": "Makes and edits slides inside Google Slides and PowerPoint.",
+  "job": "Make slides",
+  "pick": "similar",
+  "pick_if": "You have to stay inside Google Slides or PowerPoint.",
+  "notes": "No free plan: 7-day free trial. Moved from plusdocs.com to plusai.com.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://plusai.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

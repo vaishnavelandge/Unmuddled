@@ -1,0 +1,18 @@
+{
+  "id": "calendly",
+  "name": "Calendly",
+  "aka": [],
+  "url": "https://calendly.com",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "A link people use to book time with you, with no back-and-forth.",
+  "job": "Book meetings",
+  "pick": "main",
+  "pick_if": "You want no more back-and-forth about times.",
+  "notes": "Free: one type of meeting, one calendar.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://calendly.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hunter",
+  "name": "Hunter",
+  "aka": [],
+  "url": "https://hunter.io",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "Finds the email address of someone at a company, and checks it's real.",
+  "job": "Find contacts",
+  "pick": "similar",
+  "pick_if": "You want one person's email, fast.",
+  "notes": "Free: 50 credits a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://hunter.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

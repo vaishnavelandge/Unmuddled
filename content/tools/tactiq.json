@@ -1,0 +1,18 @@
+{
+  "id": "tactiq",
+  "name": "Tactiq",
+  "aka": [],
+  "url": "https://tactiq.io",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Live transcripts of Google Meet, Zoom and Teams calls.",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want a light transcript with no bot.",
+  "notes": "Free: 10 transcripts a month, no bot.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://tactiq.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

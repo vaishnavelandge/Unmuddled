@@ -1,0 +1,18 @@
+{
+  "id": "sudowrite",
+  "name": "Sudowrite",
+  "aka": [],
+  "url": "https://www.sudowrite.com",
+  "category": "writing",
+  "price": "paid",
+  "one_liner": "A writing partner for stories: ideas, scenes and rewrites.",
+  "job": "Write stories",
+  "pick": "main",
+  "pick_if": "You write fiction.",
+  "notes": "Free trial only.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.sudowrite.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

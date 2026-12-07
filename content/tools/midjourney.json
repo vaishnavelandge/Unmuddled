@@ -1,0 +1,18 @@
+{
+  "id": "midjourney",
+  "name": "Midjourney",
+  "aka": [],
+  "url": "https://www.midjourney.com",
+  "category": "images",
+  "price": "paid",
+  "one_liner": "Makes beautiful, artistic pictures from a short description.",
+  "job": "Make pictures",
+  "pick": "main",
+  "pick_if": "You want the most artistic, beautiful results.",
+  "notes": "No free plan; from about $10 a month. A small trial exists only in the separate niji·journey app.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026"
+  ],
+  "added_on": "2026-12-07"
+}

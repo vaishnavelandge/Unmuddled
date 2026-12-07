@@ -1,0 +1,18 @@
+{
+  "id": "motion",
+  "name": "Motion",
+  "aka": [],
+  "url": "https://www.usemotion.com",
+  "category": "meetings-productivity",
+  "price": "paid",
+  "one_liner": "Plans your day by fitting your tasks into your calendar.",
+  "job": "Plan your day",
+  "pick": "main",
+  "pick_if": "You want AI to plan your whole day.",
+  "notes": "Free trial only.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.usemotion.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

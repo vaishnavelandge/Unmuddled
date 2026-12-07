@@ -1,0 +1,18 @@
+{
+  "id": "playground",
+  "name": "Playground",
+  "aka": [],
+  "url": "https://playgroundai.com",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "An image maker and design tool with lots of templates.",
+  "job": "Designs and prints",
+  "pick": "main",
+  "pick_if": "You want designs from templates, plus AI images.",
+  "notes": "Free plan: 5 images every 3 hours.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://playgroundai.com/design/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

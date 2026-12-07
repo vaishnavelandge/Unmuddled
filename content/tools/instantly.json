@@ -1,0 +1,18 @@
+{
+  "id": "instantly",
+  "name": "Instantly",
+  "aka": [],
+  "url": "https://instantly.ai",
+  "category": "sales-outreach",
+  "price": "paid",
+  "one_liner": "Sends cold email campaigns and keeps track of the replies.",
+  "job": "Cold email",
+  "pick": "similar",
+  "pick_if": "You send cold email at large scale.",
+  "notes": "No free plan listed; from about $47 a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://instantly.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

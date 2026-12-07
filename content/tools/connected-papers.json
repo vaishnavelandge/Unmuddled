@@ -1,0 +1,18 @@
+{
+  "id": "connected-papers",
+  "name": "Connected Papers",
+  "aka": [],
+  "url": "https://www.connectedpapers.com",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Draws a picture of research papers related to one paper.",
+  "job": "Map research",
+  "pick": "similar",
+  "pick_if": "You want one quick picture around a single paper.",
+  "notes": "Free: 5 graphs a month. Paid plans are unlimited.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://connectedpapers.substack.com/p/announcing-premium-accounts-multi-22-07-28"
+  ],
+  "added_on": "2026-12-07"
+}

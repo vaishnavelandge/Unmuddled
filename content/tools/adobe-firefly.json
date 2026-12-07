@@ -1,0 +1,18 @@
+{
+  "id": "adobe-firefly",
+  "name": "Adobe Firefly",
+  "aka": [],
+  "url": "https://firefly.adobe.com",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Adobe's picture and video maker, also built into Photoshop.",
+  "job": "Make pictures",
+  "pick": "similar",
+  "pick_if": "You use Photoshop, or need pictures for work.",
+  "notes": "Free plan: a few free generations a day.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.adobe.com/products/firefly/plans.html"
+  ],
+  "added_on": "2026-12-07"
+}

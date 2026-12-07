@@ -1,0 +1,18 @@
+{
+  "id": "tl-dv",
+  "name": "tl;dv",
+  "aka": [],
+  "url": "https://tldv.io",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Records your calls, transcribes them and takes notes.",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want to clip and share key moments.",
+  "notes": "Free to start.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://tldv.io/pricing/"
+  ],
+  "added_on": "2026-12-07"
+}

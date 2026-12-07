@@ -1,0 +1,18 @@
+{
+  "id": "invideo",
+  "name": "InVideo",
+  "aka": [],
+  "url": "https://invideo.io",
+  "category": "video",
+  "price": "paid",
+  "one_liner": "Turns text into videos with AI, including voiceovers.",
+  "job": "Full video from a prompt",
+  "pick": "main",
+  "pick_if": "You want a whole video with voiceover from one prompt.",
+  "notes": "No free plan listed on its pricing page.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://invideo.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

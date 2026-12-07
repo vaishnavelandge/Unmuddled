@@ -1,0 +1,18 @@
+{
+  "id": "superhuman",
+  "name": "Superhuman",
+  "aka": [],
+  "url": "https://superhuman.com",
+  "category": "email-browser",
+  "price": "paid",
+  "one_liner": "A very fast email app with AI that writes replies and sorts your inbox.",
+  "job": "Email app",
+  "pick": "main",
+  "pick_if": "Fast email is worth paying for.",
+  "notes": "Email is on paid plans. Same company as Grammarly.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://superhuman.com/plans"
+  ],
+  "added_on": "2026-12-07"
+}

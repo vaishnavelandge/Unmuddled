@@ -1,27 +1,18 @@
 {
   "id": "elevenlabs",
   "name": "ElevenLabs",
+  "aka": [],
   "url": "https://elevenlabs.io",
   "category": "music-voice",
   "price": "freemium",
   "one_liner": "Turns any text into a natural-sounding voice.",
-  "like_im_10": "You type words, and it reads them out loud in a voice that sounds like a real person.",
-  "good_for": [
-    "Voice-overs for videos",
-    "Listening to long text instead of reading",
-    "Narrating a story or slides"
-  ],
-  "start_steps": [
-    "Open ElevenLabs and sign up.",
-    "Paste the text you want read out.",
-    "Pick a voice and press Generate."
-  ],
-  "added_on": "2026-10-20",
-  "checked_on": "",
+  "job": "Text to voice",
+  "pick": "main",
+  "pick_if": "You want the most natural-sounding voices.",
+  "notes": "Free: 10,000 credits a month.",
+  "checked_on": "2026-12-07",
   "sources": [
-    "https://elevenlabs.io"
+    "https://elevenlabs.io/pricing"
   ],
-  "basic": [],
-  "advanced": [],
-  "sample": true
+  "added_on": "2026-12-07"
 }

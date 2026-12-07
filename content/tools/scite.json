@@ -1,0 +1,18 @@
+{
+  "id": "scite",
+  "name": "scite",
+  "aka": [],
+  "url": "https://scite.ai",
+  "category": "study-research",
+  "price": "paid",
+  "one_liner": "Shows whether other papers back up or argue with a paper.",
+  "job": "Check research",
+  "pick": "main",
+  "pick_if": "You want to know if a paper is backed up or argued with.",
+  "notes": "No free plan: 7-day free trial, then it charges you.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://scite.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

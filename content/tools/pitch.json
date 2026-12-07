@@ -1,0 +1,18 @@
+{
+  "id": "pitch",
+  "name": "Pitch",
+  "aka": [],
+  "url": "https://pitch.com",
+  "category": "slides-design",
+  "price": "freemium",
+  "one_liner": "A slide app for teams that can write your first draft.",
+  "job": "Make slides",
+  "pick": "similar",
+  "pick_if": "A team builds the slides together.",
+  "notes": "Free plan: unlimited presentations, for up to 5 people.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://pitch.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

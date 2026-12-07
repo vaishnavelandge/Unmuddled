@@ -1,0 +1,18 @@
+{
+  "id": "bolt",
+  "name": "Bolt",
+  "aka": [],
+  "url": "https://bolt.new",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "An AI app and website builder that also hosts your site.",
+  "job": "Build an app by chatting",
+  "pick": "similar",
+  "pick_if": "You want to see and edit the code as it builds.",
+  "notes": "Free forever, with daily limits.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://bolt.new/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

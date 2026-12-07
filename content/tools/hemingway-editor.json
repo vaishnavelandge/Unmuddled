@@ -1,0 +1,18 @@
+{
+  "id": "hemingway-editor",
+  "name": "Hemingway Editor",
+  "aka": [],
+  "url": "https://hemingwayapp.com",
+  "category": "writing",
+  "price": "freemium",
+  "one_liner": "Highlights hard-to-read sentences so your writing is clearer.",
+  "job": "Fix my writing",
+  "pick": "similar",
+  "pick_if": "You want your writing short and clear.",
+  "notes": "Free web editor. AI rewrites need Hemingway Plus.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://hemingwayapp.com/help/support-articles/billing-faqs"
+  ],
+  "added_on": "2026-12-07"
+}

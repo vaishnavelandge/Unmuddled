@@ -1,0 +1,18 @@
+{
+  "id": "reclaim",
+  "name": "Reclaim",
+  "aka": [],
+  "url": "https://reclaim.ai",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Finds time in your calendar for habits, tasks and breaks.",
+  "job": "Plan your day",
+  "pick": "similar",
+  "pick_if": "You want time kept free for habits and breaks.",
+  "notes": "Free forever Lite plan.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://reclaim.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

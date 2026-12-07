@@ -1,0 +1,20 @@
+{
+  "id": "grok-build",
+  "name": "Grok Build",
+  "aka": [
+    "Cursor"
+  ],
+  "url": "https://grok.com",
+  "category": "build-apps-sites",
+  "price": "freemium",
+  "one_liner": "An AI coding tool that writes and fixes code with you.",
+  "job": "Write code with AI",
+  "pick": "main",
+  "pick_if": "You write code, or want to learn.",
+  "notes": "SpaceX (xAI) bought Cursor in 2026 and relaunched it as Grok Build. cursor.com now redirects to grok.com. Free plan with limited requests.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://grok.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mubert",
+  "name": "Mubert",
+  "aka": [],
+  "url": "https://mubert.com",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Makes royalty-free background music in seconds.",
+  "job": "Background music",
+  "pick": "similar",
+  "pick_if": "You want endless background music in seconds.",
+  "notes": "Free: 5 downloads a month, non-commercial use only.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://mubert.com/render/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

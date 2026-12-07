@@ -1,0 +1,18 @@
+{
+  "id": "mailtrack",
+  "name": "Mailtrack",
+  "aka": [],
+  "url": "https://mailtrack.io",
+  "category": "email-browser",
+  "price": "freemium",
+  "one_liner": "Shows you when someone opens an email you sent from Gmail.",
+  "job": "Email tracking",
+  "pick": "main",
+  "pick_if": "You just want to see if your emails were opened.",
+  "notes": "Free plan tracks unlimited emails but shows only the first open. Opens aren't always accurate: some email apps open emails automatically.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://mailsuite.com/en/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

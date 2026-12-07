@@ -1,0 +1,18 @@
+{
+  "id": "fathom",
+  "name": "Fathom",
+  "aka": [],
+  "url": "https://www.fathom.ai",
+  "category": "meetings-productivity",
+  "price": "freemium",
+  "one_liner": "Meeting recorder that writes summaries and action items.",
+  "job": "Meeting notes",
+  "pick": "similar",
+  "pick_if": "You want a good free plan.",
+  "notes": "Free forever: unlimited recordings and AI summaries. Moved to fathom.ai.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.fathom.ai/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

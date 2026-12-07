@@ -1,0 +1,18 @@
+{
+  "id": "murf",
+  "name": "Murf",
+  "aka": [],
+  "url": "https://murf.ai",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Studio-quality voiceovers for videos and slides.",
+  "job": "Text to voice",
+  "pick": "similar",
+  "pick_if": "You need voiceovers for slides and work videos.",
+  "notes": "Free: about 10 minutes of voice, no downloads, no commercial use.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://murf.ai"
+  ],
+  "added_on": "2026-12-07"
+}

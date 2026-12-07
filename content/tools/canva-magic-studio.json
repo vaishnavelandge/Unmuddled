@@ -1,0 +1,18 @@
+{
+  "id": "canva-magic-studio",
+  "name": "Canva Magic Studio",
+  "aka": [],
+  "url": "https://www.canva.com/magic",
+  "category": "slides-design",
+  "price": "freemium",
+  "one_liner": "Canva's AI tools: write text, make designs and edit photos inside Canva.",
+  "job": "Design anything",
+  "pick": "main",
+  "pick_if": "You already use Canva for everything.",
+  "notes": "Free plan: up to 20 AI uses a month.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.canva.com/help/ai-access/"
+  ],
+  "added_on": "2026-12-07"
+}

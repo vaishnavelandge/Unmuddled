@@ -1,0 +1,18 @@
+{
+  "id": "perplexity",
+  "name": "Perplexity",
+  "aka": [],
+  "url": "https://www.perplexity.ai",
+  "category": "study-research",
+  "price": "freemium",
+  "one_liner": "Searches the web for you and shows where each answer came from.",
+  "job": "Search the web",
+  "pick": "main",
+  "pick_if": "You want quick answers from the web, with sources.",
+  "notes": "Free to use. Pro is a paid upgrade with more research and newer models.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.perplexity.ai/pro"
+  ],
+  "added_on": "2026-12-07"
+}

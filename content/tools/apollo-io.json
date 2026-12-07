@@ -1,0 +1,18 @@
+{
+  "id": "apollo-io",
+  "name": "Apollo.io",
+  "aka": [],
+  "url": "https://www.apollo.io",
+  "category": "sales-outreach",
+  "price": "freemium",
+  "one_liner": "Finds people's work emails and phone numbers, and sends outreach emails for you.",
+  "job": "Find contacts",
+  "pick": "main",
+  "pick_if": "You want to find people and email them in one place.",
+  "notes": "Free Starter plan with no time limit.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.apollo.io/pricing"
+  ],
+  "added_on": "2026-12-07"
+}

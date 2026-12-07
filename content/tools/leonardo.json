@@ -1,0 +1,18 @@
+{
+  "id": "leonardo",
+  "name": "Leonardo",
+  "aka": [],
+  "url": "https://leonardo.ai",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Makes images and game-style art, with lots of styles to pick from.",
+  "job": "Make pictures",
+  "pick": "similar",
+  "pick_if": "You want game-style art and lots of style choices.",
+  "notes": "Free: 150 tokens a day.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://leonardo.ai/faq"
+  ],
+  "added_on": "2026-12-07"
+}

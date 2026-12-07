@@ -1,0 +1,18 @@
+{
+  "id": "quillbot",
+  "name": "QuillBot",
+  "aka": [],
+  "url": "https://quillbot.com",
+  "category": "writing",
+  "price": "freemium",
+  "one_liner": "Rewrites sentences in different ways and checks grammar.",
+  "job": "Fix my writing",
+  "pick": "similar",
+  "pick_if": "You want sentences reworded lots of ways.",
+  "notes": "Free rewording up to 125 words at a time.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://quillbot.com/premium"
+  ],
+  "added_on": "2026-12-07"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kapwing",
+  "name": "Kapwing",
+  "aka": [],
+  "url": "https://www.kapwing.com",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Online video editor that resizes, subtitles and trims for you.",
+  "job": "Edit video",
+  "pick": "similar",
+  "pick_if": "You need one video resized for every platform.",
+  "notes": "Free: 10 credits, 720p, watermarked exports.",
+  "checked_on": "2026-12-07",
+  "sources": [
+    "https://www.kapwing.com/pricing"
+  ],
+  "added_on": "2026-12-07"
+}
