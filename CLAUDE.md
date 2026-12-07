@@ -3,16 +3,18 @@
 A free web app (installable on a phone) that is a directory of interesting AI tools, each explained in very simple language, with lessons to learn their features. Big directories just list tools; Unmuddled explains them and helps you learn them. Built for Vaish first. Costs £0.
 
 WHAT IT DOES
+- Responsive website. Phone (under 640px): one column, bottom tab bar. Tablet (640-1023px): filter chip rows, 2-column grid, bottom tab bar. Desktop (1024px+): sticky top bar (wordmark, Explore / Categories / New / My learning, search, theme switch), filter sidebar, 2-column grid (3 from 1280px). Content max 1440px. Use CSS grid and breakpoints, no fixed page widths.
 - Explore: tools grouped by the job they do ("Make a slide deck"), main pick first, then similar tools. 11 categories: Slides & design, Study & research, Images, Video, Music & voice, Meetings & productivity, Build apps & sites, Writing, Chat assistants, Sales & outreach, Email & browser add-ons. Filters: category chips and price (Free, Freemium, Paid). Search by name or task ("make slides"). Each card: logo tile, name, category, price, one simple line, "Explain it to me" button, and "Try it" link that opens the tool's own site in a new tab. New badge if added in the last 14 days.
 - Categories tab: a grid of categories with tool counts.
-- Tool page: what it does (or a like-I'm-10 explanation once written), "Pick this if…", good-to-know notes, a big Try it link, "Also for this job" (the other tools for the same job), and, once written, Good for, Start in 3 steps and Basic / Advanced feature lessons. Chat assistants can also get Which model when.
-- Feature lesson: like-I'm-10 explanation, numbered steps, flashcards that flip, a first task with a link to the tool, and a 1-5 comfort rating.
+- Tool page: hero (logo, name, category, price, like-10 or what it does), an At a glance card with Open tool, "Pick this if…", good-to-know notes, "Also for this job". Tools with a deep guide get it below; others say "Deep guide coming soon".
+- Deep guide (content/guides/<tool-id>.json, optional): three level tabs (Basics, Advanced, Take it up a notch), a lesson list and the open lesson: in plain words, why, how to do it, try this now, watch out, flashcards, 1-5 comfort rating saved per lesson in local storage. Shows "X of Y lessons rated 4 or 5", suggests the next lesson after rating, and lists its sources and checked date. Explore cards get a DEEP GUIDE badge.
+- My learning: progress per guide from the saved ratings.
 - New tab: tools added in the last 30 days, newest first.
 - Every tool shows the date it was checked against its own site.
 
 CONTENT WORKFLOW
 - The source of truth for the tool list is Vaish's checked Google Sheet ("Unmuddled tool list"). Export it as CSV to content/tools.csv and run `npm run import-tools`. It writes one JSON per row (Remove rows are deleted) and keeps hand-written lessons, like-10 text, steps and added_on.
-- Deep dives (like-10, steps, feature lessons) are written later with the Tool Writer skill, from text on the tool's own site. Lessons not yet checked carry `"sample": true`.
+- Deep guides are written with the Tool Writer skill from the tool's own help pages, saved to content/guides/<tool-id>.json, and checked before they go in. Use guide text exactly as given: don't add or change facts.
 
 RULES
 - No backend, login, database or paid services. Static Next.js on Vercel's free plan. One JSON file per tool in content/tools/, validated with zod at build time. Ratings and theme saved in local storage.
@@ -30,10 +32,11 @@ Screens follow the Unmuddled design canvas (https://claude.ai/artifact/VAFMRTCPL
 - Avoid: gradient washes, sparkle icons, robot imagery, emoji in headings.
 
 FOLDERS
-- app/ — / (Explore), /categories, /new, /tools/[id], /tools/[id]/[feature] (lesson), /styleguide
+- app/ — / (Explore), /categories, /new, /learning, /tools/[id] (with its guide), /styleguide
 - components/ — AppShell (header + tab bar), ToolCard, screens
 - lib/ — tool schema (zod), tool loading, theme, ratings, dates
 - content/tools/ — one JSON file per tool (id.json)
+- content/guides/ — optional deep guide per tool (tool-id.json)
 - skills/tool-writer/SKILL.md — the Claude skill that drafts a tool file
 - scripts/ — import-tools (CSV → JSON), check-tools (run with Node 22.18+ type stripping)
 - public/sw.js — hand-written service worker
