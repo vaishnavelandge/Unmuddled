@@ -40,7 +40,14 @@ export default async function Page({ params }: PageProps<"/tools/[id]/[feature]"
       <p className="label !text-accent-text">
         {tool.name} · {level}
       </p>
-      <h1 className="display mt-1.5 mb-4 text-[38px]">{feature.name}</h1>
+      <h1 className="display mt-1.5 mb-3 text-[38px]">{feature.name}</h1>
+      {feature.sample && (
+        <p className="mb-4">
+          <span className="stamp" style={{ background: "var(--wrong)", color: "var(--bg)" }}>
+            Sample lesson · not checked yet
+          </span>
+        </p>
+      )}
 
       <Panel label="Like you're 10" hero>
         <p className="text-[18px] leading-relaxed">{lesson.like_im_10}</p>

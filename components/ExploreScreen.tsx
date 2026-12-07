@@ -6,6 +6,20 @@ import { ToolCard } from "./ToolCard";
 
 const STOP = new Set(["i", "want", "to", "a", "an", "the", "my", "me", "for", "of", "and", "or", "how", "do", "with", "in", "on", "it", "some", "this", "that", "make", "help", "tool", "ai", "app"]);
 
+const jobId = (job: string) => "job-" + job.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+type Group = { job: string; tools: ToolSummary[] };
+
+/** Tools that do the same job, main pick first. Jobs follow the category order. */
+function groupByJob(tools: ToolSummary[]): Group[] {
+  const map = new Map<string, ToolSummary[]>();
+  for (const t of tools) map.set(t.job, [...(map.get(t.job) ?? []), t]);
+  const catIndex = (g: ToolSummary[]) => Math.min(...g.map((t) => CATEGORY_KEYS.indexOf(t.category)));
+  return [...map.entries()]
+    .map(([job, list]) => ({ job, tools: list.sort((a, b) => (a.pick === b.pick ? a.name.localeCompare(b.name) : a.pick === "main" ? -1 : 1)) }))
+    .sort((a, b) => catIndex(a.tools) - catIndex(b.tools) || b.tools.length - a.tools.length || a.job.localeCompare(b.job));
+}
+
 /** Plain word match, best match first. "make slides" finds the Slides tools. */
 function search(tools: ToolSummary[], q: string) {
   const words = q
@@ -50,7 +64,7 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
     tools.filter((t) => (!cat || t.category === cat) && (!price || t.price === price)),
     q,
   );
-  const sampleOnly = tools.every((t) => t.sample);
+  const searching = q.trim().length > 0;
 
   return (
     <>
@@ -102,7 +116,7 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
       <p role="status" aria-live="polite" className="mb-3 font-mono text-[12px] tracking-[.04em] text-muted uppercase">
         {filtered.length} {filtered.length === 1 ? "tool" : "tools"}
         {cat ? ` in ${CATEGORIES[cat]}` : ""}
-        {sampleOnly ? " · sample list" : ""}
+        {searching ? "" : ` · ${groupByJob(filtered).length} jobs`}
       </p>
 
       {filtered.length === 0 ? (
@@ -121,13 +135,42 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
           </button>
         </div>
       ) : (
-        <ul className="flex flex-col gap-3">
-          {filtered.map((t) => (
-            <li key={t.id}>
-              <ToolCard tool={t} />
-            </li>
-          ))}
-        </ul>
+        searching ? (
+          <section aria-labelledby="results-h">
+            <h2 id="results-h" className="sr-only">
+              Search results
+            </h2>
+            <ul className="flex flex-col gap-3">
+              {filtered.map((t) => (
+                <li key={t.id}>
+                  <ToolCard tool={t} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : (
+          <div className="flex flex-col gap-7">
+            {groupByJob(filtered).map((g) => (
+              <section key={g.job} aria-labelledby={jobId(g.job)}>
+                <div className="mb-2.5 flex items-baseline justify-between gap-3 border-b-[1.5px] border-ink pb-1.5">
+                  <h2 id={jobId(g.job)} className="display text-[24px]">
+                    {g.job}
+                  </h2>
+                  <span className="font-mono text-[12px] text-muted">
+                    {g.tools.length} {g.tools.length === 1 ? "tool" : "tools"}
+                  </span>
+                </div>
+                <ul className="flex flex-col gap-3">
+                  {g.tools.map((t) => (
+                    <li key={t.id}>
+                      <ToolCard tool={t} />
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+        )
       )}
     </>
   );

@@ -65,7 +65,7 @@ export function StyleguideLive() {
 
       <Section title="Tool card">
         <ToolCard
-          tool={{ id: "example", name: "Example", url: "https://example.com", category: "study", price: "free", one_liner: "One simple line about what the tool does.", added_on: "2026-01-01", sample: true, searchText: "" }}
+          tool={{ id: "example", name: "Example", url: "https://example.com", category: "study-research", price: "free", one_liner: "One simple line about what the tool does.", job: "Find research", pick: "main", added_on: "2026-01-01", sample: false, searchText: "" }}
         />
       </Section>
 

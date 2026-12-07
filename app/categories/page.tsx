@@ -6,7 +6,7 @@ import { CATEGORIES, CATEGORY_KEYS } from "@/lib/tool-schema";
 export const metadata: Metadata = { title: "Categories" };
 
 // Tile colours: each passes AA with white text.
-const TILES = ["#2F6B4F", "#6A4FE0", "#3563D9", "#A1366E", "#0E7A60", "#B5573A", "#1F5FBF", "#B83D63", "#3A3A3A"];
+const TILES = ["#2F6B4F", "#6A4FE0", "#3563D9", "#A1366E", "#0E7A60", "#B5573A", "#1F5FBF", "#B83D63", "#3A3A3A", "#176F80", "#7A2BC4"];
 
 export default function Page() {
   const tools = getAllTools();

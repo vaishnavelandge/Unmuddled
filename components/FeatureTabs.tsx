@@ -41,6 +41,7 @@ export function FeatureTabs({ toolId, basic, advanced }: { toolId: string; basic
                 <span className="min-w-0 flex-1">
                   <span className="display block text-[18px] !leading-tight">{f.name}</span>
                   <span className="mt-1 block text-[14px] leading-snug text-muted">{f.one_liner}</span>
+                  {f.sample && <span className="mt-1 block font-mono text-[11px] text-wrong uppercase">Sample lesson</span>}
                 </span>
                 {f.lesson ? (
                   <span className="flex-none text-right">

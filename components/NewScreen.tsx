@@ -1,25 +1,34 @@
 "use client";
 import Link from "next/link";
-import { isRecent, longDate } from "@/lib/dates";
-import { CATEGORIES, type ToolSummary } from "@/lib/tool-schema";
+import { longDate } from "@/lib/dates";
+import { CATEGORIES, LAUNCH_DATE, type ToolSummary } from "@/lib/tool-schema";
 import { useToday } from "@/lib/use-today";
 import { ToolLogo } from "./ToolLogo";
 import { Skeleton } from "./Skeleton";
+import { isNewTool } from "./NewBadge";
 
 /** Tools added in the last 30 days, newest first. "Today" comes from the browser, so no rebuild is needed. */
 export function NewScreen({ tools }: { tools: ToolSummary[] }) {
   const today = useToday();
   if (!today) return <Skeleton label="Loading new tools" />;
-  const fresh = tools.filter((t) => isRecent(t.added_on, today, 30)).sort((a, b) => b.added_on.localeCompare(a.added_on));
+  const fresh = tools.filter((t) => isNewTool(t.added_on, today, 30)).sort((a, b) => b.added_on.localeCompare(a.added_on));
 
   return (
     <>
       <h1 className="display mt-1 mb-2 text-[42px]">
         New <span className="hl">this month</span>
       </h1>
-      <p className="mb-5 text-[16px] text-muted">Fresh tools, added and explained.{tools.every((t) => t.sample) && " Sample items for now."}</p>
+      <p className="mb-5 text-[16px] text-muted">Fresh tools, added and explained.</p>
       {fresh.length === 0 ? (
-        <p className="card p-5 text-[15px]">Nothing new in the last 30 days. Check back soon.</p>
+        <div className="card p-5">
+          <p className="display text-[22px]">Nothing new yet.</p>
+          <p className="mt-1 text-[15px] text-muted">
+            The first {tools.length} tools went in on {longDate(LAUNCH_DATE)}. Tools added after that show up here for 30 days.
+          </p>
+          <Link href="/" className="link mt-3 inline-flex min-h-11 items-center">
+            Explore all {tools.length} tools
+          </Link>
+        </div>
       ) : (
         <ul className="flex flex-col gap-3">
           {fresh.map((t) => (

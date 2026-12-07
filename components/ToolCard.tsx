@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CATEGORIES, priceLabel, type ToolSummary } from "@/lib/tool-schema";
 import { ToolLogo } from "./ToolLogo";
 import { NewBadge } from "./NewBadge";
+import { PickBadge } from "./PickBadge";
 import { ArrowOut, TryLink } from "./TryLink";
 
 export function ToolCard({ tool }: { tool: ToolSummary }) {
@@ -11,7 +12,8 @@ export function ToolCard({ tool }: { tool: ToolSummary }) {
         <ToolLogo id={tool.id} name={tool.name} />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
-            <h2 className="display text-[20px] leading-none">{tool.name}</h2>
+            <h3 className="display text-[20px] leading-none">{tool.name}</h3>
+            <PickBadge pick={tool.pick} />
             <NewBadge addedOn={tool.added_on} />
           </div>
           <p className="mt-1 font-mono text-[11px] tracking-[.04em] text-muted uppercase">
