@@ -30,16 +30,6 @@ test("samples only warn", () => {
 test("id must match the file name", () => assert.equal(errors({}, "other.json").length, 1));
 test("start steps, if given, must be exactly 3", () => assert.ok(errors({ start_steps: ["one", "two"] }).length > 0));
 test("job and pick are required", () => assert.ok(errors({ job: "" }).length > 0 && errors({ pick: "best" }).length > 0));
-test("sample lessons only warn", () => {
-  const f = { id: "x", name: "X", one_liner: "x", sample: true };
-  const r = run({ basic: [f] });
-  assert.equal(r.length, 1);
-  assert.equal(r[0].level, "warning");
-});
 test("unknown category fails", () => assert.ok(errors({ category: "cooking" }).length > 0));
 test("bad JSON fails", () => assert.equal(lintTool("demo.json", "{nope").length, 1));
-test("duplicate feature ids fail", () => {
-  const f = { id: "x", name: "X", one_liner: "x" };
-  assert.ok(errors({ basic: [f], advanced: [f] }).length > 0);
-});
 test("http links fail", () => assert.ok(errors({ sources: ["http://demo.example"] }).length > 0));

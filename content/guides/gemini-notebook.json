@@ -1,0 +1,357 @@
+{
+  "toolId": "gemini-notebook",
+  "checkedOn": "2026-12-07",
+  "glance": [
+    {
+      "k": "Price",
+      "v": "Free with a Google account; paid plans raise limits"
+    },
+    {
+      "k": "Best for",
+      "v": "Studying, research, prepping for interviews"
+    },
+    {
+      "k": "Free limits",
+      "v": "100 notebooks, 50 sources each"
+    },
+    {
+      "k": "Works on",
+      "v": "Web, plus a mobile app with fewer features"
+    }
+  ],
+  "levels": [
+    {
+      "key": "basics",
+      "label": "Basics",
+      "blurb": "Set up a notebook and get answers you can trust.",
+      "lessons": [
+        {
+          "name": "Notebooks and sources",
+          "line": "What you can feed it",
+          "plainWords": "A notebook is a folder for one topic. Sources are the things you put in it. It only reads what you give it, nothing else.",
+          "why": "Keeping one notebook per module, project or interview means every answer stays on topic and comes from material you chose.",
+          "steps": [
+            "Go to notebook.google and sign in with your Google account.",
+            "Select Create new notebook.",
+            "Add sources: PDFs, Word, PowerPoint, Google Docs, Slides or Sheets, web links, public YouTube videos, audio files, images, ePubs, or pasted text.",
+            "Untick a source in the Sources panel to leave it out of answers without deleting it."
+          ],
+          "tryThis": "Make a notebook for one module. Add the lecture slides, two readings and one YouTube talk on the topic.",
+          "watchOut": "Web links bring in the page text only, not images or videos, and paywalled pages don’t work. YouTube videos must be public and have captions. Free accounts get up to 50 sources per notebook.",
+          "cards": [
+            [
+              "What does a notebook answer from?",
+              "Only the sources you added to it."
+            ],
+            [
+              "Can it read a paywalled article link?",
+              "No. Paywalled pages aren’t supported."
+            ],
+            [
+              "How many sources on the free plan?",
+              "Up to 50 per notebook, and 100 notebooks."
+            ]
+          ]
+        },
+        {
+          "name": "Ask questions with citations",
+          "line": "Answers that show their working",
+          "plainWords": "You ask a question, it answers, and every claim has a little number. Hover it to see the exact sentence it came from.",
+          "why": "You can check any answer in seconds, which matters when it goes into an essay, a case interview prep sheet or a report.",
+          "steps": [
+            "Open a notebook with sources in it.",
+            "Type a question in the Chat panel.",
+            "Hover over any citation number to see the full quoted text.",
+            "Not convinced? Open that source and read the passage around it."
+          ],
+          "tryThis": "Ask: \"What are the three biggest disagreements between these readings? Cite each one.\"",
+          "watchOut": "It’s built for understanding your sources, not creative writing. Ask it to rewrite a story and it may say it can’t answer.",
+          "cards": [
+            [
+              "How do you see where an answer came from?",
+              "Hover over the citation number."
+            ],
+            [
+              "What kind of task might it refuse?",
+              "Creative ones, like rewriting the end of a story."
+            ]
+          ]
+        },
+        {
+          "name": "Notes",
+          "line": "Keep the good answers",
+          "plainWords": "Chat answers disappear into the scroll. Save to note pins the good ones so you can find them later.",
+          "why": "Your notes become a revision sheet built from your best answers, with the citations kept.",
+          "steps": [
+            "Under a chat answer you like, select Save to note.",
+            "Or write your own: in the Sources panel select Create note.",
+            "Open a note and select Convert to source so chat can answer from it too.",
+            "Export notes to Google Docs or Sheets when you want them outside."
+          ],
+          "tryThis": "Save three answers, then convert them into one source and ask for a one-page summary of them.",
+          "watchOut": "Chat isn’t saved automatically, so save what matters. Exported Docs and Sheets don’t sync back to the notebook.",
+          "cards": [
+            [
+              "Does chat save itself?",
+              "No. Use Save to note."
+            ],
+            [
+              "How do you let chat use a note?",
+              "Open it and select Convert to source."
+            ]
+          ]
+        },
+        {
+          "name": "Reports",
+          "line": "Study guides and briefings in one click",
+          "plainWords": "It writes a ready-made document from your sources: a study guide, an FAQ, a briefing, or one you describe.",
+          "why": "A briefing doc is a fast way to get up to speed on a company before a coffee chat or interview.",
+          "steps": [
+            "Open the Studio panel.",
+            "Select Reports.",
+            "Choose FAQ, study guide, briefing document, a suggested type, or create your own."
+          ],
+          "tryThis": "Add a company’s website and annual report, then make a briefing document before you speak to someone there.",
+          "watchOut": "It summarises your sources. If your sources are thin or one-sided, so is the report.",
+          "cards": [
+            [
+              "Name two ready-made report types.",
+              "Any two of: FAQ, study guide, briefing document."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "advanced",
+      "label": "Advanced",
+      "blurb": "Listen, watch and quiz yourself on your material.",
+      "lessons": [
+        {
+          "name": "Audio Overviews",
+          "line": "Your notes as a podcast",
+          "plainWords": "It turns your sources into a radio show. Usually two hosts chat about them, so you can learn while you walk.",
+          "why": "Good for revising on the go, or for getting the gist of a long reading before you sit down with it.",
+          "steps": [
+            "In the Studio panel, select Audio Overview.",
+            "Pick a format: Deep Dive (two hosts, the default), The Brief (one speaker, under two minutes), The Critique (feedback on your work) or The Debate.",
+            "Pick a length: Shorter, Default or Longer (Longer is English only) and a language.",
+            "Optionally type what to focus on or how expert the listener is, then generate. It takes a few minutes and runs in the background."
+          ],
+          "tryThis": "Add your own essay draft and make a Critique. Then make a Brief of the readings for the bus.",
+          "watchOut": "It’s AI-generated and can get things wrong or glitch. Check anything you’ll quote against the citations in chat.",
+          "cards": [
+            [
+              "Name the four formats.",
+              "Deep Dive, The Brief, The Critique, The Debate."
+            ],
+            [
+              "Which format gives feedback on your own work?",
+              "The Critique."
+            ],
+            [
+              "Which length is English only?",
+              "Longer."
+            ]
+          ]
+        },
+        {
+          "name": "Interactive mode",
+          "line": "Talk back to the hosts",
+          "plainWords": "You can interrupt the podcast and ask a question out loud. The hosts answer from your sources, then carry on.",
+          "why": "It’s the closest thing to asking a tutor mid-explanation.",
+          "steps": [
+            "Create a new Audio Overview and select Interactive mode.",
+            "While it plays, select Join.",
+            "When the hosts call on you, ask your question."
+          ],
+          "tryThis": "Join halfway through and ask: \"Can you explain that with a business example?\"",
+          "watchOut": "English only, and only on newly made overviews. Expect some delay and audio glitches.",
+          "cards": [
+            [
+              "How do you ask the hosts a question?",
+              "Select Join while it plays, then speak when they call on you."
+            ]
+          ]
+        },
+        {
+          "name": "Flashcards, quizzes and mind maps",
+          "line": "Test yourself, see the big picture",
+          "plainWords": "It makes flashcards and quizzes from your sources, and a mind map that shows how the ideas connect.",
+          "why": "Testing yourself is how things stick. The mind map shows gaps you didn’t know you had.",
+          "steps": [
+            "Open the Studio panel.",
+            "Select Flashcards or Quizzes to test yourself.",
+            "Select Mind Map to see the topics and how they link."
+          ],
+          "tryThis": "Make a quiz the night before a seminar. Anything you miss, ask about in chat.",
+          "watchOut": "Some of these may be made automatically the first time you add sources. They’re still only as good as the sources.",
+          "cards": [
+            [
+              "Which Studio tool shows how ideas connect?",
+              "Mind Map."
+            ]
+          ]
+        },
+        {
+          "name": "Video, slides and infographics",
+          "line": "Turn notes into visuals",
+          "plainWords": "It can make a short explainer video, a slide deck or an infographic from your sources.",
+          "why": "Handy for a first draft of a presentation, or to see a tricky idea explained visually.",
+          "steps": [
+            "Open the Studio panel.",
+            "Pick Video Overview, Slide Deck or Infographic.",
+            "Wait for it to generate, then open it from Studio."
+          ],
+          "tryThis": "Make a slide deck from your group project notes, then rewrite it in your own words.",
+          "watchOut": "Treat it as a draft. Watermark removal starts at Google AI Pro, and a visible watermark still applies in India, South Korea and Vietnam.",
+          "cards": [
+            [
+              "Name three visual outputs in Studio.",
+              "Video Overview, Slide Deck, Infographic."
+            ]
+          ]
+        },
+        {
+          "name": "Configure Chat",
+          "line": "Give it a role and a goal",
+          "plainWords": "You can tell it how to behave in this notebook, like \"act as my strict tutor\", and how long answers should be.",
+          "why": "The same sources give very different help when it’s a tutor, an interviewer or a sceptical reviewer.",
+          "steps": [
+            "In the Chat panel, select Configure Chat.",
+            "Choose Default, or Custom and write the role or goal you want.",
+            "Choose a response length: Default, Longer or Shorter.",
+            "Select Save."
+          ],
+          "tryThis": "Custom: \"Act as a consulting interviewer. Ask me one question at a time about these sources and push back on weak answers.\"",
+          "watchOut": "The setting is per notebook, so set it again in each one.",
+          "cards": [
+            [
+              "Where do you set a role for the chat?",
+              "Configure Chat in the Chat panel."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notch",
+      "label": "Take it up a notch",
+      "blurb": "The moves most people never find.",
+      "lessons": [
+        {
+          "name": "Discover sources and Deep Research",
+          "line": "Let it find the reading for you",
+          "plainWords": "Instead of hunting for sources yourself, type a research question and it searches the web for good ones to add.",
+          "why": "You start a new topic with a solid reading list in minutes, all in one place.",
+          "steps": [
+            "Select Add in the Sources panel.",
+            "Type a research question in the search box.",
+            "Review what it finds from the web or your Workspace files.",
+            "Tick the ones you want and add them."
+          ],
+          "tryThis": "Search \"UK fintech market 2026 trends\" and build a notebook before a networking chat.",
+          "watchOut": "Read what it suggests before trusting it. Found sources aren’t automatically good sources.",
+          "cards": [
+            [
+              "Where do you search for new sources?",
+              "Add, in the Sources panel, then type a research question."
+            ]
+          ]
+        },
+        {
+          "name": "See and reuse the prompt",
+          "line": "Learn how it made something",
+          "plainWords": "Every podcast, quiz or report has a hidden recipe. You can look at it and reuse it.",
+          "why": "When something comes out great, you can copy the recipe into your next notebook.",
+          "steps": [
+            "In the Studio panel, find the thing it made.",
+            "Open its three-dot menu.",
+            "Select View custom prompt."
+          ],
+          "tryThis": "Find the prompt behind your best Audio Overview and reuse it for the next module.",
+          "watchOut": "This works for audio, video, flashcards, quizzes and reports.",
+          "cards": [
+            [
+              "How do you see how a Studio item was made?",
+              "Three-dot menu, then View custom prompt."
+            ]
+          ]
+        },
+        {
+          "name": "Use it inside the Gemini app",
+          "line": "Notebooks in your chats",
+          "plainWords": "Your notebooks also live inside the Gemini app, so you can chat with them there and add Gemini chats as sources.",
+          "why": "A good brainstorm in Gemini can go straight into your notebook as a source.",
+          "steps": [
+            "In the Gemini app, open the menu and find Notebooks.",
+            "Pick a notebook to chat with it.",
+            "To add a chat, select More next to it, then Add to notebook."
+          ],
+          "tryThis": "Brainstorm interview stories in Gemini, then add that chat to your interview notebook.",
+          "watchOut": "Work and school accounts aren’t supported for notebooks in the Gemini app yet. Shared notebooks don’t show in its sidebar.",
+          "cards": [
+            [
+              "How do you add a Gemini chat to a notebook?",
+              "More next to the chat, then Add to notebook."
+            ]
+          ]
+        },
+        {
+          "name": "Plans and limits",
+          "line": "When the free plan runs out",
+          "plainWords": "Free is plenty to start. Paying gets you more notebooks, more sources and better models.",
+          "why": "Knowing the limits stops you hitting a wall the night before a deadline.",
+          "steps": [
+            "Free: 100 notebooks, 50 sources each.",
+            "Google AI Plus: 200 notebooks, 100 sources each.",
+            "Google AI Pro: 500 notebooks, 300 sources each, and no watermark.",
+            "Ultra: up to 600 sources each, highest model access."
+          ],
+          "tryThis": "Check whether your university gives you Gemini Notebook through Google Workspace for Education.",
+          "watchOut": "Google says these limits can change. Advanced sharing is for paid plans only.",
+          "cards": [
+            [
+              "Sources per notebook on the free plan?",
+              "50."
+            ],
+            [
+              "Which plan first removes the watermark?",
+              "Google AI Pro."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google: Gemini Notebook plans and limits",
+      "url": "https://support.google.com/gemininotebook/answer/16213268"
+    },
+    {
+      "label": "Google: Add or discover new sources",
+      "url": "https://support.google.com/gemininotebook/answer/16215270"
+    },
+    {
+      "label": "Google: Use chat in Gemini Notebook",
+      "url": "https://support.google.com/gemininotebook/answer/16179559"
+    },
+    {
+      "label": "Google: Create and add notes",
+      "url": "https://support.google.com/gemininotebook/answer/16262519"
+    },
+    {
+      "label": "Google: Create a notebook (Studio panel)",
+      "url": "https://support.google.com/gemininotebook/answer/16206563"
+    },
+    {
+      "label": "Google: Generate an Audio Overview",
+      "url": "https://support.google.com/gemininotebook/answer/16212820"
+    },
+    {
+      "label": "Google: Notebooks in the Gemini app",
+      "url": "https://support.google.com/gemini/answer/16972047"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // npm run import-tools: content/tools.csv (exported from the Unmuddled tool list sheet) → content/tools/*.json.
 // - Sheet columns overwrite the matching fields. Anything the sheet doesn't have (like-you're-10,
-//   steps, features, lessons, models, added_on) is kept from the existing file.
+//   steps, models, added_on) is kept from the existing file.
 // - New tools get today's London date as added_on, so they show as NEW.
 // - Rows marked "Remove", and files for tools no longer in the sheet, are deleted.
 import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";

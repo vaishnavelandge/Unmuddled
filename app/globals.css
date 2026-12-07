@@ -19,6 +19,8 @@
   --a2: #f2c94c;
   --a3: #ff7a59;
   --wrong: #c23b3b;
+  --warn-bg: #fbefd5;
+  --warn-ink: #5a3d00;
   --nav-bg: #ffffff;
   --radius: 22px;
   --btn-shadow: 4px 4px 0 #12241d;
@@ -45,6 +47,8 @@
   --a2: #a78bfa;
   --a3: #ffb86b;
   --wrong: #ff7a7a;
+  --warn-bg: #2a2214;
+  --warn-ink: #ffd9a8;
   --nav-bg: #11141c;
   --radius: 20px;
   --btn-shadow: 0 0 24px rgba(45, 226, 195, 0.35);
@@ -80,6 +84,8 @@
   --color-a2: var(--a2);
   --color-a3: var(--a3);
   --color-wrong: var(--wrong);
+  --color-warn-bg: var(--warn-bg);
+  --color-warn-ink: var(--warn-ink);
   --color-nav: var(--nav-bg);
   --radius-theme: var(--radius);
   --font-display: var(--font-display);
@@ -347,7 +353,7 @@ body {
   .chip {
     display: inline-flex;
     align-items: center;
-    min-height: 40px;
+    min-height: 44px;
     padding: 0 14px;
     border-radius: 999px;
     border: 1.5px solid transparent;

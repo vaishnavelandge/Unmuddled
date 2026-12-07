@@ -26,7 +26,7 @@ export function ComfortRating({ toolId, featureId, featureName }: { toolId: stri
         ))}
       </div>
       <p className="mt-2 text-[14px] text-muted" aria-live="polite">
-        {current ? `Saved: ${WORDS[current].toLowerCase()} (${current}/5) on ${featureName}.` : "1 is lost, 5 is you could teach it. Saved on this phone only."}
+        {current ? `Saved: ${WORDS[current].toLowerCase()} (${current}/5) on ${featureName}.` : "1 is lost, 5 is you could teach it. Saved on this device only."}
       </p>
     </fieldset>
   );
