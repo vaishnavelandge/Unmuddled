@@ -3,8 +3,8 @@
 // - Hashed build files (/_next/static) and icons: cache first, they never change.
 // - On install, and at most every 6 hours after, saves the app shell and every tool and
 //   lesson page (with the scripts and styles they need), so the whole directory opens offline.
-const CACHE = "unmuddled-v3";
-const SHELL = ["/", "/categories/", "/new/", "/manifest.webmanifest", "/icons/icon-192.png"];
+const CACHE = "unmuddled-v4";
+const SHELL = ["/", "/categories/", "/new/", "/learning/", "/manifest.webmanifest", "/icons/icon-192.png"];
 
 async function cachePageWithAssets(cache, url) {
   const res = await fetch(url, { cache: "no-cache" });

@@ -12,8 +12,8 @@ export default function Page() {
   const tools = getAllTools();
   return (
     <>
-      <h1 className="display mt-1 mb-4 text-[42px]">Categories</h1>
-      <ul className="grid grid-cols-2 gap-3">
+      <h1 className="display mt-1 mb-4 text-[42px] sm:text-[52px] lg:text-[64px]">Categories</h1>
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:gap-4">
         {CATEGORY_KEYS.map((c, i) => {
           const n = tools.filter((t) => t.category === c).length;
           return (

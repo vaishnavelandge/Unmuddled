@@ -15,12 +15,12 @@ export function NewScreen({ tools }: { tools: ToolSummary[] }) {
 
   return (
     <>
-      <h1 className="display mt-1 mb-2 text-[42px]">
+      <h1 className="display mt-1 mb-2 text-[42px] sm:text-[52px] lg:text-[64px]">
         New <span className="hl">this month</span>
       </h1>
       <p className="mb-5 text-[16px] text-muted">Fresh tools, added and explained.</p>
       {fresh.length === 0 ? (
-        <div className="card p-5">
+        <div className="card p-5 lg:max-w-[720px]">
           <p className="display text-[22px]">Nothing new yet.</p>
           <p className="mt-1 text-[15px] text-muted">
             The first {tools.length} tools went in on {longDate(LAUNCH_DATE)}. Tools added after that show up here for 30 days.
@@ -30,7 +30,7 @@ export function NewScreen({ tools }: { tools: ToolSummary[] }) {
           </Link>
         </div>
       ) : (
-        <ul className="flex flex-col gap-3">
+        <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {fresh.map((t) => (
             <li key={t.id}>
               <Link href={`/tools/${t.id}/`} className="card lift flex items-center gap-3 p-3.5">
