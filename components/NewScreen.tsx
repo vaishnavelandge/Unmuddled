@@ -7,23 +7,23 @@ import { ToolLogo } from "./ToolLogo";
 import { Skeleton } from "./Skeleton";
 import { isNewTool } from "./NewBadge";
 
-/** Tools added in the last 30 days, newest first. "Today" comes from the browser, so no rebuild is needed. */
+/** Tools added in the last 7 days (today and the 6 days before), newest first. "Today" comes from the browser, so no rebuild is needed. */
 export function NewScreen({ tools }: { tools: ToolSummary[] }) {
   const today = useToday();
   if (!today) return <Skeleton label="Loading new tools" />;
-  const fresh = tools.filter((t) => isNewTool(t.added_on, today, 30)).sort((a, b) => b.added_on.localeCompare(a.added_on));
+  const fresh = tools.filter((t) => isNewTool(t.added_on, today, 7)).sort((a, b) => b.added_on.localeCompare(a.added_on));
 
   return (
     <>
       <h1 className="display mt-1 mb-2 text-[42px] sm:text-[52px] lg:text-[64px]">
-        New <span className="hl">this month</span>
+        New <span className="hl">this week</span>
       </h1>
       <p className="mb-5 text-[16px] text-muted">Fresh tools, added and explained.</p>
       {fresh.length === 0 ? (
         <div className="card p-5 lg:max-w-[720px]">
           <p className="display text-[22px]">Nothing new yet.</p>
           <p className="mt-1 text-[15px] text-muted">
-            The first {tools.length} tools went in on {longDate(LAUNCH_DATE)}. Tools added after that show up here for 30 days.
+            The first {tools.length} tools went in on {longDate(LAUNCH_DATE)}. Tools added after that show up here for 7 days.
           </p>
           <Link href="/" className="link mt-3 inline-flex min-h-11 items-center">
             Explore all {tools.length} tools

@@ -20,7 +20,7 @@ Big directories list thousands of tools with a logo and a tagline. That helps if
 - **Categories:** a grid of the 11 categories with tool counts.
 - **Tool page:** what it does, an At a glance card with a link to the tool, "Pick this if…", good-to-know notes, and the other tools for the same job. Tools with a deep guide show its levels, lesson list and lessons right on the page; the rest say "Deep guide coming soon".
 - **My learning:** how far you are through each deep guide.
-- **New:** tools added in the last 30 days. Cards also get a NEW badge for 14 days.
+- **New this week:** tools added in the last 7 days. Cards also get a NEW badge for 14 days.
 
 It's a responsive website: one column with a bottom tab bar on phones, a 2-column grid on tablets, and a top bar, filter sidebar and 2 to 3 column grid on desktop. Two themes, Garden (light) and Aurora (dark), one tap to switch. It installs to the home screen and works offline.
 

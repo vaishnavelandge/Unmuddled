@@ -32,7 +32,8 @@ const TABS = [
   },
   {
     href: "/new/",
-    label: "New",
+    label: "New this week",
+    short: "New",
     match: (p: string) => p.startsWith("/new"),
     icon: (
       <>

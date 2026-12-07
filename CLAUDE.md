@@ -9,7 +9,7 @@ WHAT IT DOES
 - Tool page: hero (logo, name, category, price, like-10 or what it does), an At a glance card with Open tool, "Pick this if…", good-to-know notes, "Also for this job". Tools with a deep guide get it below; others say "Deep guide coming soon".
 - Deep guide (content/guides/<tool-id>.json, optional): three level tabs (Basics, Advanced, Take it up a notch), a lesson list and the open lesson: in plain words, why, how to do it, try this now, watch out, flashcards, 1-5 comfort rating saved per lesson in local storage. Shows "X of Y lessons rated 4 or 5", suggests the next lesson after rating, and lists its sources and checked date. Explore cards get a DEEP GUIDE badge.
 - My learning: progress per guide from the saved ratings.
-- New tab: tools added in the last 30 days, newest first.
+- New this week: tools added in the last 7 days, newest first.
 - Every tool shows the date it was checked against its own site.
 
 CONTENT WORKFLOW
