@@ -1,0 +1,27 @@
+{
+  "id": "runway",
+  "name": "Runway",
+  "url": "https://runwayml.com",
+  "category": "video",
+  "price": "freemium",
+  "one_liner": "Makes short video clips from a sentence or a picture.",
+  "like_im_10": "You describe a scene or give it a picture, and it makes a short moving video of it.",
+  "good_for": [
+    "Short clips for social posts",
+    "Trying out video ideas",
+    "Bringing a still picture to life"
+  ],
+  "start_steps": [
+    "Open Runway and sign up.",
+    "Choose a video tool and type what you want to see.",
+    "Generate the clip and download the one you like."
+  ],
+  "added_on": "2026-10-20",
+  "checked_on": "",
+  "sources": [
+    "https://runwayml.com"
+  ],
+  "basic": [],
+  "advanced": [],
+  "sample": true
+}

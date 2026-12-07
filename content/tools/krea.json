@@ -1,0 +1,27 @@
+{
+  "id": "krea",
+  "name": "Krea",
+  "url": "https://www.krea.ai",
+  "category": "images",
+  "price": "freemium",
+  "one_liner": "Scribble rough shapes and watch them turn into a picture live.",
+  "like_im_10": "You draw simple shapes, and it turns them into a finished picture while you draw, like magic colouring.",
+  "good_for": [
+    "Sketching ideas fast",
+    "Making pictures for slides or posts",
+    "Playing with styles"
+  ],
+  "start_steps": [
+    "Open Krea and sign up.",
+    "Pick the real-time tool.",
+    "Draw shapes and type what they should become."
+  ],
+  "added_on": "2026-12-05",
+  "checked_on": "",
+  "sources": [
+    "https://www.krea.ai"
+  ],
+  "basic": [],
+  "advanced": [],
+  "sample": true
+}

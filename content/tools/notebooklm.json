@@ -1,0 +1,96 @@
+{
+  "id": "notebooklm",
+  "name": "NotebookLM",
+  "url": "https://notebooklm.google.com",
+  "category": "study",
+  "price": "free",
+  "one_liner": "Give it your notes or PDFs and it explains them, even as a mini podcast.",
+  "like_im_10": "A study buddy that only reads what you give it. Drop in your notes or PDFs and ask questions, and it answers from them with links to the exact spot.",
+  "good_for": [
+    "Revising from lecture notes",
+    "Understanding a long report fast",
+    "Listening to your notes as a mini podcast"
+  ],
+  "start_steps": [
+    "Open NotebookLM and sign in with Google.",
+    "Make a notebook and add PDFs, docs or links.",
+    "Ask a question, or make an Audio Overview."
+  ],
+  "added_on": "2026-10-20",
+  "checked_on": "",
+  "sources": [
+    "https://notebooklm.google.com"
+  ],
+  "basic": [
+    {
+      "id": "ask-questions",
+      "name": "Ask questions about your files",
+      "one_liner": "Answers come only from what you added, with links to the source.",
+      "lesson": {
+        "like_im_10": "It's like asking a friend who has read all your notes. It only answers from your files, and shows you exactly where it found each answer.",
+        "steps": [
+          "Open a notebook that has your files in it.",
+          "Type a question in the chat box at the bottom.",
+          "Read the answer, then tap a small number to see where it came from."
+        ],
+        "flashcards": [
+          {
+            "front": "Where do the answers come from?",
+            "back": "Only from the sources you added to the notebook."
+          },
+          {
+            "front": "What do the small numbers in an answer do?",
+            "back": "They show the exact spot in your files the answer came from."
+          },
+          {
+            "front": "What should you do if an answer looks wrong?",
+            "back": "Tap the number and check the source yourself."
+          }
+        ],
+        "try_task": "Add one of your own documents and ask it: what are the three main points?"
+      }
+    },
+    {
+      "id": "summaries",
+      "name": "Summaries",
+      "one_liner": "Get the main points of a long document in seconds."
+    }
+  ],
+  "advanced": [
+    {
+      "id": "audio-overviews",
+      "name": "Audio Overviews",
+      "one_liner": "Turns your notes into a podcast-style chat between two voices.",
+      "lesson": {
+        "like_im_10": "It turns your notes into a mini radio show. Two friendly voices chat about your topic, so you can learn by listening.",
+        "steps": [
+          "Make a notebook and add your PDFs, docs or links.",
+          "Find Audio Overview and press Generate.",
+          "Wait a few minutes while it makes the show.",
+          "Listen in the app, or download it for later."
+        ],
+        "flashcards": [
+          {
+            "front": "What is an Audio Overview?",
+            "back": "A podcast-style chat about your own notes, made by NotebookLM."
+          },
+          {
+            "front": "What does it use to make the show?",
+            "back": "Only the sources you added to your notebook."
+          },
+          {
+            "front": "When is it handy?",
+            "back": "When you would rather listen than read, like on the bus."
+          }
+        ],
+        "try_task": "Add one of your lecture PDFs and make an Audio Overview of it."
+      }
+    },
+    {
+      "id": "study-guides",
+      "name": "Study guides and FAQs",
+      "one_liner": "Makes revision notes and question lists from your files."
+    }
+  ],
+  "sample": true
+}

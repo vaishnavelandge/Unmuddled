@@ -1,0 +1,27 @@
+{
+  "id": "suno",
+  "name": "Suno",
+  "url": "https://suno.com",
+  "category": "music-voice",
+  "price": "freemium",
+  "one_liner": "Describe a song and it writes and sings it for you.",
+  "like_im_10": "You say what kind of song you want, like 'a happy pop song about my cat', and it makes the music and the singing.",
+  "good_for": [
+    "A birthday song for a friend",
+    "Background music for a video",
+    "Playing with song ideas"
+  ],
+  "start_steps": [
+    "Open Suno and sign up.",
+    "Press Create and describe your song.",
+    "Listen to the versions it makes and keep your favourite."
+  ],
+  "added_on": "2026-10-20",
+  "checked_on": "",
+  "sources": [
+    "https://suno.com"
+  ],
+  "basic": [],
+  "advanced": [],
+  "sample": true
+}

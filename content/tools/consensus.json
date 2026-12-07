@@ -1,0 +1,27 @@
+{
+  "id": "consensus",
+  "name": "Consensus",
+  "url": "https://consensus.app",
+  "category": "study",
+  "price": "freemium",
+  "one_liner": "Ask a question and it answers using real science papers.",
+  "like_im_10": "Instead of guessing, it looks through research papers written by scientists and tells you what they found, in simple words.",
+  "good_for": [
+    "Checking if a health or science claim is true",
+    "Finding papers for an essay",
+    "Getting a quick overview of a research topic"
+  ],
+  "start_steps": [
+    "Open Consensus and sign up.",
+    "Type a yes-or-no question, like 'Does sleep help memory?'",
+    "Read the summary, then open the papers it lists."
+  ],
+  "added_on": "2026-10-20",
+  "checked_on": "",
+  "sources": [
+    "https://consensus.app"
+  ],
+  "basic": [],
+  "advanced": [],
+  "sample": true
+}
