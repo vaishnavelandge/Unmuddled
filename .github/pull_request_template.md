@@ -1,14 +1,13 @@
-## Drops in this pull request
+## Tools in this pull request
 
-<!-- One line per Drop: number, headline, source link -->
+<!-- One line per tool: name, category, link -->
 - 
 
 ## Review checklist
 
-- [ ] The source link opens and says what the Drop says
-- [ ] I ran the try-it steps myself and they work
-- [ ] The tool is free or on Copilot, or the Drop names the paid tier
-- [ ] No hype words and no numbers that aren't in the source
-- [ ] Each role variant names a real task for that role
-- [ ] The unit and Library tasks are right
-- [ ] I looked at the Vercel preview on my phone (add `?preview` to see a future-dated Drop, and `?role=finance&comfort=1&tool=copilot` to check a variant)
+- [ ] I opened the tool's own site and every fact on the card matches it
+- [ ] The price (free, freemium, paid) matches the tool's pricing page
+- [ ] The "Try it" link and every source link open the right page
+- [ ] A 10-year-old would understand the like-you're-10 text
+- [ ] No NEEDS CHECK left, and `checked_on` has today's date
+- [ ] I looked at the Vercel preview on my phone

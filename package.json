@@ -8,10 +8,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check-drops": "node scripts/check-drops.ts",
-    "new-drop": "node scripts/new-drop.ts",
     "make-icons": "node scripts/make-icons.mjs",
-    "test": "node --test scripts/*.test.ts"
+    "test": "node --test scripts/*.test.ts",
+    "check-tools": "node scripts/check-tools.ts"
   },
   "dependencies": {
     "next": "16.5.0",
