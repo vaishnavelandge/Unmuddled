@@ -10,9 +10,15 @@
   "pick": "main",
   "pick_if": "You want to fix one bad recording, fast.",
   "notes": "Free Enhance Speech for audio, with daily limits. Premium adds video and more.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://podcast.adobe.com/en/plans"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Adobe's free tool for making voice recordings sound clean and clear, right in your browser. Its best-known feature, Enhance Speech, takes a noisy or echoey recording and makes it sound like it was recorded in a studio. You can also record, transcribe and edit audio there. The free plan enhances audio with daily limits; Premium adds video and more.",
+  "good_for": [
+    "Cleaning up a podcast or interview recorded at home",
+    "Fixing the audio on a voiceover for a presentation",
+    "Making a phone recording sound professional"
+  ]
 }

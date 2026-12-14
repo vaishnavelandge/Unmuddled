@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a beautiful website you can design.",
   "notes": "Free plan with 500 AI credits a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.framer.com/pricing"
+    "https://www.framer.com/pricing",
+    "https://www.framer.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A website builder for people who care how their site looks. You design on a canvas, and its AI can create layouts and sections from a description, which you can then edit freely. Hosting, a content manager for blogs, analytics and SEO are built in, so you can publish without a developer. It's free to start.",
+  "good_for": [
+    "A personal portfolio that looks professional",
+    "Landing pages for a project or startup",
+    "A blog or society website"
+  ]
 }

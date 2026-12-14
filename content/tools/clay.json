@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want detailed lists of people and companies.",
   "notes": "Free plan with limited credits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.clay.com/pricing"
+    "https://www.clay.com/pricing",
+    "https://www.clay.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A tool that fills in missing information about people and companies by checking 200+ data sources for you. Its AI agent, Claygent, can research companies and people like an assistant would. Sales teams use it to build lists, score leads and plan who to contact.",
+  "good_for": [
+    "Researching a list of target companies",
+    "Enriching a contact list with job titles and company info",
+    "Spotting signals like job changes or promotions"
+  ]
 }

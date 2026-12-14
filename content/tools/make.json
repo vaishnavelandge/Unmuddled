@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want bigger, more detailed automations.",
   "notes": "Free: 1,000 credits a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.make.com/en/pricing"
+    "https://www.make.com/en/pricing",
+    "https://www.make.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It connects your apps so tasks happen automatically, like saving email attachments to Drive or adding form answers to a sheet. You build these automations visually by dragging boxes, or by describing them. It works with 3,500+ apps and can include AI agents for steps that need judgement. There's a free plan.",
+  "good_for": [
+    "Automating boring copy-paste tasks between apps",
+    "Sending form responses into a spreadsheet and Slack",
+    "Building simple AI-powered workflows"
+  ]
 }

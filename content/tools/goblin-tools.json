@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "A task feels too big to start.",
   "notes": "Free; some extras need a cheap Pro plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://goblin.tools/About"
+    "https://goblin.tools/About",
+    "https://goblin.tools"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A set of small, simple tools for when things feel too big or complicated. Magic ToDo breaks a scary task into tiny steps. Formalizer changes the tone of a message, Judge reads the emotion in a text, Estimator guesses how long something will take, and Compiler turns a brain dump into actions. The website is free, kept running by sponsors.",
+  "good_for": [
+    "Breaking a big assignment into small steps",
+    "Making a message more formal or friendly",
+    "Turning messy thoughts into a to-do list"
+  ]
 }

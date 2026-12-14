@@ -1,6 +1,6 @@
 {
   "toolId": "gamma",
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-14",
   "aka": "slides, docs and simple websites",
   "like10": "You tell it what your talk is about, or paste your notes, and it builds a whole designed deck for you. Then you tidy it up like a normal slideshow.",
   "glance": [
@@ -49,6 +49,11 @@
               "How do you stop Gamma rewriting your words?",
               "Choose Preserve this exact text."
             ]
+          ],
+          "example": "Paste your case-competition notes with --- between each section, tick Preserve this exact text, and you get a designed deck that still uses your own words.",
+          "proTips": [
+            "Generate is best when you have only a topic; Paste is best when you've already done the thinking.",
+            "You can upload your own images before generating (the + button, then Upload Files) so Gamma uses them instead of finding its own."
           ]
         },
         {
@@ -69,6 +74,10 @@
               "What is a card in Gamma?",
               "Its version of a slide. Cards can expand to fit more content."
             ]
+          ],
+          "example": "Your deck looks too playful for a consulting pitch: switch the theme once and every card changes to the new colours and fonts.",
+          "proTips": [
+            "Cards stretch, so you don't have to cram. But for presenting, keep each card to one idea."
           ]
         },
         {
@@ -92,6 +101,10 @@
               "Does the free plan remove the Gamma badge?",
               "No. Plus and above remove it."
             ]
+          ],
+          "example": "Send the live link to your team so everyone sees fixes instantly, then export a PDF for the final email to your lecturer.",
+          "proTips": [
+            "For presenting from Gamma itself, use the live link rather than a PowerPoint export: it keeps the layout exactly."
           ]
         }
       ]
@@ -104,45 +117,59 @@
         {
           "name": "Plan, Express and Research",
           "line": "Control how it drafts",
-          "plainWords": "When you Generate, you can choose to check the outline first, skip straight to the deck, or let it look things up on the web before writing.",
+          "plainWords": "When you create, you can check the plan first, skip straight to the deck, or let it research the web before writing.",
           "why": "Plan stops a bad outline turning into ten bad slides. Research helps when you don't know the topic well yet.",
           "steps": [
-            "Click Create New AI, then Generate.",
-            "Choose Plan to review the outline before it builds.",
-            "Choose Express to skip the review and build straight away.",
-            "Choose Research to pull in web sources first (this only works with Plan)."
+            "Start a new gamma and describe what you're making.",
+            "Choose Plan to see and edit the outline before it builds.",
+            "Choose Express to build straight away (you can still ask for changes after).",
+            "Choose Research for deep web research first: it takes longer and uses more credits."
           ],
-          "tryThis": "Use Plan with Research for a market overview, then edit the outline before it builds.",
-          "watchOut": "Research only works together with Plan. Always check any facts it pulls from the web.",
+          "tryThis": "Use Plan with Research for a market overview, edit the outline, then let it build.",
+          "watchOut": "Research uses more credits. Always check any facts and numbers it pulls from the web.",
           "cards": [
             [
-              "Which mode lets you review the outline first?",
+              "Which mode lets you edit the outline first?",
               "Plan."
             ],
             [
-              "Research works with which mode?",
-              "Plan only."
+              "What's the trade-off with Research?",
+              "It takes longer and uses more credits."
             ]
+          ],
+          "example": "Prompt: \"10-slide pitch on whether a UK coffee chain should enter India. Audience: strategy consultants. Include market size and risks.\" Use Plan + Research, then cut the outline to 8 slides before building.",
+          "proTips": [
+            "Upload your own sources (PDFs, docs, decks, websites, images) so it builds from them instead of only the web.",
+            "Pick a style up front: minimal, visual, classic or consultant."
           ]
         },
         {
-          "name": "The Gamma Agent",
-          "line": "Edit the whole deck by chatting",
-          "plainWords": "In the newest Gamma, making a deck starts as a conversation. You say what you're making, answer a few questions, and the agent builds it. You can also ask it to change the whole deck at once.",
-          "why": "Instead of fixing 12 slides by hand, you say \"make it more formal\" once.",
+          "name": "Edit with the Agent",
+          "line": "Change one slide or the whole deck by asking",
+          "plainWords": "The Agent is an assistant inside Gamma. You can ask it to rewrite, restyle, research, or pull text out of a screenshot, for one element, one slide or the whole deck.",
+          "why": "Instead of fixing 12 slides by hand, you ask once.",
           "steps": [
-            "Start a new gamma and describe what you're making.",
-            "Answer the agent's questions.",
-            "Ask for deck-wide changes, like tone, length or style.",
-            "Prefer the older way? Click Use classic generator at the top of the Home page."
+            "Press CMD+E (Mac) or CTRL+E (Windows), or click Edit with Agent on the left edge of a slide.",
+            "Select what to change: the whole gamma, one slide, or a single element.",
+            "Describe the change, e.g. \"Make the tone more formal across all slides.\"",
+            "Compare with the old version and keep or undo."
           ],
-          "tryThis": "Ask the agent: \"Cut this to 6 slides for a 5-minute pitch and make the tone more confident.\"",
-          "watchOut": "Big changes can rewrite things you liked. Read every slide after a deck-wide edit.",
+          "tryThis": "Ask the Agent: \"Find recent statistics on the UK student housing market with sources and add them to slide 3.\"",
+          "watchOut": "Big changes can rewrite things you liked. Read every slide after a deck-wide edit, and check every statistic it adds.",
           "cards": [
             [
-              "Where's the classic generator now?",
-              "Use classic generator, at the top of the Home page."
+              "Keyboard shortcut to open the Agent on a Mac?",
+              "CMD+E."
+            ],
+            [
+              "Can the Agent research the web?",
+              "Yes, and it adds citations."
             ]
+          ],
+          "example": "Paste a screenshot of a chart from a report and ask: \"Turn this into a clean table on this slide.\"",
+          "proTips": [
+            "Ask the Agent to review your deck and suggest improvements before you present.",
+            "Prefer the old way of creating? There's a Use classic generator link at the top of the Home page."
           ]
         },
         {
@@ -152,7 +179,7 @@
           "why": "Great for turning an ugly group-project deck into something you'd put in a portfolio.",
           "steps": [
             "For a straight copy with no AI changes, use the Import button on the home screen.",
-            "To let AI redesign it, click New with AI and choose Import.",
+            "To let AI redesign it, start a new gamma with AI and choose Import.",
             "Check every card afterwards."
           ],
           "tryThis": "Import one of your old university decks with AI and compare it with the original.",
@@ -162,25 +189,34 @@
               "Importing a document: what becomes a card?",
               "Each heading."
             ]
+          ],
+          "example": "Your internship final presentation is a plain PowerPoint. Plain-import it, apply a clean theme, and add it to your portfolio site.",
+          "proTips": [
+            "Clean headings in your document before importing: they decide where cards split."
           ]
         },
         {
           "name": "Image choices",
           "line": "Control the pictures",
-          "plainWords": "You decide how much imagery Gamma adds: none at all, or empty boxes you fill yourself later.",
+          "plainWords": "You decide how much imagery Gamma adds: AI images, none at all, or empty boxes you fill yourself later.",
           "why": "AI pictures can look generic. Placeholders let you add your own photos and charts.",
           "steps": [
-            "When generating, look for the image options.",
+            "When creating, look for the image options.",
             "Choose Don't add images for a text-only deck.",
-            "Or choose Image placeholders to leave space for your own visuals."
+            "Or choose Image placeholders to leave space for your own visuals.",
+            "Or upload your own images with the + button before generating."
           ],
           "tryThis": "Make a deck with Image placeholders, then drop in your own screenshots or charts.",
-          "watchOut": "Image quality depends on your plan: basic on Free, advanced on Plus, premium on the top plan.",
+          "watchOut": "Image quality depends on your plan: basic on Free, better on paid plans.",
           "cards": [
             [
               "Which option leaves empty space for your own images?",
               "Image placeholders."
             ]
+          ],
+          "example": "For a serious finance deck: Don't add images, then ask the Agent to turn key numbers into charts.",
+          "proTips": [
+            "You can tell the AI an image style, e.g. \"black and white line art\" or \"photorealistic\", so a deck looks consistent."
           ]
         }
       ]
@@ -190,6 +226,58 @@
       "label": "Take it up a notch",
       "blurb": "Tricks for people who use it a lot.",
       "lessons": [
+        {
+          "name": "Build your own brand theme",
+          "line": "Your colours, fonts and logo everywhere",
+          "plainWords": "You can make a custom theme with your own colours, fonts and logo, or let Gamma build one from an existing PowerPoint or Google Slides file.",
+          "why": "Every deck you make afterwards looks like it came from the same person or company.",
+          "steps": [
+            "Go to Themes and click New Theme, then follow the steps: colours, fonts, design style, logo.",
+            "Or import a PPTX or Google Slides file and Gamma detects the colours, fonts and logo for you to review.",
+            "Fine-tune typography: line height, letter spacing, base size.",
+            "Save it. Workspace themes are shared with everyone in your workspace."
+          ],
+          "tryThis": "Make a personal theme for your applications and portfolio, then use it on every deck you send.",
+          "watchOut": "Logo upload, custom colours and custom fonts need a paid plan. The free plan uses Gamma's default themes.",
+          "cards": [
+            [
+              "How can Gamma make a theme from a file you already have?",
+              "Import a PPTX or Google Slides file; it detects colours, fonts and logo."
+            ]
+          ],
+          "example": "Join a student consulting society? Import their template deck once, and every member's gamma can use the same theme.",
+          "proTips": [
+            "Use Styles for one-off experiments; save a workspace theme once it's polished."
+          ]
+        },
+        {
+          "name": "Share, protect and track",
+          "line": "Know who looked at your deck",
+          "plainWords": "When you share, you choose whether people can view, comment or edit. On higher plans you can add a password and see analytics: who viewed and which cards they looked at.",
+          "why": "After sending a deck to a recruiter or client, you can see if they opened it and which part held their attention.",
+          "steps": [
+            "Click Share at the top right.",
+            "Choose the access level: view, comment or edit.",
+            "On Pro, open advanced settings to require a password.",
+            "Open analytics to see views and unique viewers."
+          ],
+          "tryThis": "Share a deck with a friend, ask them to look through it, then check which cards they spent time on.",
+          "watchOut": "Viewers often show as anonymous unless they're logged in. Analytics don't count views of a published Gamma site. Password protection isn't on Free or Plus.",
+          "cards": [
+            [
+              "Which plans can password-protect a gamma?",
+              "Pro and above."
+            ],
+            [
+              "Who can see a gamma's analytics?",
+              "Collaborators with full access."
+            ]
+          ],
+          "example": "You send a pitch to five founders. Analytics show two opened it and one spent longest on the pricing card: that's the one to follow up with.",
+          "proTips": [
+            "Gamma doesn't export analytics, so screenshot the numbers you need."
+          ]
+        },
         {
           "name": "See the original prompt",
           "line": "Reuse what worked",
@@ -207,25 +295,9 @@
               "Where do you find View Source Prompt?",
               "The three-dot menu in the top right of a gamma."
             ]
-          ]
-        },
-        {
-          "name": "Edit many slides at once",
-          "line": "AI on several cards together",
-          "plainWords": "Pro users can edit several slides with AI in one go, instead of one card at a time.",
-          "why": "Fixing tone or wording across a whole section takes seconds instead of minutes.",
-          "steps": [
-            "On one card: click its sparkle icon to edit with AI.",
-            "On Pro: use the sparkle icon at the top right to edit multiple slides.",
-            "Or ask the Gamma Agent for a deck-wide change."
           ],
-          "tryThis": "Select a whole section and ask for \"half the words, same meaning\".",
-          "watchOut": "Editing multiple slides with the top-right sparkle is a Pro feature.",
-          "cards": [
-            [
-              "Which plan can edit multiple slides at once with AI?",
-              "Pro."
-            ]
+          "proTips": [
+            "Collect your best prompts in one doc: audience, length, tone and structure are the parts worth reusing."
           ]
         },
         {
@@ -235,8 +307,8 @@
           "why": "You'll know if you'll hit the 10-card limit before you start a big deck.",
           "steps": [
             "Free: 400 AI credits at sign-up, up to 10 cards, basic AI images, \"Made with Gamma\" badge.",
-            "Plus: unlimited AI creation, up to 20 cards, advanced images, no badge.",
-            "Pro: up to 50 cards, premium images, custom domains, detailed analytics, custom fonts, password protection.",
+            "Plus: unlimited AI creation, up to 20 cards, better images, no badge.",
+            "Pro: up to 50 cards, premium images, custom domains, detailed analytics, password protection.",
             "Check gamma.app/pricing for today's prices."
           ],
           "tryThis": "Make your first 2 or 3 decks on Free before deciding.",
@@ -271,6 +343,26 @@
     {
       "label": "Gamma guide: export options",
       "url": "https://gamma.app/explore/content/guides/best-ai-presentation-tools-export-beyond-live-link"
+    },
+    {
+      "label": "Gamma help: Create with Agent",
+      "url": "https://help.gamma.app/en/articles/15002203-how-do-i-create-with-agent-in-gamma"
+    },
+    {
+      "label": "Gamma help: Edit your content with AI",
+      "url": "https://help.gamma.app/en/articles/8033284-how-to-edit-content-using-ai"
+    },
+    {
+      "label": "Gamma help: Custom themes",
+      "url": "https://help.gamma.app/en/articles/11029150-can-i-create-a-custom-theme-for-my-gamma-workspace"
+    },
+    {
+      "label": "Gamma help: Sharing settings",
+      "url": "https://help.gamma.app/en/articles/11047226-how-do-collaboration-and-sharing-settings-work-in-gamma"
+    },
+    {
+      "label": "Gamma help: Analytics",
+      "url": "https://help.gamma.app/en/articles/11047329-how-do-i-track-my-gamma-s-performance-using-analytics"
     }
   ]
 }

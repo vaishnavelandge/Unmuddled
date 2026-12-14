@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a moving, zooming talk instead of flat slides.",
   "notes": "Pricing page shows a 14-day free trial, no free plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://prezi.com/pricing/"
+    "https://prezi.com/pricing/",
+    "https://prezi.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Prezi makes presentations people can join in with. Describe a topic and its AI drafts a presentation, or import slides from PowerPoint, Google Slides, Canva or PDF. During a talk, your audience can answer polls, quizzes and questions just by scanning one QR code. Afterwards, people get a link with the recording, a transcript and self-tests.",
+  "good_for": [
+    "Lectures, workshops and training sessions",
+    "Live polls and Q&A during a talk",
+    "Sharing a follow-up pack after a session"
+  ]
 }

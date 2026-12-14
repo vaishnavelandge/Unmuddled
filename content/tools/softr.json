@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a web app or portal from your data.",
   "notes": "Free forever plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.softr.io/pricing"
+    "https://www.softr.io/pricing",
+    "https://www.softr.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Build business apps and client portals without code, on top of data you already have, like Airtable, Google Sheets or Notion, or Softr's own database. Its AI can set up the database, pages and user roles from a description. You control who can see which pages and records.",
+  "good_for": [
+    "A client or member portal",
+    "A CRM or tracker built on a Google Sheet",
+    "Internal dashboards for a team"
+  ]
 }

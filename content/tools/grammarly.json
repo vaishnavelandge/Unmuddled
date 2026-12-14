@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want your writing fixed everywhere you type.",
   "notes": "Free plan fixes grammar and spelling. Changing your tone needs Pro.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.grammarly.com/plans"
+    "https://www.grammarly.com/plans",
+    "https://www.grammarly.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It checks your grammar, spelling and clarity as you type, in almost any app or website. It also suggests better tone, rewrites paragraphs in one click, and can generate text. Newer tools include an AI detector, a citation finder and a humanizer. Grammarly is now part of Superhuman. The free plan includes 100 AI prompts.",
+  "good_for": [
+    "Catching mistakes in applications and emails",
+    "Adjusting tone for a formal email",
+    "Checking essays before you submit"
+  ]
 }

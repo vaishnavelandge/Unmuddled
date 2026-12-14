@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want quick, playful clips.",
   "notes": "Free plan: all models, no watermark, no commercial use.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://pika.art/pricing"
+    "https://pika.art/pricing",
+    "https://pika.art"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI creative studio for making short videos, images and audio in one place. It can make multi-shot clips up to 30 seconds, extend clips, swap things inside a video, and add matching music and sound effects. It lets you choose between several video models.",
+  "good_for": [
+    "Short creative clips for social media",
+    "Product ads without a photoshoot",
+    "Adding a soundtrack to a clip"
+  ]
 }

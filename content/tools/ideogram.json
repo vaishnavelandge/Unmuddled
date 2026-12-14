@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "The picture needs words in it, like a poster.",
   "notes": "Free accounts get weekly credits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://ideogram.ai/pricing"
+    "https://ideogram.ai/pricing",
+    "https://ideogram.ai/features"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI picture maker that's especially good at putting words inside images that you can actually read, like posters or packaging. You can even change the wording on an image afterwards. It can keep the same character across different scenes, and learn your brand's look from example images.",
+  "good_for": [
+    "Posters, flyers and thumbnails with readable text",
+    "Logos, memes and product mockups",
+    "Keeping a character or brand look consistent"
+  ]
 }

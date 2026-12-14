@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want endless background music in seconds.",
   "notes": "Free: 5 downloads a month, non-commercial use only.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://mubert.com/render/pricing"
+    "https://mubert.com/render/pricing",
+    "https://mubert.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It makes background music with AI. Choose a mood, style and length, or describe a track in a chat, and it creates one for you. It also has tools for podcasters and short videos, and a checker that estimates whether a song might get a copyright claim on YouTube. Check the licence before using music commercially.",
+  "good_for": [
+    "Background music for YouTube or TikTok videos",
+    "Music that ducks under speech in a podcast",
+    "Checking a song before uploading a video"
+  ]
 }

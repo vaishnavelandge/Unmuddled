@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You'd rather listen to something than read it.",
   "notes": "Free plan: 10 standard voices and a few files.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://speechify.com/pricing/"
+    "https://speechify.com/pricing/",
+    "https://speechify.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It reads anything out loud to you: PDFs, books, web pages, emails and documents. You can pick from hundreds of voices in many languages and speed it up as you get used to it. Each word is highlighted as it's read. You can even take a photo of a printed page and it reads that too.",
+  "good_for": [
+    "Getting through long readings on your commute",
+    "Listening to articles while doing other things",
+    "Reading support for dyslexia or ADHD"
+  ]
 }

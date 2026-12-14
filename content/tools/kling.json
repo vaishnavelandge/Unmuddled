@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want smooth, natural movement.",
   "notes": "Free plan with limited credits; free videos are watermarked. Moved from klingai.com to kling.ai.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://metronome.com/pricing-index/kling-ai"
+    "https://metronome.com/pricing-index/kling-ai",
+    "https://kling.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI tool that makes video clips and images from a text description or a picture. It's known for smooth, realistic movement. It also has an AI video editor and a canvas where an agent helps you brainstorm, write scripts and make storyboards.",
+  "good_for": [
+    "Turning a still image into a moving clip",
+    "Short cinematic clips for ads or music videos",
+    "Storyboarding a video idea"
+  ]
 }

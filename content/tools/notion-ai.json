@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "Your notes already live in Notion.",
   "notes": "Notion has a free plan, but Notion AI isn't in it. Plus gets a trial; full AI is on Business.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.notion.com/pricing"
+    "https://www.notion.com/pricing",
+    "https://www.notion.com/product/ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "The AI built into Notion. Its agent can do multi-step jobs using your pages, connected apps and the web, like creating pages and databases for you. It can take meeting notes without a bot, write and improve text, produce research reports, and search across tools like Slack and Google Drive.",
+  "good_for": [
+    "Summarising and finding things across your Notion notes",
+    "Meeting notes that land straight in Notion",
+    "Drafting and improving writing in your pages"
+  ]
 }

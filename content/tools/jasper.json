@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "A company needs on-brand copy.",
   "notes": "No free plan: 7-day free trial.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.jasper.ai/pricing"
+    "https://www.jasper.ai/pricing",
+    "https://www.jasper.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI platform for marketing teams. It stores a company's brand voice, style guide and product knowledge, then uses AI agents to create on-brand content: SEO articles, emails, social posts and campaigns, in many languages. It's built for businesses rather than individuals.",
+  "good_for": [
+    "Marketing content that stays on brand",
+    "Adapting a campaign for different regions",
+    "Learning how marketing teams use AI"
+  ]
 }

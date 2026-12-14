@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a chat sidebar on any page.",
   "notes": "Free plan with daily credits. Its own site wouldn't load; confirmed from several reviews.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.softwares.com/software/sider-ai"
+    "https://www.softwares.com/software/sider-ai",
+    "https://sider.ai/en/extensions/side-panel"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI sidebar for your browser. It sits next to whatever page you're on, so you can chat about it, summarise it, or translate it into 50+ languages without switching tabs. It can also summarise YouTube videos and PDFs, and lets you compare answers from different AI models side by side.",
+  "good_for": [
+    "Summarising articles and research papers as you read",
+    "Translating a web page while keeping its layout",
+    "Comparing answers from different AI models"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want the most artistic, beautiful results.",
   "notes": "No free plan; from about $10 a month. A small trial exists only in the separate niji·journey app.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026"
+    "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026",
+    "https://docs.midjourney.com/docs/quick-start"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI image maker known for beautiful, artistic pictures. You type a description in the Imagine bar on its website and it makes images in front of you. You can match the style of another picture, edit images with plain instructions, and even animate an image into a short video. You need a paid plan to use it.",
+  "good_for": [
+    "Artistic images for presentations or mood boards",
+    "Exploring visual ideas for a brand or project",
+    "Turning a still image into a short animation"
+  ]
 }

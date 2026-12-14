@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You live in Google: Gmail, Docs, Android.",
   "notes": "The app is free. Help inside Gmail and Docs needs a paid Google AI plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://gemini.google/subscriptions/"
+    "https://gemini.google/subscriptions/",
+    "https://gemini.google/overview/"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Google's AI assistant. It can summarise long documents you upload, help with writing and coding, explain complex ideas simply, and make images, videos and music. Deep Research writes in-depth reports, Canvas helps you draft and edit, and Gemini Live lets you talk to it. It can also connect to Google apps like Gmail, Maps and YouTube.",
+  "good_for": [
+    "Summarising long documents and readings",
+    "Deep Research reports on a company or topic",
+    "Working with your Gmail, Docs and Drive"
+  ]
 }

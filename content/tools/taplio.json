@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to grow on LinkedIn.",
   "notes": "No free plan: 7-day free trial.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://taplio.com/pricing"
+    "https://taplio.com/pricing",
+    "https://taplio.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A LinkedIn helper. It drafts posts in your voice from an idea or story, shows popular posts in your niche for inspiration, predicts how far a post might reach, and schedules posts for the best times. It also suggests posts and people to comment on. There's a 7-day free trial.",
+  "good_for": [
+    "Posting on LinkedIn consistently",
+    "Turning an experience into a good LinkedIn post",
+    "Finding people and posts to engage with"
+  ]
 }

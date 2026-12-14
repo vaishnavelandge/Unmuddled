@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want meetings, email and chat summed up together.",
   "notes": "Free: 5 meeting transcripts a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.read.ai/plans-pricing"
+    "https://www.read.ai/plans-pricing",
+    "https://www.read.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A meeting assistant for Google Meet, Zoom and Teams that writes recaps, action items and highlights. Before a meeting it pulls together what was promised last time and what's still open. It also works across email and messages. The free plan covers 5 meetings a month.",
+  "good_for": [
+    "Recaps and action items from calls",
+    "Preparing for a follow-up meeting",
+    "Answering \"who agreed to what?\" with sources"
+  ]
 }

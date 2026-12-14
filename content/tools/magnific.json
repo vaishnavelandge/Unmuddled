@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want the most detail and don't mind paying.",
   "notes": "Upscaling is on paid plans. Moved from magnific.ai to magnific.com.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.magnific.com/pricing"
+    "https://www.magnific.com/pricing",
+    "https://www.magnific.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Magnific started as an image upscaler and has now become an AI creative platform: Freepik has been renamed Magnific. It can make images and videos bigger and sharper, change lighting, extend images and generate new ones. It also includes a huge stock library of photos, icons and templates.",
+  "good_for": [
+    "Upscaling images to very high resolution",
+    "Relighting or extending a product shot",
+    "Finding licensed stock images and icons"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to tailor how you write to someone.",
   "notes": "Free plan that never expires.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.crystalknows.com/pricing"
+    "https://www.crystalknows.com/pricing",
+    "https://www.crystalknows.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Crystal guesses someone's personality type from their profile and gives you tips on how to talk to them, like \"lead with the big idea, then the details\". Its Chrome extension shows a predicted personality type on LinkedIn before you meet someone. It also offers free personality tests for yourself. Its predictions are guesses, not facts.",
+  "good_for": [
+    "Preparing for a coffee chat or interview",
+    "Writing a message in a style the reader prefers",
+    "Understanding your own working style"
+  ]
 }

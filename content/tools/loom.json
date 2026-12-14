@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to explain something without a meeting.",
   "notes": "Free: 25 videos, up to 5 minutes each.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.loom.com/pricing"
+    "https://www.loom.com/pricing",
+    "https://www.loom.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Record your screen and your face at the same time, then share a link instead of having a meeting. People can watch whenever suits them and leave comments or emoji. You can trim and stitch clips, and videos get transcripts and captions in 50+ languages. AI can turn a Loom into a written document, like a how-to guide.",
+  "good_for": [
+    "Explaining a project or giving feedback without a meeting",
+    "Walking someone through a spreadsheet or deck",
+    "Quick video introductions or updates"
+  ]
 }

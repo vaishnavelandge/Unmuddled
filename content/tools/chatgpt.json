@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want the most features in one app, like pictures and voice.",
   "notes": "Free plan includes limited image creation and voice chats.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://chatgpt.com/pricing"
+    "https://chatgpt.com/pricing",
+    "https://chatgpt.com/overview"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "OpenAI's chat assistant. You can ask it questions, get things explained, and have it draft or polish your writing. It can search the web, make images, analyse PDFs and spreadsheets you attach, and talk with you out loud. It can also create docs, slide decks and spreadsheets, and connect to apps like Gmail and Slack.",
+  "good_for": [
+    "Explaining a concept you're stuck on",
+    "Turning rough notes into a polished draft",
+    "Practising interviews out loud with voice mode"
+  ]
 }

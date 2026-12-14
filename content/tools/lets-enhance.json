@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want simple, cheaper upscaling.",
   "notes": "Free: 10 credits when you sign up.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://letsenhance.io/pricing"
+    "https://letsenhance.io/pricing",
+    "https://letsenhance.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Makes small, blurry or old photos bigger and sharper. It can recover detail, fix colours and repair damaged old photos. You can do up to 20 images at once, which helps with product catalogues.",
+  "good_for": [
+    "Making a low-quality image good enough to print",
+    "Restoring old family photos",
+    "Sharpening logos, thumbnails and AI art"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a light transcript with no bot.",
   "notes": "Free: 10 transcripts a month, no bot.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://tactiq.io/pricing"
+    "https://tactiq.io/pricing",
+    "https://tactiq.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A Chrome extension that writes a live transcript of your Google Meet, Zoom or Teams calls, without a bot joining. It works in 60+ languages, makes AI summaries and action items, and lets you ask questions during the meeting. It doesn't record audio; it saves the transcript as text.",
+  "good_for": [
+    "Live transcripts during online calls",
+    "Quick summaries and follow-up emails",
+    "Notes without a bot in the meeting"
+  ]
 }

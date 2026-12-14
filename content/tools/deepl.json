@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want natural-sounding translations.",
   "notes": "Free: 50,000 characters a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.deepl.com/pro"
+    "https://www.deepl.com/pro",
+    "https://www.deepl.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A translator known for natural-sounding translations, covering 100+ languages. It can translate whole documents like PDFs, Word files and slides while keeping the layout. DeepL Write improves your writing's style and tone, and DeepL Voice translates live conversations and meetings.",
+  "good_for": [
+    "Translating documents without breaking the layout",
+    "Writing an email in another language naturally",
+    "Polishing English writing with DeepL Write"
+  ]
 }

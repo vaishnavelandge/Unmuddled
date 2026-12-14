@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You use Gmail and want AI to sort it.",
   "notes": "No free plan listed: 14-day free trial.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.shortwave.com/pricing/"
+    "https://www.shortwave.com/pricing/",
+    "https://www.shortwave.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An email app for Gmail with AI built in. It puts a short summary at the top of each email, drafts replies in your own writing style, and lets you search your inbox in normal words. It also bundles newsletters, turns emails into to-dos, and helps you schedule meetings.",
+  "good_for": [
+    "Getting through a full inbox faster",
+    "Drafting replies that sound like you",
+    "Finding an old email by describing it"
+  ]
 }

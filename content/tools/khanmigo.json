@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a patient tutor for school subjects.",
   "notes": "Free for teachers. Learners and parents pay about $4 a month (US pricing).",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.khanmigo.ai/pricing"
+    "https://www.khanmigo.ai/pricing",
+    "https://www.khanmigo.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Khan Academy's AI tutor. Instead of just giving you the answer, it asks you questions so you work it out yourself. It covers maths, science, coding, history and more, from primary school up to university level. Teachers can also use it free to plan lessons, write quiz questions and make rubrics.",
+  "good_for": [
+    "Practising maths or coding with hints, not answers",
+    "Help with essay writing through its Writing Coach",
+    "Teachers planning lessons and quizzes"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want orchestral or film-style music.",
   "notes": "Free: 3 downloads a month, non-commercial use only.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.aiva.ai/pricing"
+    "https://www.aiva.ai/pricing",
+    "https://www.aiva.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI composer that writes new music in over 250 styles in seconds. You can edit the tracks it makes, or upload a piece of music to guide its style. On the free plan you can download a few tracks a month, but AIVA owns them and you can't use them commercially; on the top plan you own the copyright.",
+  "good_for": [
+    "Background music for a video or presentation",
+    "Exploring musical ideas in different styles",
+    "Soundtracks for games or student projects"
+  ]
 }

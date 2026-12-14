@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You film yourself talking to camera.",
   "notes": "Free version with fewer features.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.captions.ai/pricing"
+    "https://www.captions.ai/pricing",
+    "https://www.captions.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI video editor for people who talk to camera. It cuts your footage, adds B-roll, music, zooms and stylish captions for you. It can also fix your eye contact, remove pauses and filler words, and translate subtitles into 100+ languages. You can even make an AI avatar of yourself.",
+  "good_for": [
+    "Talking-head videos for LinkedIn or TikTok",
+    "Captions and subtitles in many languages",
+    "Turning a podcast into short clips"
+  ]
 }

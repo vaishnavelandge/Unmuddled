@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You care most about neat, on-brand layouts.",
   "notes": "No free plan. 14-day free trial needs a card. Free for a year for students with a .edu email.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.beautiful.ai/pricing"
+    "https://www.beautiful.ai/pricing",
+    "https://www.beautiful.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It's a slide maker where the slides tidy themselves. Add a point or a picture and everything moves, resizes and lines up on its own, so it always looks neat. You can also start from a prompt, an outline or a document and it drafts the slides for you. Charts can stay linked to a spreadsheet so the numbers update.",
+  "good_for": [
+    "Proposals, reports and strategy decks that need to look polished",
+    "Pitch decks for marketing, sales or a startup",
+    "Charts that stay up to date with a linked spreadsheet"
+  ]
 }

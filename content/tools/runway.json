@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want the most creative control.",
   "notes": "Free forever plan with 125 one-time credits. Moved from runwayml.com to runway.com.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://runway.com/pricing"
+    "https://runway.com/pricing",
+    "https://runway.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A creative suite for making and editing video, images and audio with AI, all in one workspace. You can make video from text or an image, edit a shot by describing the change in words, upscale video, and expand images. It's used a lot by filmmakers, studios and advertising teams.",
+  "good_for": [
+    "Generating video clips from text or images",
+    "Changing a video shot by describing the edit",
+    "Concept visuals and ad content"
+  ]
 }

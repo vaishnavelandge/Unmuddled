@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to tweak a track to fit your video.",
   "notes": "No free plan listed; from about $17 a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://soundraw.io/pricing"
+    "https://soundraw.io/pricing",
+    "https://soundraw.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI music maker for royalty-free background music and beats. Pick a genre, mood and length, then adjust it: turn instruments on or off, change the energy, and reshape the song's structure. Its AI was trained on music made by its own team. Paid plans include commercial use.",
+  "good_for": [
+    "Background music for YouTube and social videos",
+    "Music that fits the exact length of a video",
+    "Beats for rap or songwriting practice"
+  ]
 }

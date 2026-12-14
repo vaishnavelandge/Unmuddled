@@ -67,7 +67,7 @@ export function GuideView({ toolId, guide }: { toolId: string; guide: Guide }) {
           </h2>
           <p className="mt-1.5 text-[15px] text-muted">Three levels. Work through them in order, or jump to what you need.</p>
         </div>
-        <p className="font-mono text-[12px] tracking-[.04em] text-muted uppercase" aria-live="polite">
+        <p className="font-mono text-[12px] text-muted" aria-live="polite">
           {comfy} of {all.length} lessons rated 4 or 5
         </p>
       </div>
@@ -93,7 +93,7 @@ export function GuideView({ toolId, guide }: { toolId: string; guide: Guide }) {
                 on ? "border-ink bg-ink text-bg" : "border-line bg-surface text-ink hover:border-ink"
               }`}
             >
-              <span className="block font-mono text-[11px] tracking-[.06em] uppercase opacity-80">
+              <span className="block font-mono text-[11px] opacity-80">
                 {KICKER[lv.key]}
                 <span className="hidden sm:inline"> · {lv.lessons.length} lessons</span>
               </span>
@@ -141,7 +141,7 @@ export function GuideView({ toolId, guide }: { toolId: string; guide: Guide }) {
         </nav>
 
         <article ref={articleRef} aria-labelledby="lesson-h" className="min-w-0 scroll-mt-24">
-          <p className="font-mono text-[12px] tracking-[.06em] text-accent-text uppercase">
+          <p className="font-mono text-[12px] text-accent-text">
             {KICKER[level.key]} · Lesson {pos.lesson + 1} of {level.lessons.length}
           </p>
           <h3 id="lesson-h" className="display mt-1 mb-4 text-[30px] lg:text-[40px]">
@@ -167,6 +167,27 @@ export function GuideView({ toolId, guide }: { toolId: string; guide: Guide }) {
               ))}
             </ol>
           </section>
+
+          {(lesson.example || (lesson.proTips && lesson.proTips.length > 0)) && (
+            <div className="mb-3 grid gap-3 md:grid-cols-2">
+              {lesson.example && (
+                <section className="card p-5">
+                  <h4 className="label mb-2">Real example</h4>
+                  <p className="text-[16px] leading-relaxed">{lesson.example}</p>
+                </section>
+              )}
+              {lesson.proTips && lesson.proTips.length > 0 && (
+                <section className="card p-5">
+                  <h4 className="label mb-2">Pro tips</h4>
+                  <ul className="flex list-disc flex-col gap-1.5 pl-5 text-[16px] leading-relaxed">
+                    {lesson.proTips.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </section>
+              )}
+            </div>
+          )}
 
           <div className="mb-3 grid gap-3 md:grid-cols-2">
             <section className="rounded-[18px] border-2 border-dashed border-accent p-5">

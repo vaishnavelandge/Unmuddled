@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want lots of small photo fixes in one place.",
   "notes": "Free plan: about 20 uses a day of each tool.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://clipdrop.co/pricing"
+    "https://clipdrop.co/pricing",
+    "https://clipdrop.co"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A toolbox of quick photo fixes in one place. You can remove a background, swap it for a new one, erase objects or text, change the lighting, make an image bigger, or stretch a photo to fit a different shape. There's also a text-to-image maker.",
+  "good_for": [
+    "Cutting out a subject for slides or documents",
+    "Making a photo bigger and sharper",
+    "Resizing one image for different social platforms"
+  ]
 }

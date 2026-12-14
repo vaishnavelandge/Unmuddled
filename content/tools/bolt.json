@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to see and edit the code as it builds.",
   "notes": "Free forever, with daily limits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://bolt.new/pricing"
+    "https://bolt.new/pricing",
+    "https://bolt.new"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Describe the app or website you want in a chat, and Bolt builds it. It comes with everything needed to run it: hosting, a database, user log-ins, and the option to use your own domain name. You can also start from a design in Figma, code on GitHub, or a template like a portfolio or online shop.",
+  "good_for": [
+    "Building a quick prototype of a startup idea",
+    "A personal portfolio or small business site",
+    "Simple dashboards and internal tools"
+  ]
 }

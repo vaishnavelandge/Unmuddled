@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want realistic-looking scenes.",
   "notes": "No free plan listed; from about $25 a month billed yearly.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://lumalabs.ai/pricing"
+    "https://lumalabs.ai/pricing",
+    "https://lumalabs.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Luma makes AI models for creative work. Its video model, Ray, makes cinematic clips and keeps things consistent between shots. Its image model keeps a brand's style or a character the same across different images. Its agents can research, generate and refine work for you.",
+  "good_for": [
+    "Cinematic video clips for launches or ads",
+    "Consistent product shots and hero images",
+    "Storyboards and mockups"
+  ]
 }

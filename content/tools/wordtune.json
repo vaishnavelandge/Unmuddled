@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want nicer ways to say one sentence.",
   "notes": "Free: 10 rewrites a day.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.wordtune.com/pricing"
+    "https://www.wordtune.com/pricing",
+    "https://www.wordtune.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It suggests better ways to say what you wrote. You can rewrite a sentence, make it more casual or formal, or shorter or longer to hit a word count. It can also summarise articles and YouTube videos, and works in your browser and on your phone. It writes in English only.",
+  "good_for": [
+    "Rewording an awkward sentence",
+    "Hitting a word limit on an application",
+    "Making an email more formal or more friendly"
+  ]
 }

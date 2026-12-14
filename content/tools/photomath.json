@@ -10,9 +10,15 @@
   "pick": "main",
   "pick_if": "It's school maths: just point your camera.",
   "notes": "Free Basic plan, with a paid upgrade.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://photomath.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Point your phone camera at a maths problem, even a word problem, and it shows you how to solve it step by step. Sometimes it shows more than one way to solve the same problem. It covers everything from basic maths to algebra, geometry, statistics and calculus. The free version gives step-by-step explanations; paid adds extra visual aids and \"why\" tips.",
+  "good_for": [
+    "Checking your working on homework",
+    "Understanding each step of a tricky problem",
+    "Revising maths and statistics on the go"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You make training videos in many languages.",
   "notes": "Free Basic plan: about 10 minutes of video.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.synthesia.io/pricing"
+    "https://www.synthesia.io/pricing",
+    "https://www.synthesia.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It makes professional videos with AI presenters, without cameras or actors. Drop in a PowerPoint, document or link, and it drafts a script, scenes and a presenter for you. Videos can be in 140+ languages, and finished videos can be translated in one click. It's mostly used for training and work videos.",
+  "good_for": [
+    "Training and onboarding videos",
+    "Turning a slide deck into a presented video",
+    "Making the same video in many languages"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a catchy song, fast.",
   "notes": "Free: 50 credits a day, personal use only. Free downloads are very limited since Sept 2026.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://suno.com/pricing"
+    "https://suno.com/pricing",
+    "https://suno.com/tools/ai-music-generator"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Describe a song, like the mood, the style and what it's about, and Suno makes a whole track with music, singing and lyrics in minutes. Want your own words? Use Custom mode to paste your lyrics and a style, and it sets them to music. You can also remix songs and split them into parts.",
+  "good_for": [
+    "A birthday or leaving song for a friend",
+    "A jingle or intro for a video or podcast",
+    "Turning lyrics you wrote into a real song"
+  ]
 }

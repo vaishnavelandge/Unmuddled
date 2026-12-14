@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a quick talking-avatar video.",
   "notes": "Free: 3 short watermarked videos a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.heygen.com/pricing"
+    "https://www.heygen.com/pricing",
+    "https://www.heygen.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It makes videos where an AI presenter (an avatar) reads your script, so you don't have to film yourself. You can create an avatar of yourself from your face and voice (with identity checks). It can also translate a video into 175+ languages and match the speaker's lips to the new language.",
+  "good_for": [
+    "Explainer and training videos without filming",
+    "Translating a video into another language",
+    "Turning slides or a PDF into a presented video"
+  ]
 }

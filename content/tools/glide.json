@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want an app from a sheet.",
   "notes": "Free plan with limits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.glideapps.com/pricing"
+    "https://www.glideapps.com/pricing",
+    "https://www.glideapps.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It turns a spreadsheet, or a plain-language description, into a working app for phone and computer, with no code. It reads your sheet, including formulas, and keeps everything in sync, so changes made in the app update the data. It's mostly used for business apps like inventory, CRMs and scheduling.",
+  "good_for": [
+    "Turning a Google Sheet into a simple app",
+    "A tracker or CRM for a small team",
+    "Inventory or booking apps for a society"
+  ]
 }

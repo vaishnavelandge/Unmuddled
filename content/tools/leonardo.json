@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want game-style art and lots of style choices.",
   "notes": "Free: 150 tokens a day.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://leonardo.ai/faq"
+    "https://leonardo.ai/faq",
+    "https://leonardo.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A tool for making images and short videos with AI, using lots of different models and styles. You can turn a still image into a moving one, edit a picture while keeping the same character and style, and make images bigger for printing. It's now part of Canva.",
+  "good_for": [
+    "Concept art, illustrations and game-style art",
+    "Product shots and marketing visuals",
+    "Turning still images into short animated clips"
+  ]
 }

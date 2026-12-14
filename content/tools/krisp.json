@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want noise blocked live on calls.",
   "notes": "No free plan: 7-day free trial.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://krisp.ai/pricing/"
+    "https://krisp.ai/pricing/",
+    "https://krisp.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It removes background noise, echo and other people talking from your calls, so the other person only hears you. It works with Zoom, Google Meet, Teams and other calling apps. It can also record, transcribe and summarise your meetings, and even make accents clearer in real time.",
+  "good_for": [
+    "Calls from a noisy flat, café or train",
+    "Automatic notes from online meetings",
+    "Clearer audio in interviews and calls"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You learn best with flashcards and practice tests.",
   "notes": "Free to use. Quizlet Plus is a paid upgrade (about $20 a year in the US).",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://quizlet.com/upgrade"
+    "https://quizlet.com/upgrade",
+    "https://quizlet.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A study app built around flashcards. You can make your own study sets or search millions that other people have already made. Then you learn with flashcards, games and practice tests, alone or with classmates. Teachers use it to share sets and run Quizlet Live, a team game in class.",
+  "good_for": [
+    "Memorising definitions, formulas and vocabulary",
+    "Finding ready-made flashcards for common courses",
+    "Testing yourself before an exam"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You use Photoshop, or need pictures for work.",
   "notes": "Free plan: a few free generations a day.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.adobe.com/products/firefly/plans.html"
+    "https://www.adobe.com/products/firefly/plans.html",
+    "https://helpx.adobe.com/firefly/user-guide.html"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Adobe's AI studio for making images, videos, sound effects and vector graphics from a description. You can also brush over part of a photo to remove something or add something new (Generative Fill). Adobe's own models are trained on licensed content, which is why Adobe calls them commercially safe. It also lets you try other companies' AI models in the same place, and send results into Photoshop or Adobe Express.",
+  "good_for": [
+    "Images and short videos for social posts or presentations",
+    "Removing or adding things in a photo with Generative Fill",
+    "Brand or marketing visuals where commercial safety matters"
+  ]
 }

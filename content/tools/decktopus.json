@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You already have a document to turn into slides.",
   "notes": "No free plan listed on its pricing page.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.decktopus.com/pricing"
+    "https://www.decktopus.com/pricing",
+    "https://www.decktopus.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "You describe your presentation and it builds the whole deck: structure, words and design. It can copy your brand colours, fonts and logo straight from your website. It also has a rehearsal coach that plays a tough audience and scores your practice run. After you share a deck, it shows who opened it and how long they spent on each slide.",
+  "good_for": [
+    "Pitch decks, proposals and client reports",
+    "Rehearsing a presentation with an AI coach",
+    "Seeing who opened your deck and which slides they read"
+  ]
 }

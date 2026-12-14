@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want mind maps and flowcharts you keep editing.",
   "notes": "Free forever, with a monthly limit on board items. Free exports are watermarked.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://whimsical.com/pricing"
+    "https://whimsical.com/pricing",
+    "https://whimsical.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A shared online board for flowcharts, wireframes, mind maps, sticky notes and docs, all in one place. You and your team can work on it at the same time. You can also connect your own AI assistant, like Claude or ChatGPT, and ask it to draw or edit flowcharts and mind maps for you.",
+  "good_for": [
+    "Mapping a process or customer journey as a flowchart",
+    "Brainstorming with mind maps and sticky notes",
+    "Sketching an app's screens as wireframes"
+  ]
 }

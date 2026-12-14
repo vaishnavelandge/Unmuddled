@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a quick poster or infographic.",
   "notes": "Free plan: 2 PNG downloads and a small number of AI credits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://piktochart.com/pricing/"
+    "https://piktochart.com/pricing/",
+    "https://piktochart.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It's a design tool made for infographics, reports and posters, with lots of templates and AI help. Describe what you need and it makes a first draft in seconds. It has charts, maps, timelines and icons built in, plus AI image tools like a background remover and upscaler. You can save your brand fonts, colours and logo to keep everything consistent.",
+  "good_for": [
+    "Infographics and visual reports",
+    "Posters, flyers and social graphics",
+    "Turning data into charts, maps and timelines"
+  ]
 }

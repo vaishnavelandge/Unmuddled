@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a good free plan.",
   "notes": "Free forever: unlimited recordings and AI summaries. Moved to fathom.ai.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.fathom.ai/pricing"
+    "https://www.fathom.ai/pricing",
+    "https://www.fathom.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A meeting recorder for Zoom, Google Meet and Teams that writes a summary for you soon after the call ends. It notes action items and key moments so you can find them later. You can ask questions across all your past meetings, and it can capture notes without a bot joining the call. It's free to sign up for individuals.",
+  "good_for": [
+    "Notes from networking or interview prep calls",
+    "Searching what was said across past meetings",
+    "Sending notes and actions to Slack or Notion"
+  ]
 }

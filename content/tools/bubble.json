@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want a bigger app with logins and data.",
   "notes": "Free plan with AI credits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://bubble.io/pricing"
+    "https://bubble.io/pricing",
+    "https://bubble.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Build real web and phone apps without writing code. You can chat with Bubble's AI to generate a first version, then change everything in a visual editor: the design, the database and the logic. Hosting is included, and apps can go on the App Store and Google Play. It's free to start; you pay when you launch.",
+  "good_for": [
+    "Turning a startup idea into a working app",
+    "Marketplaces and subscription apps",
+    "Internal tools for a team or society"
+  ]
 }

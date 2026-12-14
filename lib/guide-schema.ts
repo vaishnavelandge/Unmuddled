@@ -18,6 +18,10 @@ export const GuideLessonSchema = z.object({
   watchOut: text,
   // [question, answer]
   cards: z.array(z.tuple([text, text])).min(1),
+  // A worked, real-life example of the lesson in use.
+  example: text.optional(),
+  // Extra tips most people never find.
+  proTips: z.array(text).optional(),
   sources: z.array(https).optional(),
 }).strict();
 

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want one quick picture around a single paper.",
   "notes": "Free: 5 graphs a month. Paid plans are unlimited.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://connectedpapers.substack.com/p/announcing-premium-accounts-multi-22-07-28"
+    "https://connectedpapers.substack.com/p/announcing-premium-accounts-multi-22-07-28",
+    "https://www.connectedpapers.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Give it one research paper you like and it draws a map of other papers connected to it. Instead of scrolling through long lists of search results, you can see the papers in a field as a picture and explore from there. It's made for students and researchers starting a literature review.",
+  "good_for": [
+    "Starting a literature review from one good paper",
+    "Finding papers you might have missed on a topic",
+    "Seeing which papers in a field are linked"
+  ]
 }

@@ -10,9 +10,15 @@
   "pick": "similar",
   "pick_if": "You edit for social media on your phone.",
   "notes": "Free online editor, with a paid upgrade.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://www.capcut.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A free and easy video editor you can use on your phone, computer or in a browser. It adds captions automatically, can translate them, and has a huge library of templates to start from. It also has AI tools: removing backgrounds, turning text into a voiceover, cleaning up noisy audio, and an assistant (EditPilot) that helps arrange your clips.",
+  "good_for": [
+    "Reels, TikToks and YouTube Shorts",
+    "Auto captions on talking videos",
+    "Quick edits on your phone with templates"
+  ]
 }

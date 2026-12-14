@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want designs from templates, plus AI images.",
   "notes": "Free plan: 5 images every 3 hours.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://playgroundai.com/design/pricing"
+    "https://playgroundai.com/design/pricing",
+    "https://playgroundai.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI design studio for fun, printable designs: stickers, T-shirts, posters, logos, cards and social posts. Pick one of thousands of templates or describe what you want, and the AI handles the colours, style and layout. You can keep tweaking without starting over.",
+  "good_for": [
+    "T-shirt, sticker and merch designs",
+    "Posters, invitations and social posts",
+    "Print-on-demand designs"
+  ]
 }

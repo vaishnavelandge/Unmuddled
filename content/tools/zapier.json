@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want the easiest automations.",
   "notes": "Free: 100 tasks a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://zapier.com/pricing"
+    "https://zapier.com/pricing",
+    "https://zapier.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It connects 10,000+ apps so that when something happens in one, something happens in another, automatically. These automations are called Zaps: for example, when you star an email, save it to a spreadsheet. They keep running after you close your laptop. You can also ask AI tools like Claude or ChatGPT to build Zaps for you.",
+  "good_for": [
+    "Saving form responses or emails to a sheet automatically",
+    "Getting Slack alerts for things you care about",
+    "Automating repetitive admin"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want no more back-and-forth about times.",
   "notes": "Free: one type of meeting, one calendar.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://calendly.com/pricing"
+    "https://calendly.com/pricing",
+    "https://calendly.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Instead of emailing back and forth to find a time, you send people a link and they pick a slot that works for you. It connects to your calendar so it only shows times you're actually free, and sends reminders so people don't forget. Newer features include an AI assistant you can copy into email threads to arrange meetings, and a notetaker for calls.",
+  "good_for": [
+    "Booking coffee chats without endless emails",
+    "Letting people book office hours or tutoring slots",
+    "Automatic reminders so fewer people no-show"
+  ]
 }

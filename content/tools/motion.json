@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want AI to plan your whole day.",
   "notes": "Free trial only.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.usemotion.com/pricing"
+    "https://www.usemotion.com/pricing",
+    "https://www.usemotion.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI planner that puts your to-do list into your calendar for you. It works out what to do when, based on deadlines and priorities, and re-plans automatically when something changes. It also handles projects, booking pages, docs and meeting notes in one app.",
+  "good_for": [
+    "Planning a busy week of study, work and applications",
+    "Keeping group projects on track",
+    "Seeing early when a deadline is at risk"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want AI inside WhatsApp and Instagram.",
   "notes": "Free for everyday use. Meta One subscriptions add more AI use.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://about.fb.com/news/2026/09/introducing-meta-one/"
+    "https://about.fb.com/news/2026/09/introducing-meta-one/",
+    "https://ai.meta.com/get-meta-ai/"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Meta's AI assistant, built into WhatsApp, Instagram, Messenger and Facebook, plus its own app and website. You can ask it questions, get recommendations, write captions, and create or edit images. In the Meta AI app you can talk to it naturally, and it's also the assistant inside Meta's smart glasses.",
+  "good_for": [
+    "Quick questions without leaving WhatsApp",
+    "Making or editing images for fun",
+    "Ideas for captions and plans with friends"
+  ]
 }

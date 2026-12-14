@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You need subtitles and translations in the browser.",
   "notes": "Free plan, with limits.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.veed.io/pricing"
+    "https://www.veed.io/pricing",
+    "https://www.veed.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An online video editor with lots of AI help. It adds subtitles, translates and dubs videos, cleans up noisy audio and can even fix eye contact. It also has a screen recorder, webcam recorder and teleprompter, so you can record and edit in one place.",
+  "good_for": [
+    "Subtitles and translations for social videos",
+    "Recording and editing a screen tutorial",
+    "Cleaning up bad audio"
+  ]
 }

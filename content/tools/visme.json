@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want reports and infographics with lots of templates.",
   "notes": "Free plan can't download, and adds a Visme watermark.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.visme.co/pricing"
+    "https://www.visme.co/pricing",
+    "https://www.visme.co"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An all-in-one design tool for business content: presentations, infographics, reports, documents, charts and even forms. Its AI turns a short prompt into a ready-to-edit design. You can add your brand by pasting your website link, and it picks up the fonts, colours and logo. Designs can be interactive, with clickable buttons and animations.",
+  "good_for": [
+    "Business reports and proposals that look designed",
+    "Infographics and charts from your data",
+    "Training and internal communication materials"
+  ]
 }

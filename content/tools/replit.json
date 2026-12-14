@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to build, run and host in one place.",
   "notes": "Free to start.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://replit.com/pricing"
+    "https://replit.com/pricing",
+    "https://replit.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Describe what you want to build, and Replit's Agent writes the code and publishes it for you. Log-ins, a database and hosting are built in, with no setup. People use it for apps, websites, games, data visualisations and more. There's a free mode to start.",
+  "good_for": [
+    "Turning an idea into a working web app",
+    "Data visualisations and dashboards",
+    "Learning to build things by watching an agent work"
+  ]
 }

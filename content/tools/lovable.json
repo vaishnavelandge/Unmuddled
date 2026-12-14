@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a full app without writing code.",
   "notes": "Free plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://lovable.dev/pricing"
+    "https://lovable.dev/pricing",
+    "https://lovable.dev"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Describe an app or website in plain words and Lovable builds the whole thing, front and back end. It handles hosting and security for you, and can connect to tools like GitHub, Slack and Notion. You can keep chatting to change it.",
+  "good_for": [
+    "Building a prototype or portfolio project",
+    "Landing pages, dashboards and trackers",
+    "Internal tools without writing code"
+  ]
 }

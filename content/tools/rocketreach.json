@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You also need phone numbers.",
   "notes": "No free plan listed. Phone numbers need Pro or higher.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://rocketreach.co/pricing"
+    "https://rocketreach.co/pricing",
+    "https://rocketreach.co"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Looks up and verifies email addresses and phone numbers for people at companies. It covers about 700M professional profiles. You can describe the kind of person you're looking for and its AI search builds a list. A browser extension pulls contact details from websites you visit.",
+  "good_for": [
+    "Finding a specific person's work email",
+    "Building a prospect list by describing your target",
+    "Getting contact info while browsing"
+  ]
 }

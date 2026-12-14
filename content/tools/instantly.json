@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You send cold email at large scale.",
   "notes": "No free plan listed; from about $47 a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://instantly.ai/pricing"
+    "https://instantly.ai/pricing",
+    "https://instantly.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A tool for sending cold email campaigns at scale and handling the replies. It helps keep your emails out of spam with warm-up and checks, has a database for finding leads, and AI that helps write and personalise messages. A built-in CRM tracks every lead.",
+  "good_for": [
+    "Running a cold email campaign for a startup",
+    "Keeping outreach emails out of spam",
+    "Tracking replies and leads in one place"
+  ]
 }

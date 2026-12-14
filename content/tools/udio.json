@@ -9,10 +9,17 @@
   "job": "Make songs",
   "pick": "similar",
   "pick_if": "You want a different sound and more fine-tuning.",
-  "notes": "Free plan exists, but downloads are switched off on every plan.",
-  "checked_on": "2026-12-07",
+  "notes": "Free plan exists, but downloads are switched off on every plan. After its 2025 deal with Universal Music, downloads were switched off and songs stay inside Udio.",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://techyorker.com/products/udio/"
+    "https://techyorker.com/products/udio/",
+    "https://www.yahoo.com/entertainment/music/articles/universal-music-ai-song-generator-112138997.html"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI tool that makes songs with vocals from a short description. Things changed in late 2025: after a deal with Universal Music, Udio became a \"walled garden\", where you can make and listen to songs on Udio but downloads were switched off. A new licensed version of the platform was announced for 2026.",
+  "good_for": [
+    "Experimenting with AI songs just for fun",
+    "Hearing quick musical ideas in different styles",
+    "Listening to and sharing songs inside Udio"
+  ]
 }

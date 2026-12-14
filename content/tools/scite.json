@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to know if a paper is backed up or argued with.",
   "notes": "No free plan: 7-day free trial, then it charges you.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://scite.ai/pricing"
+    "https://scite.ai/pricing",
+    "https://scite.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It tells you whether other research backs up a paper or argues against it. Its Smart Citations show if later studies support, challenge or just mention a finding. It also has an AI assistant that answers questions from the research, with each claim linked to the exact sentence in the source paper.",
+  "good_for": [
+    "Checking a finding still holds up before citing it",
+    "Finding related work to cite",
+    "Answering research questions with exact sources"
+  ]
 }

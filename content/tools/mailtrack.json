@@ -9,10 +9,17 @@
   "job": "Email tracking",
   "pick": "main",
   "pick_if": "You just want to see if your emails were opened.",
-  "notes": "Free plan tracks unlimited emails but shows only the first open. Opens aren't always accurate: some email apps open emails automatically.",
-  "checked_on": "2026-12-07",
+  "notes": "Free plan tracks unlimited emails but shows only the first open. Opens aren't always accurate: some email apps open emails automatically. Mailtrack is now part of Mailsuite (mailtrack.io redirects to mailsuite.com).",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://mailsuite.com/en/pricing"
+    "https://mailsuite.com/en/pricing",
+    "https://mailsuite.com/en/"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A Gmail add-on that shows when someone has opened an email you sent, with double ticks like WhatsApp. It can also show when people click links in your email. Mailtrack is now part of Mailsuite, which also offers mail merge from a Google Sheet and works with Outlook.",
+  "good_for": [
+    "Knowing if a recruiter opened your email",
+    "Timing a follow-up after someone opens your email",
+    "Sending personalised emails from a Google Sheet"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "Fast email is worth paying for.",
   "notes": "Email is on paid plans. Same company as Grammarly.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://superhuman.com/plans"
+    "https://superhuman.com/plans",
+    "https://superhuman.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A very fast email app with AI built in. It drafts replies for you, splits your inbox so important emails come first, labels and archives automatically, and makes scheduling easy. Superhuman is now also the name of a wider AI suite that includes Grammarly-powered writing help and an AI assistant across your apps.",
+  "good_for": [
+    "Getting through a busy inbox quickly",
+    "AI-drafted replies you can edit",
+    "Keeping important emails separate from the rest"
+  ]
 }

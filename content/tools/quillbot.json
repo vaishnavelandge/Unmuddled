@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want sentences reworded lots of ways.",
   "notes": "Free rewording up to 125 words at a time.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://quillbot.com/premium"
+    "https://quillbot.com/premium",
+    "https://quillbot.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A writing toolkit that rewrites sentences in different ways (paraphrasing), checks grammar, summarises long text, generates citations in APA, MLA or Chicago, and translates. It also has an AI detector and plagiarism checker. It works on the web, in your browser and in Word.",
+  "good_for": [
+    "Rewording a sentence you're stuck on",
+    "Summarising a long reading",
+    "Generating citations in the right style"
+  ]
 }

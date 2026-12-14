@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to clip and share key moments.",
   "notes": "Free to start.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://tldv.io/pricing/"
+    "https://tldv.io/pricing/",
+    "https://tldv.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It records and transcribes your calls on Zoom, Google Meet and Teams, in 100+ languages, then writes summaries and action items. You can use a bot, a bot-free desktop app or a phone app for in-person meetings. It can send notes to tools like Notion and Slack, and answer questions across many meetings.",
+  "good_for": [
+    "Notes from calls in different languages",
+    "Templates for interviews or project meetings",
+    "Searching across many recorded calls"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to find people and email them in one place.",
   "notes": "Free Starter plan with no time limit.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.apollo.io/pricing"
+    "https://www.apollo.io/pricing",
+    "https://www.apollo.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A huge searchable database of people at companies, with 240M+ contacts and 30M+ companies, including verified work emails and phone numbers. You can build lists of people to reach, and its AI agents can research accounts, write outreach and follow up. A Chrome extension shows contact details while you browse.",
+  "good_for": [
+    "Finding the right person to email at a target firm",
+    "Building a list of companies for outreach",
+    "Writing and sending outreach emails at scale"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want contact details while you're on LinkedIn.",
   "notes": "Free: 40 credits a month, extension included.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.lusha.com/pricing/"
+    "https://www.lusha.com/pricing/",
+    "https://www.lusha.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A database of contact details for people at companies, with 515M+ contacts. Its Chrome extension shows emails and phone numbers on websites and professional profiles. It can also rank companies by how well they fit your target and flag buying signals like funding or new hires. There's a free plan.",
+  "good_for": [
+    "Getting contact details while browsing profiles",
+    "Finding companies that match your target",
+    "Spotting signals like new funding or hiring"
+  ]
 }

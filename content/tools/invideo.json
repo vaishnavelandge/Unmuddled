@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a whole video with voiceover from one prompt.",
   "notes": "No free plan listed on its pricing page.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://invideo.io/pricing"
+    "https://invideo.io/pricing",
+    "https://invideo.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI video editor where you describe what you want and its agents do the edits. It can turn a script or an idea into a shot-by-shot plan, then into a video with voiceover, music and stock footage. You can still take over and edit on the timeline yourself.",
+  "good_for": [
+    "Turning a script into a finished video",
+    "Social media videos and ads",
+    "Editing by describing changes in plain words"
+  ]
 }

@@ -10,9 +10,15 @@
   "pick": "similar",
   "pick_if": "You want a free, plain paper search.",
   "notes": "",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://www.semanticscholar.org/about"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A free search engine just for research papers, made by the non-profit Allen Institute for AI. It covers over 200 million academic papers. You can set up research feeds that recommend new papers, and read papers in its Semantic Reader.",
+  "good_for": [
+    "Finding academic papers for free",
+    "Getting recommended new papers on your topic",
+    "Exploring a paper's citations and references"
+  ]
 }

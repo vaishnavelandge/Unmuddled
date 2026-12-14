@@ -1,6 +1,6 @@
 {
   "toolId": "otter",
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-14",
   "aka": "AI meeting notes",
   "like10": "A note-taker that listens to your meetings and writes down everything that's said, then gives you a short summary and a to-do list.",
   "glance": [
@@ -48,6 +48,11 @@
               "How many file imports does Free get?",
               "3, ever."
             ]
+          ],
+          "example": "Coffee chat with a consultant (with their permission): record it on your phone with Otter, then search the transcript later for \"advice\" to find what they told you.",
+          "proTips": [
+            "Tell people before you record, every time.",
+            "On Free each conversation stops at 30 minutes, so for long calls note the time."
           ]
         },
         {
@@ -67,6 +72,10 @@
               "What two things does Otter write after a meeting?",
               "A summary and action items."
             ]
+          ],
+          "example": "After a group-project call, copy Otter's action items into your group chat so everyone knows who's doing what.",
+          "proTips": [
+            "Check names and numbers against the transcript before you send a summary to anyone."
           ]
         },
         {
@@ -86,6 +95,10 @@
               "How many AI Chat questions does Free get a month?",
               "20, with 3 per conversation."
             ]
+          ],
+          "example": "Ask: \"Draft a thank-you email to the person I spoke to, mentioning two specific things they said.\" Then edit it so it sounds like you.",
+          "proTips": [
+            "Ask \"what did I promise to do?\" after any call: it catches commitments you forgot."
           ]
         }
       ]
@@ -96,29 +109,33 @@
       "blurb": "Let it join your calls for you.",
       "lessons": [
         {
-          "name": "Otter Notetaker joins your calls",
+          "name": "The AI Meeting Agent joins your calls",
           "line": "Automatic meeting notes",
-          "plainWords": "Connect your calendar and Otter can join your Zoom, Teams or Google Meet calls by itself, write notes and share them with the people invited.",
+          "plainWords": "Connect your calendar and Otter's meeting agent can join your Zoom, Teams or Google Meet calls by itself, write notes, and share transcripts and summaries with the people invited.",
           "why": "You never forget to press record.",
           "steps": [
             "Connect your Google or Microsoft calendar to Otter.",
             "Otter can then join meetings that have a Zoom, Meet or Teams link.",
             "Choose which meetings it joins: on the Meetings tab, open AI Notetaker settings."
           ],
-          "tryThis": "Set it to join only one test meeting with a friend, then look at what it shares.",
-          "watchOut": "It shows up as a visible participant, and it can auto-share notes with everyone invited. Check your sharing settings, and always get permission to record.",
+          "tryThis": "Set it to join only one test meeting with a friend, then look at what it shares and with whom.",
+          "watchOut": "It shows up as a visible participant and can auto-share notes with everyone invited. Check your sharing settings, and always get permission to record.",
           "cards": [
             [
               "Which video apps can Otter join?",
               "Zoom, Microsoft Teams and Google Meet."
             ]
+          ],
+          "example": "Society committee meetings: the agent joins every one, and minutes are waiting in everyone's inbox afterwards.",
+          "proTips": [
+            "Free allows 1 meeting at a time, so it can't cover two overlapping calls."
           ]
         },
         {
           "name": "Stay in control of auto-join",
           "line": "Stop it joining everything",
           "plainWords": "By default it may join lots of meetings. You can set it to join only the ones you pick.",
-          "why": "Avoids it turning up to a private or confidential call.",
+          "why": "Avoids it turning up to a private or confidential call, like an interview.",
           "steps": [
             "Go to the Meetings tab on your Otter homepage.",
             "Click AI Notetaker settings.",
@@ -132,7 +149,31 @@
               "Which setting stops Otter auto-joining everything?",
               "Meetings I manually select."
             ]
+          ],
+          "example": "Never let a notetaker into a job interview uninvited. Set manual mode and only switch it on for study-group calls.",
+          "proTips": [
+            "Other defaults exist too, such as only meetings you host, or only internal meetings."
           ]
+        },
+        {
+          "name": "Record without a bot",
+          "line": "The desktop app",
+          "plainWords": "Otter's Mac and Windows app can record your calls from your computer, so no bot joins the meeting. It works for Slack Huddles, Zoom, Google Meet and in-person chats.",
+          "why": "Some people don't like a bot in the call. Recording from your own computer feels less intrusive.",
+          "steps": [
+            "Download the Otter desktop app for Mac or Windows.",
+            "Sign in.",
+            "Hit record when your call starts."
+          ],
+          "tryThis": "Use the desktop app for an in-person study session and compare the notes with a bot-recorded call.",
+          "watchOut": "No bot doesn't mean no consent: still tell everyone you're recording.",
+          "cards": [
+            [
+              "Does the desktop app need a bot to join?",
+              "No, it records from your computer."
+            ]
+          ],
+          "example": "A Slack Huddle with your project team: record it from the desktop app and get the same summary and action items."
         }
       ]
     },
@@ -144,7 +185,7 @@
         {
           "name": "Ask across all your meetings",
           "line": "Your meetings as a search engine",
-          "plainWords": "AI Chat can look across all your past meetings, not just one, to answer a question.",
+          "plainWords": "AI Chat can search across all your past meetings, and even connected apps, to answer a question.",
           "why": "\"What did everyone say about pricing this month?\" in one question.",
           "steps": [
             "Open AI Chat.",
@@ -152,13 +193,34 @@
             "Check the answer against the meetings it came from."
           ],
           "tryThis": "Ask: \"What advice did people give me about consulting applications?\" across your coffee-chat notes.",
-          "watchOut": "On Free, AI Chat questions are limited, so save them for questions worth asking.",
+          "watchOut": "On Free, AI Chat questions are limited (20 a month), so save them for questions worth asking.",
           "cards": [
             [
               "Can AI Chat search more than one meeting?",
               "Yes, it can search across your meetings."
             ]
-          ]
+          ],
+          "example": "After ten networking calls, ask: \"Which firms mentioned they hire from MSc programmes, and who said it?\""
+        },
+        {
+          "name": "Channels and connections",
+          "line": "Organise and plug Otter into other tools",
+          "plainWords": "Channels group meetings by team, project or topic. Otter also connects to apps like Slack, Notion, Google Docs and Salesforce, and AI tools like ChatGPT and Claude can read your meeting notes through its MCP server.",
+          "why": "Your notes go where you already work instead of sitting in one more app.",
+          "steps": [
+            "Create a channel for a project and add its meetings.",
+            "Connect the apps you use from Otter's integrations.",
+            "Ask AI Chat inside a channel to summarise just that project."
+          ],
+          "tryThis": "Make a channel called \"Job search\" for all your networking calls.",
+          "watchOut": "Some integrations, like CRM syncing, are on paid plans. Only connect tools you trust with your meeting content.",
+          "cards": [
+            [
+              "What do channels group?",
+              "Meetings, by team, project or topic."
+            ]
+          ],
+          "example": "Group project: a channel holds every meeting, and AI Chat answers \"what's still undecided?\" from all of them."
         },
         {
           "name": "Plans and limits",
@@ -181,6 +243,9 @@
               "Max conversation length on Pro?",
               "90 minutes."
             ]
+          ],
+          "proTips": [
+            "Use your 3 free imports on the recordings that matter most, like lectures you're allowed to record."
           ]
         }
       ]
@@ -202,6 +267,14 @@
     {
       "label": "Otter help: Stop Otter Notetaker from automatically joining (couldn't be opened directly; button names checked against guides that quote it)",
       "url": "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+    },
+    {
+      "label": "Otter: home page (features)",
+      "url": "https://otter.ai/"
+    },
+    {
+      "label": "Otter: desktop app",
+      "url": "https://otter.ai/desktop"
     }
   ]
 }

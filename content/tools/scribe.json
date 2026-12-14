@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to show someone how to do a task.",
   "notes": "Free: up to 10 guides. Moved from scribehow.com to scribe.com.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://scribe.com/pricing"
+    "https://scribe.com/pricing",
+    "https://scribe.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Do a task on your computer once, like submitting an expense, and Scribe captures what you did and turns it into a step-by-step guide automatically. It can hide sensitive information as it captures. Teams use it for how-to guides, training and onboarding, and its AI can spot slow steps worth improving.",
+  "good_for": [
+    "Making how-to guides for a society or team",
+    "Onboarding someone to a new tool",
+    "Writing standard operating procedures (SOPs)"
+  ]
 }

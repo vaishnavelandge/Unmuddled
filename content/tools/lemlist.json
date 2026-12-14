@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want personal, creative cold emails.",
   "notes": "No free plan: 14-day free trial.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.lemlist.com/pricing"
+    "https://www.lemlist.com/pricing",
+    "https://www.lemlist.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A sales outreach tool that runs campaigns across email, LinkedIn, calls, WhatsApp and SMS in one sequence. It has a database of hundreds of millions of contacts, AI that suggests personalised messages, and a built-in warm-up tool to help your emails avoid spam.",
+  "good_for": [
+    "Multi-step outreach across email and LinkedIn",
+    "Personalising messages at scale",
+    "Finding verified contact details for leads"
+  ]
 }

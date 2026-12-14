@@ -10,9 +10,15 @@
   "pick": "similar",
   "pick_if": "You want to rub out one thing from a photo.",
   "notes": "Free: exports up to 720p. The site looks rarely updated.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://cleanup.pictures"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Brush over anything you don't want in a photo, like a person, some text or a mark, and it disappears. The AI fills in what should have been behind it. The free version works on unlimited images but saves them at a small size (720p); paying gets you full resolution.",
+  "good_for": [
+    "Removing photobombers or clutter from a picture",
+    "Tidying product or property photos",
+    "Removing text or marks from images you're allowed to edit"
+  ]
 }

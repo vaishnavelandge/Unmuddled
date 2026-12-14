@@ -12,9 +12,16 @@
   "pick": "main",
   "pick_if": "You want to record and edit a whole podcast.",
   "notes": "podcastle.ai now redirects to async.com. Free plan, no card needed.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://async.com/pricing"
+    "https://async.com/pricing",
+    "https://async.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Async (it used to be Podcastle) is now a chat-based AI studio for video and audio. You describe what you want and it edits: removing filler words, pauses and bad takes, adding captions, and making short clips. It can clean up noisy audio, create AI voices and dub content into other languages. It still has a recording studio for podcasts.",
+  "good_for": [
+    "Recording and cleaning up a podcast",
+    "Turning long videos into short clips with captions",
+    "AI voiceovers and dubbing"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You need vector art and icons.",
   "notes": "Free plan: images belong to Recraft and can't be used commercially.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.recraft.ai/pricing"
+    "https://www.recraft.ai/pricing",
+    "https://www.recraft.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI image maker that can create vector art: clean graphics that stay sharp at any size and can be edited. It's great for icons, logos and illustrations. You can upload your own images to make a reusable brand style, so everything matches.",
+  "good_for": [
+    "Icons and illustrations in one consistent style",
+    "Logo ideas as editable vector files",
+    "Mockups and ad visuals"
+  ]
 }

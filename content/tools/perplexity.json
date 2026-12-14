@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want quick answers from the web, with sources.",
   "notes": "Free to use. Pro is a paid upgrade with more research and newer models.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.perplexity.ai/pro"
+    "https://www.perplexity.ai/pro",
+    "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It's like a search engine that writes you the answer instead of a list of links. It searches the web in real time and every answer has numbered citations, so you can click through and check the original source. For harder questions, Pro Search digs deeper, and you can keep research for one project together in a Space.",
+  "good_for": [
+    "Quick research with sources you can check",
+    "Getting up to speed on a company or industry",
+    "Follow-up questions that build on the last answer"
+  ]
 }

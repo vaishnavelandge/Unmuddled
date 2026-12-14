@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You write fiction.",
   "notes": "Free trial only.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.sudowrite.com/pricing"
+    "https://www.sudowrite.com/pricing",
+    "https://www.sudowrite.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI writing partner made for fiction. It can suggest what happens next in your story, add description to a scene, rewrite passages, and brainstorm names and ideas. Its Story Bible helps you go from an idea to an outline to chapters, in your own style.",
+  "good_for": [
+    "Getting past writer's block",
+    "Planning plots and characters for a story",
+    "Getting feedback on a creative draft"
+  ]
 }

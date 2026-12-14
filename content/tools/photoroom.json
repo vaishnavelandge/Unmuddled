@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You sell things and need clean product photos.",
   "notes": "Pricing page shows free trials, but no permanent free plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.photoroom.com/pricing"
+    "https://www.photoroom.com/pricing",
+    "https://www.photoroom.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Made for people selling things online. Take a photo of a product and it cuts out the background, then puts it on a clean white background or a realistic styled scene. It can also make product videos and ads, and edit thousands of images at once.",
+  "good_for": [
+    "Clean product photos for Depop, Vinted or a shop",
+    "Lifestyle-style product scenes without a photoshoot",
+    "Short video ads for social media"
+  ]
 }

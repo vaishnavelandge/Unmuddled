@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to draw and see the picture change live.",
   "notes": "Free plan: 100 units a day, no card needed.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.krea.ai/pricing"
+    "https://www.krea.ai/pricing",
+    "https://www.krea.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An all-in-one AI studio for making and editing images and videos. It gives you lots of different AI models in one place, plus tools to remove objects, change lighting, swap faces, upscale and more. You can sketch on a live canvas and watch the picture form as you draw.",
+  "good_for": [
+    "Trying different AI image and video models side by side",
+    "Making ads, product shots and social videos",
+    "Upscaling and fixing images and videos"
+  ]
 }

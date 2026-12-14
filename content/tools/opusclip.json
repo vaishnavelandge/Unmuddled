@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want short social clips from one long video.",
   "notes": "Free: 60 credits a month, clips are watermarked.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.opus.pro/pricing"
+    "https://www.opus.pro/pricing",
+    "https://www.opus.pro"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Give it a long video, like a podcast, interview or talk, and it finds the best moments and turns them into short clips. It adds captions automatically, reframes the video for each platform so the speaker stays centred, and can schedule posts. Paste a YouTube link or upload a file to start.",
+  "good_for": [
+    "Turning a podcast or webinar into Shorts and Reels",
+    "Auto-captioned clips for LinkedIn",
+    "Planning a month of social posts from one video"
+  ]
 }

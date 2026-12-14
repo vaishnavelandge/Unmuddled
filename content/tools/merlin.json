@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want AI help on any web page.",
   "notes": "Pricing page lists only paid plans.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.getmerlin.in/pricing"
+    "https://www.getmerlin.in/pricing",
+    "https://www.getmerlin.in"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI assistant that lives in your browser. Press Ctrl/⌘+M on any web page to chat about it, summarise it or rewrite it. It can summarise YouTube videos, help draft Gmail replies and LinkedIn posts, and lets you use several AI models in one place. There's a free tier with daily queries.",
+  "good_for": [
+    "Summarising long articles or YouTube videos",
+    "Drafting emails and LinkedIn posts",
+    "Trying different AI models in one place"
+  ]
 }

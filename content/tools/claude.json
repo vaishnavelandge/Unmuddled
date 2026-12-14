@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You write a lot, work with long documents or build things.",
   "notes": "Free plan with usage limits. Pro and Max are paid.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://claude.com/pricing"
+    "https://claude.com/pricing",
+    "https://claude.com/product/overview"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Anthropic's AI assistant. It can give quick answers or work on longer tasks, and make real files like documents, spreadsheets and slides, plus charts and diagrams. It can search the web, connect to your other apps, and use projects, memory and custom instructions so it remembers your context. It works on web, desktop, mobile and in Chrome.",
+  "good_for": [
+    "Drafting documents, decks and analysis",
+    "Working through a long, multi-step task",
+    "Building dashboards and comparison tables"
+  ]
 }

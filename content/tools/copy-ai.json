@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "Your team does sales and marketing work at scale.",
   "notes": "No free plan listed; from about $29 a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.copy.ai/prices"
+    "https://www.copy.ai/prices",
+    "https://www.copy.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI platform for sales and marketing teams (go-to-market, or GTM). Instead of just writing copy, it lets teams build workflows and agents for prospecting, processing leads and creating content, all using the company's own knowledge and brand voice.",
+  "good_for": [
+    "Researching accounts and drafting sales outreach",
+    "Creating marketing content in a consistent brand voice",
+    "Automating repetitive sales and marketing tasks"
+  ]
 }

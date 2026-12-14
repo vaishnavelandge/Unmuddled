@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You need a logo and brand look fast.",
   "notes": "Design and save logos for free; you pay to download (one-off packages or a yearly Brand Kit).",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://help.looka.com/en/articles/1370653-is-this-logo-free"
+    "https://help.looka.com/en/articles/1370653-is-this-logo-free",
+    "https://looka.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Type your business name and it designs hundreds of logo ideas. You can change the colours, symbols and sizes, and see your logo on things like T-shirts and business cards. Designing is free; you pay when you want to download. A Brand Kit then uses your logo, colours and fonts to make matching templates like flyers, invoices and social posts.",
+  "good_for": [
+    "Making a logo for a new project or small business",
+    "Getting matching social media and business card designs",
+    "Building a simple brand identity without a designer"
+  ]
 }

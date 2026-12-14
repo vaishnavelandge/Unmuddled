@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want one person's email, fast.",
   "notes": "Free: 50 credits a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://hunter.io/pricing"
+    "https://hunter.io/pricing",
+    "https://hunter.io"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Finds the professional email address of someone at a company. Search a company's website to see its email addresses, or type a person's name to find theirs, then check the address is real before you send. It also sends cold email campaigns from your own inbox. The free plan gives you 50 leads a month.",
+  "good_for": [
+    "Finding the email of a person you want to network with",
+    "Checking an email address is valid before sending",
+    "Sending a small, personal outreach campaign"
+  ]
 }

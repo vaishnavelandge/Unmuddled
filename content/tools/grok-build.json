@@ -12,9 +12,16 @@
   "pick": "main",
   "pick_if": "You write code, or want to learn.",
   "notes": "SpaceX (xAI) bought Cursor in 2026 and relaunched it as Grok Build. cursor.com now redirects to grok.com. Free plan with limited requests.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://grok.com/pricing"
+    "https://grok.com/pricing",
+    "https://thenewstack.io/spacex-cursor-grok-build/"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Grok Build is the coding app that Cursor became. Cursor was a popular AI code editor; after SpaceX bought it, it was renamed Grok Build on 30 November 2026. The desktop app keeps Cursor's editor and AI agents, which write, edit and fix code with you, and there's also a terminal version for developers.",
+  "good_for": [
+    "Writing and fixing code with an AI agent",
+    "Understanding an unfamiliar codebase",
+    "Building a coding project faster"
+  ]
 }

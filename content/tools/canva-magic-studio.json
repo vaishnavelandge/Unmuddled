@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You already use Canva for everything.",
   "notes": "Free plan: up to 20 AI uses a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.canva.com/help/ai-access/"
+    "https://www.canva.com/help/ai-access/",
+    "https://www.canva.com/magic"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "These are the AI tools inside Canva, the design app lots of people already use. Canva's AI assistant is now called Cora: you describe an idea and it turns it into a design, doc, deck, sheet, website or video you can still edit by hand. Other AI tools include resizing a design for different formats, AI writing, AI presentations and an AI logo maker.",
+  "good_for": [
+    "Turning an idea into an editable poster, deck or social post",
+    "Resizing one design for Instagram, LinkedIn and a story",
+    "Getting a first draft of text or slides inside Canva"
+  ]
 }

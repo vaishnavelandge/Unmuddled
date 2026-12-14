@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a song split into vocals and instruments.",
   "notes": "Always-free Starter plan: 10 minutes.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.lalal.ai/pricing/"
+    "https://www.lalal.ai/pricing/",
+    "https://www.lalal.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "It splits a song into its parts: vocals, drums, bass, guitar, piano and more. You can remove the vocals to make a karaoke track, or keep only the vocals. It can also clean up voice recordings by removing background music and noise.",
+  "good_for": [
+    "Making karaoke or practice tracks",
+    "Getting a clean vocal (acapella) for a remix",
+    "Removing music or noise from a voice recording"
+  ]
 }

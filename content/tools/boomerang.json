@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want to schedule emails and get nudged.",
   "notes": "Free Basic plan is small (10 credits a month). Send Later and reminders are on paid plans.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.boomeranggmail.com/subscriptions.html"
+    "https://www.boomeranggmail.com/subscriptions.html",
+    "https://www.boomeranggmail.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A Gmail add-on that lets you write an email now and schedule it to send later, like 8am Monday. It can remind you if nobody replies, and bring an email back to your inbox when you need it. It also helps schedule meetings, and can pause your inbox so new emails don't distract you.",
+  "good_for": [
+    "Sending application emails at a sensible time",
+    "Remembering to follow up on unanswered emails",
+    "Pausing your inbox while you focus"
+  ]
 }

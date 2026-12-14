@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You have words and need a diagram.",
   "notes": "Free plan: 500 AI credits a week, but free exports carry Napkin branding.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.napkin.ai/pricing"
+    "https://www.napkin.ai/pricing",
+    "https://www.napkin.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Paste some text and it turns it into a picture that explains it: a flowchart, mind map, infographic or chart. You don't need to write a prompt; you click a button and pick the visual you like. Everything stays editable, from colours to icons. It can also build full slide decks (in beta).",
+  "good_for": [
+    "Turning a dense paragraph into a diagram for slides",
+    "Visuals for LinkedIn posts, blogs and reports",
+    "Explaining a process or framework at a glance"
+  ]
 }

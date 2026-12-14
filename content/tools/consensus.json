@@ -10,9 +10,16 @@
   "pick": "main",
   "pick_if": "You want a clear answer backed by studies.",
   "notes": "Free plan: unlimited paper searches, a few AI answers and 3 deep searches a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://consensus.app/.well-known/pricing.md"
+    "https://consensus.app/.well-known/pricing.md",
+    "https://consensus.app"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A search engine that answers your question using real, peer-reviewed research papers instead of websites. It pulls the key finding from each paper so you can see what the studies actually say. For yes/no questions, a Consensus Meter shows whether research leans yes, no or possibly. It works best for research questions, not general facts.",
+  "good_for": [
+    "Checking what science says about a claim",
+    "Finding studies to back up an essay or report",
+    "Quickly getting the key finding of many papers"
+  ]
 }

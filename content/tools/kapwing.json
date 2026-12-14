@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You need one video resized for every platform.",
   "notes": "Free: 10 credits, 720p, watermarked exports.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.kapwing.com/pricing"
+    "https://www.kapwing.com/pricing",
+    "https://www.kapwing.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An online video editor that runs in your browser, no download needed. It adds subtitles automatically, resizes videos for different platforms while keeping the speaker in frame, and can translate and dub into 40+ languages. AI tools also remove silences and background noise, and turn a long video into short clips.",
+  "good_for": [
+    "Subtitling and resizing videos for social media",
+    "Translating a video for other audiences",
+    "Team projects where several people edit together"
+  ]
 }

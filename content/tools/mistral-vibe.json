@@ -12,9 +12,15 @@
   "pick": "similar",
   "pick_if": "You want a fast European option.",
   "notes": "Le Chat is now called Vibe. Free plan for quick answers and web search; Pro is about $15 a month.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
     "https://mistral.ai/products/le-chat"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Mistral's AI assistant, made in France. It used to be called Le Chat and is now called Vibe. It combines a chat assistant for work, with web search, research, writing and data analysis, and a coding agent. It can connect to 100+ tools like email, calendar and Slack. The free plan covers quick answers, web search and simple tasks.",
+  "good_for": [
+    "An alternative AI assistant made in Europe",
+    "Research and drafting for work",
+    "Coding help and automations"
+  ]
 }

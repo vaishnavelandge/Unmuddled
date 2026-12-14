@@ -1,6 +1,6 @@
 {
   "toolId": "descript",
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-14",
   "aka": "video and podcast editor",
   "like10": "It turns your video into words on a page. Delete a word from the page and it disappears from the video too. Editing feels like editing a document.",
   "glance": [
@@ -45,6 +45,11 @@
               "How do you cut part of a video in Descript?",
               "Delete those words from the script."
             ]
+          ],
+          "example": "Record a 3-minute self-intro on your phone. Drop it in, delete every sentence that doesn't sell you, and you've got a tight 60-second LinkedIn video without touching a timeline.",
+          "proTips": [
+            "Copy and paste sentences to reorder the video, just like moving paragraphs in a doc.",
+            "Hover over the dashed line at an edit and click the small band-aid (Regenerate) to smooth a jumpy cut."
           ]
         },
         {
@@ -69,6 +74,10 @@
               "What does Avoid harsh cuts do?",
               "Skips fillers that can't be removed without an awkward cut."
             ]
+          ],
+          "example": "Mock interview recording: run Remove filler words, keep a few \"so\"s so you still sound human, and delete the \"um\"s.",
+          "proTips": [
+            "Want to clean only one section? Duplicate that selection to a new composition, run it there, and paste it back."
           ]
         },
         {
@@ -88,6 +97,10 @@
               "What two things does Studio Sound reduce?",
               "Background noise and echo."
             ]
+          ],
+          "example": "Your coffee-chat recording was done in a noisy café. Studio Sound makes the voices clear enough to turn into a clip.",
+          "proTips": [
+            "Studio Sound has intensity settings: lower it if voices start to sound robotic."
           ]
         }
       ]
@@ -100,11 +113,11 @@
         {
           "name": "Underlord, your AI co-editor",
           "line": "Edit by asking",
-          "plainWords": "Underlord is an assistant inside Descript. You tell it what you want in plain words and it does the edits.",
-          "why": "It can do a whole list of jobs from one message: cut retakes, clean audio, add captions.",
+          "plainWords": "Underlord is an assistant inside Descript. You tell it what you want in plain words and it does whole editing workflows: rough cuts, cleanup, captions, visuals.",
+          "why": "One message can replace half an hour of clicking.",
           "steps": [
             "Open Underlord and chat with it.",
-            "Describe the edit you want, step by step.",
+            "Describe the edit you want, step by step, in one message.",
             "Check what it changed before exporting."
           ],
           "tryThis": "Ask Underlord: \"Remove retakes, cut filler words, apply Studio Sound, then add captions.\"",
@@ -114,6 +127,35 @@
               "What is Underlord?",
               "Descript's AI co-editor that you chat with."
             ]
+          ],
+          "example": "\"First remove retakes, keeping the last complete take. Then cut filler words unless removing them sounds unnatural. Apply Studio Sound, add captions and a title card with a snappy title.\"",
+          "proTips": [
+            "Write your request as an ordered list: Underlord follows steps better than one vague ask.",
+            "If bulk edits on clips go wrong, style the main video first, then ask for clips."
+          ]
+        },
+        {
+          "name": "Fix a word without re-recording",
+          "line": "Regenerate and AI speakers",
+          "plainWords": "Said the wrong number? Type the correct word into the script and Descript generates it in your voice using an AI speaker you've set up.",
+          "why": "No re-recording just because you said \"2025\" instead of \"2026\".",
+          "steps": [
+            "Set up a custom AI speaker: type @ in your script, create a speaker and record the short script it asks for.",
+            "Select the wrong word in the script and type the new one.",
+            "Click Regenerate to create the new audio.",
+            "Choose Keep, Regenerate (try again) or Restore (go back)."
+          ],
+          "tryThis": "Record a sentence, deliberately get a word wrong, then fix it with Regenerate.",
+          "watchOut": "Changing words needs a custom AI speaker, and you can only clone your own voice. Smoothing a cut without changing words uses your original voice.",
+          "cards": [
+            [
+              "What do you need before Regenerate can change what you said?",
+              "A custom AI speaker of your voice."
+            ]
+          ],
+          "example": "Your pitch video says \"we grew 20%\" but it was 25%. Type 25, click Regenerate, and it sounds like you said it first time.",
+          "proTips": [
+            "Video Regenerate (beta) can also change your mouth movements to match the new words."
           ]
         },
         {
@@ -123,7 +165,7 @@
           "why": "One 20-minute interview can become several posts.",
           "steps": [
             "Open your finished long video.",
-            "Choose Create clips from the AI tools, or ask Underlord to create clips.",
+            "Choose Create clips from the AI tools, or ask Underlord to create clips and describe what you want.",
             "Pick the clips you like and edit them."
           ],
           "tryThis": "Turn a recorded talk or podcast into three short clips for LinkedIn.",
@@ -133,12 +175,16 @@
               "Can Create clips work on a 40-second video?",
               "Probably not. Under 1 minute may not generate clips."
             ]
+          ],
+          "example": "Ask Underlord: \"Make three 45-second vertical clips from the parts where I talk about what I learned at my internship.\"",
+          "proTips": [
+            "Clean the full video first (filler words, Studio Sound) so every clip inherits the polish."
           ]
         },
         {
           "name": "Eye Contact and Remove Retakes",
           "line": "Look and sound polished",
-          "plainWords": "Eye Contact makes it look like you're looking at the camera even when you were reading notes. Remove Retakes finds lines you said twice and keeps the last one.",
+          "plainWords": "Eye Contact makes it look like you're looking at the camera even when you were reading notes. Remove Retakes finds lines you said twice and marks the earlier ones for removal.",
           "why": "Read from a script, flub lines, and still end up with a clean take.",
           "steps": [
             "In the AI Tools panel, apply Eye Contact to your video.",
@@ -152,7 +198,8 @@
               "Which tool keeps only your final take of a repeated line?",
               "Remove Retakes."
             ]
-          ]
+          ],
+          "example": "Read your cover-letter pitch from notes beside the camera, saying a few lines twice. Remove Retakes plus Eye Contact gives you one clean, confident take."
         }
       ]
     },
@@ -162,9 +209,37 @@
       "blurb": "Workflows that save real time.",
       "lessons": [
         {
+          "name": "Translate and dub",
+          "line": "One video, many languages",
+          "plainWords": "Descript can translate your captions into other languages, and dub your voice into another language with AI speakers. Underlord can even do it with lip sync.",
+          "why": "Reach people who don't speak English, or show a multilingual skill in your portfolio.",
+          "steps": [
+            "Style your captions first (the style carries over).",
+            "Open the AI Tools panel and choose Translate under Repurpose.",
+            "Pick the languages. Tick Dub speech and match each speaker to a voice for a dubbed version.",
+            "Click Apply: each translation is its own composition."
+          ],
+          "tryThis": "Translate the captions of one short clip into Hindi or Spanish and check them with a friend who speaks it.",
+          "watchOut": "Translate is a finishing step: if you change caption styles later you need to re-translate. More than four languages at once can slow it down.",
+          "cards": [
+            [
+              "Where is Translate?",
+              "AI Tools panel, under Repurpose."
+            ],
+            [
+              "What makes a dubbed version instead of just captions?",
+              "Ticking Dub speech."
+            ]
+          ],
+          "example": "Ask Underlord: \"Add German captions to this video, and also create a version dubbed in French with lip sync.\"",
+          "proTips": [
+            "Free can only translate captions in a limited way; paid plans unlock more."
+          ]
+        },
+        {
           "name": "Skills: save your favourite workflow",
           "line": "Do it once, reuse forever",
-          "plainWords": "If you ask Underlord for the same list of edits every time, save it as a skill and rerun it in one click.",
+          "plainWords": "If you ask Underlord for the same list of edits every time, use a skill to rerun it in one go.",
           "why": "Every video gets the same polish with no extra effort.",
           "steps": [
             "Get a workflow working with Underlord.",
@@ -176,29 +251,10 @@
           "cards": [
             [
               "How do you rerun a favourite Underlord workflow?",
-              "Save it as a skill."
+              "Use a skill."
             ]
-          ]
-        },
-        {
-          "name": "Clean up just one part",
-          "line": "Fix a section, not the whole video",
-          "plainWords": "Filler removal works on the whole video by default. There's a trick to clean only one section.",
-          "why": "Useful when one part should stay casual and another should be tight.",
-          "steps": [
-            "Select the part of your script you want to clean.",
-            "Duplicate that selection to a new composition.",
-            "Open it and run Remove filler words.",
-            "Copy and paste the cleaned script back into your original."
           ],
-          "tryThis": "Clean only the opening 30 seconds of a video, where first impressions count.",
-          "watchOut": "Keep the original until you've checked the pasted section sounds right.",
-          "cards": [
-            [
-              "Filler removal normally applies to…?",
-              "The whole composition."
-            ]
-          ]
+          "example": "Weekly society update video: one skill does cleanup, captions and a branded title card every time."
         },
         {
           "name": "Plans, minutes and credits",
@@ -222,6 +278,9 @@
               "Highest export quality on Free?",
               "720p, with a watermark."
             ]
+          ],
+          "proTips": [
+            "Heavy AI tools burn credits fastest, so do simple text edits by hand and save credits for Studio Sound, clips and translation."
           ]
         }
       ]
@@ -251,6 +310,26 @@
     {
       "label": "Descript help: terms and concepts",
       "url": "https://help.descript.com/descript-terms-and-concepts"
+    },
+    {
+      "label": "Descript help: Use Regenerate to fix audio",
+      "url": "https://help.descript.com/hc/en-us/articles/17676714027533"
+    },
+    {
+      "label": "Descript help: Use Regenerate to change what was said",
+      "url": "https://help.descript.com/hc/en-us/articles/13832955606413"
+    },
+    {
+      "label": "Descript help: Translate your captions",
+      "url": "https://help.descript.com/repurpose/translate-captions"
+    },
+    {
+      "label": "Descript help: Dub speech",
+      "url": "https://help.descript.com/repurpose/dubbing"
+    },
+    {
+      "label": "Descript blog: Underlord primer",
+      "url": "https://descript.com/blog/article/underlord-ai-video-editor-primer"
     }
   ]
 }

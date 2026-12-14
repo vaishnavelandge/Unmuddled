@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to dig through lots of papers at once.",
   "notes": "Free Basic plan with unlimited search. Comparison tables are a paid feature.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://elicit.com/pricing"
+    "https://elicit.com/pricing",
+    "https://elicit.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A research assistant for people who need to read lots of papers. It searches the research for you, helps with literature reviews, and can pull the same details out of many papers into a table. It's built so its answers are easy to check against the papers they came from.",
+  "good_for": [
+    "Literature reviews for a dissertation",
+    "Pulling the same facts out of many papers into a table",
+    "Researching a market or topic from academic evidence"
+  ]
 }

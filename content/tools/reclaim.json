@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want time kept free for habits and breaks.",
   "notes": "Free forever Lite plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://reclaim.ai/pricing"
+    "https://reclaim.ai/pricing",
+    "https://reclaim.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI calendar helper that finds time for the things that matter. It schedules your tasks by priority, protects focus time, fits in habits like the gym, and adds breaks and buffers around meetings. It also finds the best meeting time for everyone and syncs Google and Outlook calendars. There's a free plan for individuals.",
+  "good_for": [
+    "Protecting time for deep work and revision",
+    "Making sure habits and breaks actually happen",
+    "Finding meeting times across busy calendars"
+  ]
 }

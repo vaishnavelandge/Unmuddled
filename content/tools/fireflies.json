@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want to search across all your past meetings.",
   "notes": "Free forever plan.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://fireflies.ai/pricing"
+    "https://fireflies.ai/pricing",
+    "https://fireflies.ai"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "An AI notetaker that records, transcribes and summarises your meetings, including decisions and action items. Everything goes into one searchable place, and its assistant, Fred, can answer questions across your meetings and connected apps. It also has an email assistant and free dictation.",
+  "good_for": [
+    "Searchable notes from every meeting",
+    "Tracking action items across meetings and email",
+    "Getting caught up on a meeting you missed"
+  ]
 }

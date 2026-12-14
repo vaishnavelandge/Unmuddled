@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You also want to track deals inside Gmail.",
   "notes": "Free plan includes email tracking. Sales pipelines are paid.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://www.streak.com/pricing"
+    "https://www.streak.com/pricing",
+    "https://www.streak.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "A simple CRM (a system for tracking contacts and deals) that lives inside Gmail. You track people through stages in a pipeline, see when your emails are opened, send personalised bulk emails, and set follow-up tasks, all without leaving your inbox.",
+  "good_for": [
+    "Tracking job applications or networking contacts",
+    "Managing outreach for a society or side project",
+    "Personalised email campaigns from Gmail"
+  ]
 }

@@ -10,9 +10,16 @@
   "pick": "similar",
   "pick_if": "You want your writing short and clear.",
   "notes": "Free web editor. AI rewrites need Hemingway Plus.",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-14",
   "sources": [
-    "https://hemingwayapp.com/help/support-articles/billing-faqs"
+    "https://hemingwayapp.com/help/support-articles/billing-faqs",
+    "https://hemingwayapp.com"
   ],
-  "added_on": "2026-12-07"
+  "added_on": "2026-12-07",
+  "like_im_10": "Paste your writing and it highlights the parts that make it hard to read, like long, complicated sentences, so your writing comes out bold and clear. The basic web editor is free. Hemingway Editor Plus adds AI that fixes the highlighted issues, checks grammar and adjusts tone.",
+  "good_for": [
+    "Making a cover letter or CV easier to read",
+    "Simplifying an essay or report",
+    "Practising clear, punchy writing"
+  ]
 }
