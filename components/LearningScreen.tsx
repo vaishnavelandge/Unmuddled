@@ -6,6 +6,7 @@ import { ToolLogo } from "./ToolLogo";
 export type GuideOutline = {
   toolId: string;
   toolName: string;
+  toolUrl: string;
   lessons: { key: string; href: string; name: string; level: string }[];
 };
 
@@ -42,10 +43,10 @@ export function LearningScreen({ guides }: { guides: GuideOutline[] }) {
           return (
             <li key={g.toolId} className="card flex flex-col p-5">
               <div className="flex items-center gap-3">
-                <ToolLogo id={g.toolId} name={g.toolName} size={48} />
+                <ToolLogo name={g.toolName} url={g.toolUrl} size={48} />
                 <div className="min-w-0 flex-1">
                   <h3 className="display text-[22px] leading-none">{g.toolName}</h3>
-                  <p className="mt-1 font-mono text-[12px] tracking-[.04em] text-muted uppercase">
+                  <p className="mt-1 font-mono text-[12px] text-muted">
                     {comfy} of {g.lessons.length} lessons rated 4 or 5
                   </p>
                 </div>

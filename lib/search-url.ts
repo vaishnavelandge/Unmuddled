@@ -9,5 +9,5 @@ export function setSearchQuery(q: string) {
   if (q) qs.set("q", q);
   else qs.delete("q");
   const s = qs.toString();
-  history.replaceState(null, "", s ? `/?${s}` : "/");
+  history.replaceState(null, "", s ? `/explore/?${s}` : "/explore/");
 }

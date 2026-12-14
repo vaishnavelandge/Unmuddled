@@ -9,7 +9,7 @@ const TABS = [
   {
     href: "/",
     label: "Explore",
-    match: (p: string) => p === "/" || p.startsWith("/tools/"),
+    match: (p: string) => p === "/" || p.startsWith("/explore") || p.startsWith("/tools/"),
     icon: (
       <>
         <circle cx="11" cy="11" r="7" />
@@ -70,7 +70,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       >
         Skip to content
       </a>
-      <header className="lg:sticky lg:top-0 lg:z-30 lg:border-b lg:border-line lg:bg-nav">
+      <header className="relative z-30 bg-bg lg:sticky lg:top-0 lg:border-b lg:border-line lg:bg-nav">
         <div className="mx-auto flex w-full max-w-[1440px] items-center gap-4 px-5 pt-5 pb-3 sm:px-8 lg:min-h-18 lg:gap-7 lg:px-12 lg:py-3">
           <Link href="/" className="display wordmark flex-none text-[30px] leading-none" aria-label="Unmuddled, explore tools">
             {"Unmuddled".split("").map((c, i) => (
@@ -118,7 +118,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 key={t.href}
                 href={t.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex min-h-12 min-w-0 flex-1 flex-col items-center gap-0.5 rounded-[14px] px-1 py-1.5 font-mono text-[11px] font-medium tracking-[.06em] uppercase ${
+                className={`flex min-h-12 min-w-0 flex-1 flex-col items-center gap-0.5 rounded-[14px] px-1 py-1.5 font-mono text-[11px] font-medium ${
                   active ? "bg-soft text-accent-text" : "text-muted hover:text-ink"
                 }`}
               >

@@ -17,9 +17,9 @@ export function StyleguideLive() {
   return (
     <>
       <Section title="Type">
-        <p className="display text-[38px]">Display · Bricolage Grotesque</p>
+        <p className="display text-[38px]">Display · Young Serif</p>
         <p className="mt-2">Body · Instrument Sans 16.5 / 1.55. Every tap target is at least 44px.</p>
-        <p className="label mt-2">Label · JetBrains Mono 12</p>
+        <p className="label mt-2">Label · Mona Sans 13</p>
         <p className="hand mt-2 text-[24px]">Hand · Caveat, for notes and stamps</p>
         <p className="display mt-2 text-[28px]">
           A <span className="hl">highlighted</span> word

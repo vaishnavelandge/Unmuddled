@@ -9,17 +9,17 @@ export function ToolCard({ tool }: { tool: ToolSummary }) {
   return (
     <article className="card lift-within flex w-full flex-col p-3.5 lg:p-4 xl:p-5">
       <div className="flex items-center gap-3">
-        <ToolLogo id={tool.id} name={tool.name} />
+        <ToolLogo name={tool.name} url={tool.url} />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <h3 className="display text-[20px] leading-none">{tool.name}</h3>
             <PickBadge pick={tool.pick} />
             <NewBadge addedOn={tool.added_on} />
             {tool.deep && (
-              <span className="rounded-full bg-soft px-2 py-0.5 font-mono text-[10px] font-bold tracking-[.06em] text-accent-text uppercase">Deep guide</span>
+              <span className="rounded-full bg-soft px-2 py-0.5 font-mono text-[10px] font-bold text-accent-text">Deep guide</span>
             )}
           </div>
-          <p className="mt-1 font-mono text-[11px] tracking-[.04em] text-muted uppercase">
+          <p className="mt-1 font-mono text-[11px] text-muted">
             {CATEGORIES[tool.category]} · {priceLabel(tool.price)}
           </p>
         </div>

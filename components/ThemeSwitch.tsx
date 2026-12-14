@@ -1,14 +1,14 @@
 "use client";
 import { setTheme, useTheme } from "@/lib/theme";
 
-/** One-tap switch between Garden (light) and Aurora (dark). */
+/** One-tap switch between Light and Black. */
 export function ThemeSwitch() {
   const theme = useTheme();
-  const dark = theme === "aurora";
+  const dark = theme === "dark";
   return (
     <button
       type="button"
-      onClick={() => setTheme(dark ? "garden" : "aurora")}
+      onClick={() => setTheme(dark ? "light" : "dark")}
       aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
       className="lift flex size-11 items-center justify-center rounded-full border border-line bg-surface text-ink"
     >

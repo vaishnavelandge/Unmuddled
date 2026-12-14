@@ -12,6 +12,7 @@ export default function Page() {
     return {
       toolId: tool.id,
       toolName: tool.name,
+      toolUrl: tool.url,
       lessons: g.levels.flatMap((lv) =>
         lv.lessons.map((x) => ({ key: lessonKey(tool.id, lv.key, x.name), href: `/tools/${tool.id}/#${lessonId(x.name)}`, name: x.name, level: lv.label })),
       ),

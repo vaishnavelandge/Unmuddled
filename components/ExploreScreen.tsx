@@ -3,8 +3,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { setSearchQuery } from "@/lib/search-url";
 import { CATEGORIES, CATEGORY_KEYS, PRICES, type Category, type Price, type ToolSummary } from "@/lib/tool-schema";
 import { ToolCard } from "./ToolCard";
+import { searchTools } from "@/lib/search";
 
-const STOP = new Set(["i", "want", "to", "a", "an", "the", "my", "me", "for", "of", "and", "or", "how", "do", "with", "in", "on", "it", "some", "this", "that", "make", "help", "tool", "ai", "app"]);
 
 const jobId = (job: string) => "job-" + job.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
@@ -21,27 +21,6 @@ function groupByJob(tools: ToolSummary[]): Group[] {
   return [...map.entries()]
     .map(([job, list]) => ({ job, tools: list.sort((a, b) => (a.pick === b.pick ? a.name.localeCompare(b.name) : a.pick === "main" ? -1 : 1)) }))
     .sort((a, b) => catIndex(a.tools) - catIndex(b.tools) || b.tools.length - a.tools.length || a.job.localeCompare(b.job));
-}
-
-/** Plain word match, best match first. "make slides" finds the Slides tools. */
-function search(tools: ToolSummary[], q: string) {
-  const words = q
-    .toLowerCase()
-    .split(/[^a-z0-9]+/)
-    .filter((w) => w.length > 1 && !STOP.has(w))
-    .map((w) => w.replace(/(ing|es|s)$/, ""));
-  if (!words.length) return tools;
-  return tools
-    .map((t) => {
-      const name = t.name.toLowerCase();
-      const cat = CATEGORIES[t.category].toLowerCase();
-      // A word in the text counts 1; in the category, 3; in the name, 4.
-      const score = words.reduce((n, w) => n + (t.searchText.includes(w) ? 1 : 0) + (cat.includes(w) ? 3 : 0) + (name.includes(w) ? 4 : 0), 0);
-      return { t, score };
-    })
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .map((x) => x.t);
 }
 
 export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
@@ -61,10 +40,10 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
     if (c) qs.set("cat", c);
     if (p) qs.set("price", p);
     if (q) qs.set("q", q);
-    router.replace(qs.size ? `/?${qs}` : "/", { scroll: false });
+    router.push(qs.size ? `/explore/?${qs}` : "/explore/", { scroll: false });
   }
 
-  const filtered = search(
+  const filtered = searchTools(
     tools.filter((t) => (!cat || t.category === cat) && (!price || t.price === price)),
     q,
   );
@@ -76,7 +55,7 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
     <>
       <div className="lg:mb-8 lg:flex lg:items-end lg:gap-12">
         <div className="lg:flex-1">
-          <p className="mb-2.5 hidden font-mono text-[12px] tracking-[.06em] text-accent-text uppercase lg:block">
+          <p className="mb-2.5 hidden font-mono text-[12px] text-accent-text lg:block">
             {tools.length} tools · every one checked against its own site
           </p>
           <h1 className="display mt-1 mb-2 text-[42px] sm:text-[52px] lg:mb-0 lg:max-w-[16ch] lg:text-[64px]">
@@ -176,7 +155,7 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
             </div>
           </div>
 
-      <p role="status" aria-live="polite" className="mb-3 font-mono text-[12px] tracking-[.04em] text-muted uppercase">
+      <p role="status" aria-live="polite" className="mb-3 font-mono text-[12px] text-muted">
         {filtered.length} {filtered.length === 1 ? "tool" : "tools"}
         {cat ? ` in ${CATEGORIES[cat]}` : ""}
         {searching ? "" : ` · ${groupByJob(filtered).length} jobs`}
@@ -189,7 +168,7 @@ export function ExploreScreen({ tools }: { tools: ToolSummary[] }) {
           <button
             type="button"
             className="link mt-3 min-h-11"
-            onClick={() => router.replace("/", { scroll: false })}
+            onClick={() => router.push("/explore/", { scroll: false })}
           >
             Show every tool
           </button>

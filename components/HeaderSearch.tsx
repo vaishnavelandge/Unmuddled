@@ -3,12 +3,12 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { setSearchQuery } from "@/lib/search-url";
 
-/** The search box in the desktop top bar. On Explore it filters as you type; elsewhere Enter takes you to Explore. */
+/** The search box in the desktop top bar. On the list view it filters as you type; elsewhere Enter takes you to the list. */
 export function HeaderSearch() {
   const pathname = usePathname();
   const params = useSearchParams();
   const router = useRouter();
-  const onExplore = pathname === "/";
+  const onExplore = pathname === "/explore/" || pathname === "/explore";
   const [draft, setDraft] = useState("");
   const value = onExplore ? (params.get("q") ?? "") : draft;
 
@@ -18,7 +18,7 @@ export function HeaderSearch() {
       className="w-full max-w-[360px]"
       onSubmit={(e) => {
         e.preventDefault();
-        if (!onExplore) router.push(draft.trim() ? `/?q=${encodeURIComponent(draft.trim())}` : "/");
+        if (!onExplore) router.push(draft.trim() ? `/explore/?q=${encodeURIComponent(draft.trim())}` : "/explore/");
       }}
     >
       <label htmlFor="top-q" className="sr-only">

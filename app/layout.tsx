@@ -1,15 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Caveat, Instrument_Sans, JetBrains_Mono } from "next/font/google";
+import { Caveat, Mona_Sans, Young_Serif } from "next/font/google";
 import { AppShell } from "@/components/AppShell";
 import { PwaClient } from "@/components/PwaClient";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
-// One type family for all three themes. Each theme tunes the variable axes (weight, width,
-// optical size) of Bricolage Grotesque in globals.css instead of swapping typefaces.
-const bricolage = Bricolage_Grotesque({ variable: "--font-bricolage", subsets: ["latin"], axes: ["opsz", "wdth"] });
-const instrumentSans = Instrument_Sans({ variable: "--font-instrument-sans", subsets: ["latin"], axes: ["wdth"] });
-const mono = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"], weight: ["500", "700"] });
+// Young Serif for the big headings and the wordmark; Mona Sans (with its width axis)
+// for everything else; Caveat only for the handwritten "checked" stamp and notes.
+const young = Young_Serif({ variable: "--font-young", subsets: ["latin"], weight: "400" });
+const mona = Mona_Sans({ variable: "--font-mona", subsets: ["latin"], axes: ["wdth"] });
 const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: "600" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
@@ -32,13 +31,13 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
-const fontVars = [bricolage, instrumentSans, mono, caveat].map((f) => f.variable).join(" ");
+const fontVars = [young, mona, caveat].map((f) => f.variable).join(" ");
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" data-theme="garden" className={`${fontVars} antialiased`} suppressHydrationWarning>
+    <html lang="en-GB" data-theme="light" className={`${fontVars} antialiased`} suppressHydrationWarning>
       <head>
-        <meta name="theme-color" id="theme-color" content="#F3F6F2" />
+        <meta name="theme-color" id="theme-color" content="#F2F2F4" />
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
       </head>
       <body>

@@ -34,11 +34,11 @@ export function NewScreen({ tools }: { tools: ToolSummary[] }) {
           {fresh.map((t) => (
             <li key={t.id}>
               <Link href={`/tools/${t.id}/`} className="card lift flex items-center gap-3 p-3.5">
-                <ToolLogo id={t.id} name={t.name} />
+                <ToolLogo name={t.name} url={t.url} />
                 <span className="min-w-0 flex-1">
                   <span className="display block text-[20px] leading-none">{t.name}</span>
                   <span className="mt-1 block text-[14px] leading-snug text-muted">{t.one_liner}</span>
-                  <span className="mt-1.5 block font-mono text-[11px] tracking-[.04em] text-muted uppercase">
+                  <span className="mt-1.5 block font-mono text-[11px] text-muted">
                     {CATEGORIES[t.category]} · Added {longDate(t.added_on)}
                   </span>
                 </span>

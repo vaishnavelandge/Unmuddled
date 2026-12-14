@@ -22,7 +22,7 @@ Big directories list thousands of tools with a logo and a tagline. That helps if
 - **My learning:** how far you are through each deep guide.
 - **New this week:** tools added in the last 7 days. Their cards carry a NEW badge for the same 7 days.
 
-It's a responsive website: one column with a bottom tab bar on phones, a 2-column grid on tablets, and a top bar, filter sidebar and 2 to 3 column grid on desktop. Two themes, Garden (light) and Aurora (dark), one tap to switch. It installs to the home screen and works offline.
+It's a responsive website: one column with a bottom tab bar on phones, a 2-column grid on tablets, and a top bar, filter sidebar and 2 to 3 column grid on desktop. Two themes, Light and Black, one tap to switch. It installs to the home screen and works offline.
 
 ## How the tool list gets updated
 

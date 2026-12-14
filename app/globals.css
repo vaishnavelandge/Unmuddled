@@ -1,73 +1,85 @@
 @import "tailwindcss";
 
 /*
-  Three themes, one set of token names. The chosen theme sits on <html data-theme="…">,
-  set before first paint by the script in app/layout.tsx. Change a value here and the
-  whole app follows.
+  Two themes, one set of token names: Light (default) and Black. The theme sits on
+  <html data-theme="…">, set before first paint by the script in app/layout.tsx.
+  The tools' own logos carry the colour, so the surfaces stay neutral. --k0…--k10 are
+  the 11 category colours: one OKLCH rule (same lightness and chroma, hues 24° apart).
 */
 :root,
-[data-theme="garden"] {
-  --bg: #f3f6f2;
+[data-theme="light"] {
+  --bg: #f2f2f4;
   --surface: #ffffff;
-  --soft: #e4eee7;
-  --ink: #12241d;
-  --muted: #4a5d55;
-  --line: #d3ded7;
-  --accent: #2f6b4f;
-  --accent-text: #2f6b4f;
+  --soft: #e8e8ec;
+  --ink: #0b0b0c;
+  --muted: #5f6067;
+  --line: #dcdce1;
+  --accent: #0b0b0c;
+  --accent-text: #0b0b0c;
   --accent-ink: #ffffff;
   --a2: #f2c94c;
-  --a3: #ff7a59;
+  --a3: #e8875f;
   --wrong: #c23b3b;
   --warn-bg: #fbefd5;
   --warn-ink: #5a3d00;
   --nav-bg: #ffffff;
-  --radius: 22px;
-  --btn-shadow: 4px 4px 0 #12241d;
-  --btn-shadow-pressed: 0 0 0 #12241d;
-  --btn-press: translate(4px, 4px);
-  --lift-shadow: 6px 6px 0 #12241d;
-  --hl: #f2c94c;
-  --display-weight: 800;
-  --display-wdth: 100;
-  --display-tracking: -0.035em;
+  --track: rgba(0, 0, 0, 0.12);
+  --radius: 20px;
+  --lift-shadow: 0 10px 28px rgba(0, 0, 0, 0.09), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --hl: #dbe6ff;
+  --k0: #0094a3;
+  --k1: #008dbb;
+  --k2: #4583c9;
+  --k3: #6e77ca;
+  --k4: #8d6dbf;
+  --k5: #a564a9;
+  --k6: #b65e8c;
+  --k7: #be5d6b;
+  --k8: #be6248;
+  --k9: #b56c22;
+  --k10: #a27900;
   color-scheme: light;
 }
 
-[data-theme="aurora"] {
-  --bg: #0b0d14;
-  --surface: #161a24;
-  --soft: #1f2533;
-  --ink: #f2f4fa;
-  --muted: #a3abbf;
-  --line: #272e3d;
-  --accent: #2de2c3;
-  --accent-text: #2de2c3;
-  --accent-ink: #0b0d14;
-  --a2: #a78bfa;
+[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #141415;
+  --soft: #1f1f21;
+  --ink: #ffffff;
+  --muted: #a3a3a8;
+  --line: #2a2a2d;
+  --accent: #ffffff;
+  --accent-text: #ffffff;
+  --accent-ink: #000000;
+  --a2: #f2c94c;
   --a3: #ffb86b;
   --wrong: #ff7a7a;
   --warn-bg: #2a2214;
   --warn-ink: #ffd9a8;
-  --nav-bg: #11141c;
+  --nav-bg: #0a0a0b;
+  --track: rgba(255, 255, 255, 0.16);
   --radius: 20px;
-  --btn-shadow: 0 0 24px rgba(45, 226, 195, 0.35);
-  --btn-shadow-pressed: 0 0 12px rgba(45, 226, 195, 0.35);
-  --btn-press: translateY(2px);
-  --lift-shadow: 6px 6px 0 #2de2c3;
-  --hl: rgba(167, 139, 250, 0.55);
-  --display-weight: 600;
-  --display-wdth: 100;
-  --display-tracking: -0.03em;
+  --lift-shadow: 0 0 0 1px #3a3a3e, 0 12px 32px rgba(0, 0, 0, 0.7);
+  --hl: rgba(120, 181, 251, 0.32);
+  --k0: #31c7d5;
+  --k1: #50bfee;
+  --k2: #78b5fb;
+  --k3: #9eaafd;
+  --k4: #be9ff1;
+  --k5: #d896db;
+  --k6: #ea91bd;
+  --k7: #f3909b;
+  --k8: #f2957a;
+  --k9: #e89e5d;
+  --k10: #d4ab4f;
   color-scheme: dark;
 }
 
-/* One type system for every theme (from First 90): Bricolage display, Instrument Sans body,
-   JetBrains Mono labels, Caveat for handwritten marks. Themes only tune the axes above. */
+/* Young Serif for big headings and the wordmark; Mona Sans for everything else. */
 :root {
-  --font-display: var(--font-bricolage), "Arial Black", sans-serif;
-  --font-body: var(--font-instrument-sans), system-ui, sans-serif;
-  --font-label: var(--font-jetbrains), ui-monospace, monospace;
+  --font-display: var(--font-young), Georgia, serif;
+  --font-body: var(--font-mona), system-ui, sans-serif;
+  --font-label: var(--font-mona), system-ui, sans-serif;
   --font-hand: var(--font-caveat), cursive;
 }
 
@@ -87,6 +99,7 @@
   --color-warn-bg: var(--warn-bg);
   --color-warn-ink: var(--warn-ink);
   --color-nav: var(--nav-bg);
+  --color-track: var(--track);
   --radius-theme: var(--radius);
   --font-display: var(--font-display);
   --font-sans: var(--font-body);
@@ -105,6 +118,7 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 16.5px;
+  font-weight: 450;
   line-height: 1.55;
   transition:
     background-color 0.3s,
@@ -118,30 +132,27 @@ body {
 }
 
 ::selection {
-  background: var(--a2);
-  color: #12241d;
+  background: var(--hl);
+  color: var(--ink);
 }
 
 @layer components {
-  /* Headings: Bricolage Grotesque, tuned per theme (weight, width, tracking) */
+  /* Headings: Young Serif */
   .display {
     font-family: var(--font-display);
-    font-weight: var(--display-weight);
-    font-variation-settings: "wdth" var(--display-wdth);
-    letter-spacing: var(--display-tracking);
-    line-height: 0.98;
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.02;
     text-wrap: balance;
   }
 
-  /* Mono labels: "01 · WHAT IT IS" */
+  /* Small labels above a section, in sentence case */
   .step-label,
   .label {
     font-family: var(--font-label);
-    font-size: 12px;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 600;
     line-height: 1.4;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
     color: var(--muted);
   }
 
@@ -154,8 +165,7 @@ body {
   /* Big outlined step numbers that fill in once you've done that step */
   .numeral {
     font-family: var(--font-display);
-    font-weight: 800;
-    font-variation-settings: "wdth" 100;
+    font-weight: 400;
     font-size: 44px;
     line-height: 0.8;
     letter-spacing: -0.04em;
@@ -185,6 +195,11 @@ body {
   }
 
   /* Wordmark: "muddled" letters sit askew, and straighten when you point at them */
+  .wordmark {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
   .wordmark span {
     display: inline-block;
     transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4);
@@ -221,7 +236,7 @@ body {
     border-radius: var(--radius);
   }
 
-  /* Tappable cards lift off the page with a hard offset shadow */
+  /* Tappable cards rise a little, with a soft shadow */
   .lift {
     transition:
       transform 0.16s ease,
@@ -230,9 +245,8 @@ body {
   }
   .lift:hover,
   .lift:focus-visible {
-    transform: translate(-3px, -3px);
+    transform: translateY(-2px);
     box-shadow: var(--lift-shadow);
-    border-color: var(--ink);
   }
   .lift:active {
     transform: none;
@@ -247,9 +261,8 @@ body {
       border-color 0.16s;
   }
   .lift-within:hover {
-    transform: translate(-3px, -3px);
+    transform: translateY(-2px);
     box-shadow: var(--lift-shadow);
-    border-color: var(--ink);
   }
 
   /* Flashcard that turns over */
@@ -283,25 +296,24 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 54px;
+    min-height: 52px;
     padding: 0 24px;
     border: 0;
-    border-radius: var(--radius);
+    border-radius: 999px;
     background: var(--accent);
     color: var(--accent-ink);
-    font-family: var(--font-display);
-    font-variation-settings: "wdth" var(--display-wdth);
-    font-weight: 700;
-    font-size: 18px;
-    letter-spacing: -0.01em;
-    box-shadow: var(--btn-shadow);
+    font-family: var(--font-body);
+    font-weight: 620;
+    font-size: 16px;
     transition:
       transform 0.12s,
-      box-shadow 0.12s;
+      opacity 0.12s;
+  }
+  .btn-primary:hover {
+    opacity: 0.88;
   }
   .btn-primary:active {
-    transform: var(--btn-press);
-    box-shadow: var(--btn-shadow-pressed);
+    transform: scale(0.98);
   }
   .btn-primary:disabled {
     background: var(--soft);
@@ -320,22 +332,18 @@ body {
     border: 1.5px solid var(--ink);
     background: var(--surface);
     color: var(--ink);
-    font-family: var(--font-label);
-    font-weight: 500;
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 14px;
     transition:
       transform 0.12s,
-      box-shadow 0.12s;
+      background-color 0.12s;
   }
   .btn-secondary:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: 3px 3px 0 var(--ink);
+    background: var(--soft);
   }
   .btn-secondary:active {
-    transform: none;
-    box-shadow: none;
+    transform: scale(0.98);
   }
 
   .link {
@@ -367,9 +375,7 @@ body {
       border-color 0.12s;
   }
   .chip:hover {
-    border-color: var(--ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 2px 2px 0 var(--ink);
+    border-color: var(--line);
   }
   .chip[aria-pressed="true"] {
     background: var(--ink);
@@ -480,5 +486,303 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Home: the galaxy (components/GalaxyScreen.tsx) ---------- */
+.g-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+.g-spin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+.g-track {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.g-track path {
+  fill: none;
+  stroke: var(--track);
+  stroke-width: 1.25;
+}
+.g-tile {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--t);
+  height: var(--t);
+  margin: calc(var(--t) / -2) 0 0 calc(var(--t) / -2);
+  color: var(--ink);
+  visibility: hidden;
+  transition: scale 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.g-art {
+  position: absolute;
+  inset: 0;
+  border-radius: 22%;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow:
+    inset 0 0 0 1px var(--line),
+    0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.25s;
+}
+.g-art img {
+  position: absolute;
+  display: block;
+}
+.g-bg {
+  inset: -30%;
+  width: 160%;
+  height: 160%;
+  object-fit: cover;
+  filter: blur(18px) saturate(1.5);
+  opacity: 0.55;
+}
+.g-fg {
+  left: 50%;
+  top: 50%;
+  width: 44%;
+  height: 44%;
+  translate: -50% -50%;
+  object-fit: contain;
+  border-radius: 18%;
+}
+.g-art.full .g-bg {
+  display: none;
+}
+.g-art.full .g-fg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  translate: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.g-letter {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: calc(var(--t) * 0.42);
+  color: var(--muted);
+}
+.g-name {
+  position: absolute;
+  left: -10px;
+  right: -10px;
+  top: calc(100% + 7px);
+  opacity: var(--name, 1);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  font-stretch: 90%;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 0.2s;
+}
+@media (hover: hover) {
+  .g-tile:hover {
+    scale: 1.12;
+    z-index: 5;
+    opacity: 1 !important;
+    --name: 1 !important;
+  }
+  .g-tile:hover .g-art {
+    box-shadow:
+      inset 0 0 0 1px var(--line),
+      0 0 0 3px var(--c);
+  }
+}
+.g-tile:focus-visible {
+  outline: none;
+}
+.g-tile:focus-visible .g-art {
+  box-shadow: 0 0 0 3px var(--ink);
+}
+
+/* The question in the middle, ringed by the category colours */
+.g-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 10;
+  width: var(--core-d, 360px);
+  height: var(--core-d, 360px);
+  margin: calc(var(--core-d, 360px) / -2) 0 0 calc(var(--core-d, 360px) / -2);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 clamp(24px, 4vw, 48px);
+}
+.g-core::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  padding: 4px;
+  background: conic-gradient(from -90deg, var(--k0), var(--k1), var(--k2), var(--k3), var(--k4), var(--k5), var(--k6), var(--k7), var(--k8), var(--k9), var(--k10), var(--k0));
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  pointer-events: none;
+}
+.g-core h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(27px, 2.4vw, 34px);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.g-core form {
+  width: 100%;
+  max-width: 250px;
+  margin-top: 20px;
+}
+.g-core input {
+  width: 100%;
+  height: 40px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  padding: 0 16px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 32%, transparent);
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+.g-core input:focus-visible {
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.g-core input::placeholder {
+  color: color-mix(in srgb, currentColor 62%, transparent);
+}
+.g-ideas {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 2px;
+}
+.g-ideas button {
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0.72;
+  cursor: pointer;
+}
+.g-ideas button:hover {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.g-ideas button:focus-visible {
+  outline-color: currentColor;
+}
+
+/* Category chips along the bottom, above the phone tab bar */
+.g-cats {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(80px + env(safe-area-inset-bottom));
+  z-index: 20;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 10px 20px;
+}
+.g-cats::-webkit-scrollbar {
+  display: none;
+}
+.g-cats button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 14px;
+  font-weight: 550;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.g-cats button i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.g-cats button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.g-count {
+  position: fixed;
+  left: 20px;
+  bottom: calc(142px + env(safe-area-inset-bottom));
+  z-index: 20;
+  font-size: 14px;
+  color: var(--muted);
+  background: var(--bg);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.g-opening {
+  position: fixed;
+  z-index: 60;
+  background: var(--bg);
+  border-radius: 22%;
+  transition:
+    left 0.55s cubic-bezier(0.7, 0, 0.2, 1),
+    top 0.55s cubic-bezier(0.7, 0, 0.2, 1),
+    width 0.55s cubic-bezier(0.7, 0, 0.2, 1),
+    height 0.55s cubic-bezier(0.7, 0, 0.2, 1),
+    border-radius 0.55s;
+}
+@media (min-width: 1024px) {
+  .g-cats {
+    bottom: 0;
+    padding: 14px 48px 18px;
+    background: linear-gradient(transparent, var(--bg) 45%);
+  }
+  .g-count {
+    left: 48px;
+    bottom: 80px;
+  }
+}
+@media (max-width: 759px) {
+  .g-core {
+    padding: 0 22px;
+  }
+  .g-core h1 {
+    font-size: 25px;
+  }
+  .g-core form {
+    margin-top: 14px;
+    max-width: 200px;
   }
 }

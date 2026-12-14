@@ -7,33 +7,27 @@ export const metadata: Metadata = { title: "Style guide", robots: { index: false
 
 // Each pair is [label, foreground, background] as the app actually uses it.
 const PAIRS = {
-  Garden: [
-    ["Ink on bg", "#12241D", "#F3F6F2"],
-    ["Ink on surface", "#12241D", "#FFFFFF"],
-    ["Muted on bg", "#4A5D55", "#F3F6F2"],
-    ["Muted on surface", "#4A5D55", "#FFFFFF"],
-    ["Muted on soft", "#4A5D55", "#E4EEE7"],
-    ["White on accent (buttons)", "#FFFFFF", "#2F6B4F"],
-    ["Accent text on surface", "#2F6B4F", "#FFFFFF"],
-    ["Accent text on soft (active tab)", "#2F6B4F", "#E4EEE7"],
+  Light: [
+    ["Ink on bg", "#0B0B0C", "#F2F2F4"],
+    ["Ink on surface", "#0B0B0C", "#FFFFFF"],
+    ["Muted on bg", "#5F6067", "#F2F2F4"],
+    ["Muted on surface", "#5F6067", "#FFFFFF"],
+    ["Muted on soft", "#5F6067", "#E8E8EC"],
+    ["White on accent (buttons)", "#FFFFFF", "#0B0B0C"],
+    ["Question: bg on ink (home circle)", "#F2F2F4", "#0B0B0C"],
     ["Wrong on surface", "#C23B3B", "#FFFFFF"],
-    ["Stamp: bg on ink", "#F3F6F2", "#12241D"],
-    ["Not-checked stamp: bg on wrong", "#F3F6F2", "#C23B3B"],
+    ["Not-checked stamp: bg on wrong", "#F2F2F4", "#C23B3B"],
     ["NEW badge: dark on pollen", "#1A1A1A", "#F2C94C"],
-    ["White on logo tiles (darkest pink)", "#FFFFFF", "#B83D63"],
   ],
-  Aurora: [
-    ["Ink on bg", "#F2F4FA", "#0B0D14"],
-    ["Ink on surface", "#F2F4FA", "#161A24"],
-    ["Muted on bg", "#A3ABBF", "#0B0D14"],
-    ["Muted on surface", "#A3ABBF", "#161A24"],
-    ["Muted on soft", "#A3ABBF", "#1F2533"],
-    ["Dark on accent (buttons)", "#0B0D14", "#2DE2C3"],
-    ["Accent text on surface", "#2DE2C3", "#161A24"],
-    ["Accent text on soft (active tab)", "#2DE2C3", "#1F2533"],
-    ["Wrong on surface", "#FF7A7A", "#161A24"],
-    ["Stamp: bg on ink", "#0B0D14", "#F2F4FA"],
-    ["Not-checked stamp: bg on wrong", "#0B0D14", "#FF7A7A"],
+  Black: [
+    ["Ink on bg", "#FFFFFF", "#000000"],
+    ["Ink on surface", "#FFFFFF", "#141415"],
+    ["Muted on bg", "#A3A3A8", "#000000"],
+    ["Muted on surface", "#A3A3A8", "#141415"],
+    ["Muted on soft", "#A3A3A8", "#1F1F21"],
+    ["Black on accent (buttons)", "#000000", "#FFFFFF"],
+    ["Wrong on surface", "#FF7A7A", "#141415"],
+    ["Not-checked stamp: bg on wrong", "#000000", "#FF7A7A"],
   ],
 } as const;
 

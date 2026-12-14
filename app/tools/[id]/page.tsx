@@ -48,15 +48,15 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
 
   return (
     <>
-      <BackLink href={`/?cat=${tool.category}`} label={`All tools / ${CATEGORIES[tool.category]}`} />
+      <BackLink href={`/explore/?cat=${tool.category}`} label={`All tools / ${CATEGORIES[tool.category]}`} />
 
       <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(300px,360px)] lg:gap-12">
         <div className="min-w-0">
           <div className="mb-4 flex items-center gap-3.5 lg:mb-5 lg:gap-5">
-            <ToolLogo id={tool.id} name={tool.name} size={64} />
+            <ToolLogo name={tool.name} url={tool.url} size={64} />
             <div className="min-w-0">
               <h1 className="display text-[36px] leading-none lg:text-[52px]">{tool.name}</h1>
-              <p className="mt-1.5 flex flex-wrap items-center gap-2 font-mono text-[12px] tracking-[.04em] text-muted uppercase">
+              <p className="mt-1.5 flex flex-wrap items-center gap-2 font-mono text-[12px] text-muted">
                 {CATEGORIES[tool.category]} · {priceLabel(tool.price)} <PickBadge pick={tool.pick} /> <NewBadge addedOn={tool.added_on} />
               </p>
               {guide?.aka && <p className="mt-1.5 text-[15px] text-muted">{guide.aka}</p>}
@@ -97,7 +97,7 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
         </aside>
       </div>
 
-      <div className="mt-3 grid gap-x-3 md:grid-cols-2">
+      <div className="mt-3 grid gap-x-3 md:grid-cols-2 xl:grid-cols-3">
         <Panel label={`Pick this for "${tool.job.toLowerCase()}" if…`}>
           <p className="hand text-[24px] leading-snug">{tool.pick_if}</p>
         </Panel>
@@ -170,7 +170,7 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
             {sameJob.map((t) => (
               <li key={t.id} className="flex">
                 <Link href={`/tools/${t.id}/`} className="card lift flex w-full items-center gap-3 p-3">
-                  <ToolLogo id={t.id} name={t.name} size={40} />
+                  <ToolLogo name={t.name} url={t.url} size={40} />
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-1.5">
                       <span className="display text-[18px] leading-none">{t.name}</span>
