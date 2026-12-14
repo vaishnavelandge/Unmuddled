@@ -12,6 +12,8 @@ WHAT IT DOES
 - My learning: progress per guide from the saved ratings.
 - New this week: tools added in the last 7 days, newest first.
 - Every tool shows the date it was checked against its own site.
+- Every page except the home has a footer link, "Spot a mistake, or want a tool added?", that opens a new GitHub issue on the public repo.
+- Share preview: app/opengraph-image.png (1200x630, a shot of the galaxy). Tool pages reuse it with their own title. Retake it if the home changes a lot.
 
 CONTENT WORKFLOW
 - The source of truth for the tool list is Vaish's checked Google Sheet ("Unmuddled tool list"). Export it as CSV to content/tools.csv and run `npm run import-tools`. It writes one JSON per row (Remove rows are deleted) and keeps hand-written lessons, like-10 text, steps and added_on.

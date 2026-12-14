@@ -87,12 +87,22 @@ export function GalaxyScreen({ tools }: { tools: ToolSummary[] }) {
   // Scroll drives the spiral.
   useEffect(() => {
     if (!d) return;
-    const onScroll = () => (pos.current.tgt = scrollY / STEP);
-    addEventListener("scroll", onScroll, { passive: true });
+    // Draws only while the spiral is catching up with the scroll, then sleeps (saves battery).
     let raf = 0;
+    const wake = () => {
+      if (!raf) raf = requestAnimationFrame(frame);
+    };
+    const onScroll = () => {
+      pos.current.tgt = scrollY / STEP;
+      wake();
+    };
+    addEventListener("scroll", onScroll, { passive: true });
     const frame = () => {
+      raf = 0;
       const p = pos.current;
       p.cur += (p.tgt - p.cur) * 0.1;
+      const settled = Math.abs(p.tgt - p.cur) < 0.002;
+      if (settled) p.cur = p.tgt;
       const spin = p.cur * -2.2;
       if (trackRef.current) trackRef.current.style.transform = `rotate(${spin}deg)`;
       const reach = Math.hypot(innerWidth, innerHeight) / 2 + d.t;
@@ -111,9 +121,9 @@ export function GalaxyScreen({ tools }: { tools: ToolSummary[] }) {
         el.style.opacity = String(sink * (1 - far * 0.7));
         el.style.setProperty("--name", String(far < 0.45 ? 1 : Math.max(0, 1 - (far - 0.45) * 4)));
       });
-      raf = requestAnimationFrame(frame);
+      if (!settled) wake();
     };
-    raf = requestAnimationFrame(frame);
+    wake();
     return () => {
       cancelAnimationFrame(raf);
       removeEventListener("scroll", onScroll);

@@ -22,6 +22,13 @@ export const metadata: Metadata = {
   title: { default: "Unmuddled: AI tools, explained like you're 10", template: "%s · Unmuddled" },
   description: "A directory of interesting AI tools, each explained simply, with lessons to learn their features.",
   applicationName: "Unmuddled",
+  openGraph: {
+    type: "website",
+    siteName: "Unmuddled",
+    title: "Unmuddled: AI tools, explained like you're 10",
+    description: "A directory of interesting AI tools, each explained simply, with lessons to learn their features.",
+  },
+  twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "Unmuddled", statusBarStyle: "default" },
   icons: {
     icon: [{ url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" }],

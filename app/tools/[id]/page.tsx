@@ -20,12 +20,22 @@ export function generateStaticParams() {
   return getAllTools().map((t) => ({ id: t.id }));
 }
 
+// The home page's share picture (app/opengraph-image.png), reused so shared tool links show it too.
+const SHARE_IMAGE = [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Unmuddled: AI tool logos on a spiral" }];
+
 export async function generateMetadata({ params }: PageProps<"/tools/[id]">): Promise<Metadata> {
   const t = getTool((await params).id);
-  return t ? { title: t.name, description: t.one_liner } : {};
+  if (!t) return {};
+  const title = `${t.name}, explained simply`;
+  return { title: t.name, description: t.one_liner, openGraph: { title, description: t.one_liner, url: `/tools/${t.id}/`, images: SHARE_IMAGE }, twitter: { images: SHARE_IMAGE } };
 }
 
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, "");
+// Host plus path ("suno.com/pricing"), so two sources on the same site read differently.
+const place = (u: string) => {
+  const x = new URL(u);
+  return host(u) + x.pathname.replace(/\/$/, "");
+};
 
 export default async function Page({ params }: PageProps<"/tools/[id]">) {
   const tool = getTool((await params).id);
@@ -209,7 +219,7 @@ export default async function Page({ params }: PageProps<"/tools/[id]">) {
               <span key={s}>
                 {i > 0 && ", "}
                 <a href={s} target="_blank" rel="noopener noreferrer" className="link">
-                  {host(s)}
+                  {place(s)}
                 </a>
               </span>
             ))}

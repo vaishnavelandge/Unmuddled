@@ -108,6 +108,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
       <main id="main" className="mx-auto w-full max-w-[1440px] flex-1 px-5 pt-1 pb-32 sm:px-8 lg:px-12 lg:pt-10 lg:pb-20">
         {children}
+        {pathname !== "/" && (
+          <footer className="mt-16 border-t border-line pt-6 text-[15px] text-muted">
+            Spot a mistake, or want a tool added?{" "}
+            <a
+              href={`https://github.com/vaishnavelandge/Unmuddled/issues/new?title=${encodeURIComponent("Suggestion")}&body=${encodeURIComponent(`Page: ${pathname}\n\nWhat should change?\n`)}`}
+              target="_blank"
+              rel="noopener"
+              className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4"
+            >
+              Tell me on GitHub
+            </a>
+          </footer>
+        )}
       </main>
       <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-nav pt-2 pb-[max(14px,env(safe-area-inset-bottom))] lg:hidden">
         <div className="mx-auto flex max-w-[640px] justify-around px-2">
